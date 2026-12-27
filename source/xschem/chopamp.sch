@@ -349,4 +349,4 @@ N 1700 220 1860 220 {}
 N 1860 220 2250 220 {}
 N 2250 220 3030 220 {}
 C {lab_pin.sym} 40 220 0 0 {name=l94 sig_type=std_logic lab=VSS}
-T {chopamp - chopper-stabilised zero-drift op-amp (architecture after Burt and Zhang, TI, JSSC 2006) - team fabx} 0 -720 0 0 0.5 0.5 {}
+T {chopamp - chopper-stabilised zero-drift op-amp (architecture after Burt and Zhang, TI, JSSC 2006) - team chipverse} 0 -720 0 0 0.5 0.5 {}

@@ -4,7 +4,7 @@ K {}
 V {}
 S {}
 E {}
-T {tt_um_fabx_chopamp: Tiny Tapeout 1x2 analog wrapper of the chopper-stabilised zero-drift op-amp (team fabx)} -1400 -760 0 0 0.45 0.45 {}
+T {tt_um_fabx_chopamp: Tiny Tapeout 1x2 analog wrapper of the chopper-stabilised zero-drift op-amp (team chipverse)} -1400 -760 0 0 0.45 0.45 {}
 T {ua[0]=IN+  ua[1]=IN-  ua[2]=OUT   clk = 16 x f_chop   ui_in[0]=CHOP_EN  ui_in[1]=NOTCH_EN  ui_in[3:2]=sample phase   uo_out[0]=chop clock  uo_out[1]=track phase P1   unused outputs tied low} -1400 -710 0 0 0.3 0.3 {}
 C {ipin.sym} -1300 -600 0 0 {name=p1 lab=clk}
 C {ipin.sym} -1300 -570 0 0 {name=p2 lab=ena}

@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2026 Sree Harsha MS, Vaishnavi B (team fabx)
+ * Copyright (c) 2026 Sree Harsha MS, Vaishnavi B (team chipverse)
  * SPDX-License-Identifier: Apache-2.0
  *
  * Zero-drift chopper op-amp, analog project. This file only declares the pins: the design is the custom

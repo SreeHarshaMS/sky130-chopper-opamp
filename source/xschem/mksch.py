@@ -312,7 +312,7 @@ s.T('P8', 2960, -415, 0.2)
 for y, taps, net in ((VDDY, vt, 'VDD'), (VSSY, gt, 'VSS')):
     xs = sorted(set(taps + [40]))
     s.W(*[(x, y) for x in xs]); s.lab((40, y), net)
-s.T('chopamp - chopper-stabilised zero-drift op-amp (architecture after Burt and Zhang, TI, JSSC 2006) - team fabx',
+s.T('chopamp - chopper-stabilised zero-drift op-amp (architecture after Burt and Zhang, TI, JSSC 2006) - team chipverse',
     0, -720, 0.5)
 s.save()
 print('ok')

@@ -1,7 +1,7 @@
 # Tiny Tapeout project information
 project:
   title:        "Zero-drift chopper op-amp"      # Project title
-  author:       "Sree Harsha MS, Vaishnavi B (team fabx, RV College of Engineering)"      # Your name
+  author:       "Sree Harsha MS, Vaishnavi B (team chipverse, RV College of Engineering)"      # Your name
   discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
   description:  "Chopper-stabilised zero-drift op-amp with a ripple-notch track/hold, after Burt and Zhang (TI, JSSC 2006): chopping on/off and notch on/off from the digital inputs"      # One line description of what your project does
   language:     "Analog" # other examples include Verilog, Amaranth, VHDL, etc

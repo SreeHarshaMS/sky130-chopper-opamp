@@ -17,7 +17,7 @@ TOP = os.environ.get('TT_TOP', 'tt_um_fabx_chopamp')
 PWR = dict(VGND='VGND', VNB='VGND', VPB='VDPWR', VPWR='VDPWR', prefix='sky130_fd_sc_hd__')
 
 s = Sch(TOP)
-s.T(f'{TOP}: Tiny Tapeout 1x2 analog wrapper of the chopper-stabilised zero-drift op-amp (team fabx)', -1400, -760, 0.45)
+s.T(f'{TOP}: Tiny Tapeout 1x2 analog wrapper of the chopper-stabilised zero-drift op-amp (team chipverse)', -1400, -760, 0.45)
 s.T('ua[0]=IN+  ua[1]=IN-  ua[2]=OUT   clk = 16 x f_chop   ui_in[0]=CHOP_EN  ui_in[1]=NOTCH_EN  ui_in[3:2]=sample phase'
     '   uo_out[0]=chop clock  uo_out[1]=track phase P1   unused outputs tied low', -1400, -710, 0.3)
 

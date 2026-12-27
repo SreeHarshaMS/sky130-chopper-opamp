@@ -64,6 +64,6 @@ The simulation decks use `/usr/local/share/pdk/sky130A`; change it to your PDK p
 
 ## Team
 
-Team fabx, RV College of Engineering, Bengaluru: Sree Harsha M S and Vaishnavi B.
+Team chipverse, RV College of Engineering, Bengaluru: Sree Harsha M S and Vaishnavi B.
 
 Standard cells are from the open-source SkyWater sky130 PDK (Apache 2.0). Not affiliated with Texas Instruments.
