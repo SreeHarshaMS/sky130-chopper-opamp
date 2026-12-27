@@ -1,0 +1,13 @@
+Checks on gds/tt_um_fabx_chopamp.gds (2026-11-22 09:30 UTC)
+MAGIC_DRC_TOTAL 0
+KLayout sky130A_mr (feol, beol, offgrid) items: 0
+KLayout pin-label deck items: 0   zero-area deck items: 0
+Tap distance (15 um) items: 0
+Magic antennacheck violations: 0
+Final result: Circuits match uniquely.
+Number of devices: 104                     |Number of devices: 104                     
+Number of nets: 106                        |Number of nets: 106                        
+TT_PRECHECK layers: 64/5 64/16 64/20 64/59 65/20 65/44 66/13 66/15 66/20 66/44 67/5 67/16 67/20 67/44 68/5 68/16 68/20 68/44 69/5 69/16 69/20 69/44 70/20 70/44 71/5 71/16 71/20 78/44 79/20 81/4 83/44 89/44 93/44 94/20 95/20 122/16 125/44 235/4 236/0
+TT_PRECHECK note: VGND stripe x 1.00..3.00 um, y 2.50..223.26 um, width 2.00 um: ok
+TT_PRECHECK note: VDPWR stripe x 4.00..6.00 um, y 2.50..223.26 um, width 2.00 um: ok
+TT_PRECHECK errors: 0

@@ -1,0 +1,64 @@
+magic
+tech sky130A
+magscale 1 2
+timestamp 1795285964
+<< nwell >>
+rect -494 -298 494 264
+<< pmoslvt >>
+rect -400 -236 400 164
+<< pdiff >>
+rect -458 152 -400 164
+rect -458 -224 -446 152
+rect -412 -224 -400 152
+rect -458 -236 -400 -224
+rect 400 152 458 164
+rect 400 -224 412 152
+rect 446 -224 458 152
+rect 400 -236 458 -224
+<< pdiffc >>
+rect -446 -224 -412 152
+rect 412 -224 446 152
+<< poly >>
+rect -400 245 400 261
+rect -400 211 -384 245
+rect 384 211 400 245
+rect -400 164 400 211
+rect -400 -262 400 -236
+<< polycont >>
+rect -384 211 384 245
+<< locali >>
+rect -400 211 -384 245
+rect 384 211 400 245
+rect -446 152 -412 168
+rect -446 -240 -412 -224
+rect 412 152 446 168
+rect 412 -240 446 -224
+<< viali >>
+rect -384 211 384 245
+rect -446 -224 -412 152
+rect 412 -224 446 152
+<< metal1 >>
+rect -396 245 396 251
+rect -396 211 -384 245
+rect 384 211 396 245
+rect -396 205 396 211
+rect -452 152 -406 164
+rect -452 -224 -446 152
+rect -412 -224 -406 152
+rect -452 -236 -406 -224
+rect 406 152 452 164
+rect 406 -224 412 152
+rect 446 -224 452 152
+rect 406 -236 452 -224
+<< labels >>
+rlabel pdiffc -429 -36 -429 -36 0 D
+port 1 nsew
+rlabel pdiffc 429 -36 429 -36 0 S
+port 2 nsew
+rlabel polycont 0 228 0 228 0 G
+port 3 nsew
+<< properties >>
+string gencell sky130_fd_pr__pfet_01v8_lvt
+string library sky130
+string parameters w 2.0 l 4.0 m 1 nf 1 diffcov 100 polycov 100 guard 0 glc 1 grc 1 gtc 1 gbc 1 tbcov 100 rlcov 100 topc 1 botc 0 poverlap 0 doverlap 1 lmin 0.35 wmin 0.42 class mosfet compatible {sky130_fd_pr__pfet_01v8  sky130_fd_pr__pfet_01v8_lvt sky130_fd_pr__pfet_01v8_hvt  sky130_fd_pr__pfet_g5v0d10v5} full_metal 1 viasrc 100 viadrn 100 viagate 100 viagb 0 viagr 0 viagl 0 viagt 0 doports 1
+<< end >>

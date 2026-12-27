@@ -1,0 +1,5 @@
+*.gds binary
+*.pdf binary
+*.png binary
+*.sh text eol=lf
+*.mag text eol=lf

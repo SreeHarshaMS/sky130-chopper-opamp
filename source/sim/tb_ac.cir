@@ -1,0 +1,30 @@
+* open-loop AC (static clocks), loop closed at DC through 1 GH
+.lib "/usr/local/share/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice" tt
+.include chopamp_vc.spice
+.include res_xhigh_vclamp.spice
+VDD VDD 0 1.8
+VH h 0 1.8
+VL l 0 0
+VIN INP 0 1.0
+XA VDD 0 INP INN OUT h l h l h l chopamp
+LF OUT INN 1G
+CF INN ac 1
+VAC ac 0 0 AC 1
+CL OUT 0 20p
+.control
+ac dec 20 1e-4 100Meg
+let g=db(v(out)/v(inn))
+let ph=180/pi*cph(v(out)/v(inn))
+meas ac a0 find g at=1e-4
+meas ac fu when g=0
+let g1=db(v(xa.x)/v(inn))
+let g2=db(v(xa.y)/v(xa.x))
+let g3=db(v(out)/v(xa.y))
+meas ac a1 find g1 at=1e-4
+meas ac a2 find g2 at=1e-4
+meas ac a3 find g3 at=1e-4
+meas ac pm find ph when g=0
+op
+print v(xa.nc) v(xa.pc) v(xa.pb) v(xa.d2) v(xa.e2) v(xa.x) v(xa.o1) v(xa.f2) v(xa.h2) v(xa.y)
+.endc
+.end

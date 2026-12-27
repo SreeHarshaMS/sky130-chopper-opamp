@@ -1,0 +1,4 @@
+*.ext
+*.log
+*.raw
+__pycache__/

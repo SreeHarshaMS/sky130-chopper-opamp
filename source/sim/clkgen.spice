@@ -1,0 +1,28 @@
+* clkgen: Johnson divide-by-16 -> chopper clock + mid-phase sample clocks (non-overlapping)
+* CLK = 16 x f_chop. S1S0 picks the sample phase: T/4 + (0..3) x T/16.
+.subckt clkgen CLK RSTB CHEN NEN S0 S1 CK CKB P1 P1B P2 P2B VDD VSS
+XI7 Q7 VSS VSS VDD VDD D0 sky130_fd_sc_hd__inv_1
+XF0 CLK D0 RSTB VSS VSS VDD VDD Q0 sky130_fd_sc_hd__dfrtp_1
+XF1 CLK Q0 RSTB VSS VSS VDD VDD Q1 sky130_fd_sc_hd__dfrtp_1
+XF2 CLK Q1 RSTB VSS VSS VDD VDD Q2 sky130_fd_sc_hd__dfrtp_1
+XF3 CLK Q2 RSTB VSS VSS VDD VDD Q3 sky130_fd_sc_hd__dfrtp_1
+XF4 CLK Q3 RSTB VSS VSS VDD VDD Q4 sky130_fd_sc_hd__dfrtp_1
+XF5 CLK Q4 RSTB VSS VSS VDD VDD Q5 sky130_fd_sc_hd__dfrtp_1
+XF6 CLK Q5 RSTB VSS VSS VDD VDD Q6 sky130_fd_sc_hd__dfrtp_1
+XF7 CLK Q6 RSTB VSS VSS VDD VDD Q7 sky130_fd_sc_hd__dfrtp_1
+XMX Q4 Q5 Q6 Q7 S0 S1 VSS VSS VDD VDD S sky130_fd_sc_hd__mux4_1
+XIS S VSS VSS VDD VDD SB sky130_fd_sc_hd__inv_1
+XN1 SB P2D VSS VSS VDD VDD P1N sky130_fd_sc_hd__nor2_1
+XN2 S P1D VSS VSS VDD VDD P2N sky130_fd_sc_hd__nor2_1
+XD1 P1N VSS VSS VDD VDD P1D sky130_fd_sc_hd__clkdlybuf4s25_1
+XD2 P2N VSS VSS VDD VDD P2D sky130_fd_sc_hd__clkdlybuf4s25_1
+XIN NEN VSS VSS VDD VDD NENB sky130_fd_sc_hd__inv_1
+XO1 P1N NENB VSS VSS VDD VDD P1 sky130_fd_sc_hd__or2_1
+XO2 P2N NENB VSS VSS VDD VDD P2 sky130_fd_sc_hd__or2_1
+XI1 P1 VSS VSS VDD VDD P1B sky130_fd_sc_hd__inv_1
+XI2 P2 VSS VSS VDD VDD P2B sky130_fd_sc_hd__inv_1
+XIC CHEN VSS VSS VDD VDD CHENB sky130_fd_sc_hd__inv_1
+XOC Q0 CHENB VSS VSS VDD VDD CKI sky130_fd_sc_hd__or2_1
+XIK CKI VSS VSS VDD VDD CKB sky130_fd_sc_hd__inv_2
+XIK2 CKB VSS VSS VDD VDD CK sky130_fd_sc_hd__inv_2
+.ends clkgen

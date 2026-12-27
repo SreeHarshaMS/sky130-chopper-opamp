@@ -1,0 +1,2812 @@
+* NGSPICE file created from tt_flat.ext - technology: sky130A
+
+.subckt tt_flat VGND VDPWR clk ena rst_n ua[0] ua[1] ua[2] ua[3] ua[4] ua[5] ua[6]
++ ua[7] ui_in[0] ui_in[1] ui_in[2] ui_in[3] ui_in[4] ui_in[5] ui_in[6] ui_in[7] uio_in[0]
++ uio_in[1] uio_in[2] uio_in[3] uio_in[4] uio_in[5] uio_in[6] uio_in[7] uio_oe[0]
++ uio_oe[1] uio_oe[2] uio_oe[3] uio_oe[4] uio_oe[5] uio_oe[6] uio_oe[7] uio_out[0]
++ uio_out[1] uio_out[2] uio_out[3] uio_out[4] uio_out[5] uio_out[6] uio_out[7] uo_out[0]
++ uo_out[1] uo_out[2] uo_out[3] uo_out[4] uo_out[5] uo_out[6] uo_out[7]
+X0 a_21370_39095# a_21115_39095# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.2079 pd=1.83 as=0.1856 ps=1.26 w=0.42 l=0.15
+X1 a_14400_39095# a_13873_39095# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.066 pd=0.745 as=0.2205 ps=1.89 w=0.42 l=0.15
+X2 a_7213_39095# a_7169_39337# a_7047_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.0441 pd=0.63 as=0.1401 ps=1.1 w=0.42 l=0.15
+X3 a_3919_39069# a_3744_39095# a_4098_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.1092 pd=1.36 as=0.06405 ps=0.725 w=0.42 l=0.15
+X4 VDPWR a_5676_39095# a_5851_39069# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.1134 pd=1.38 as=0.0567 ps=0.69 w=0.42 l=0.15
+X5 a_24175_8306# a_3007_1333# a_22902_8306# VGND sky130_fd_pr__nfet_01v8 ad=0.145 pd=1.58 as=0.145 ps=1.58 w=0.5 l=0.15
+X6 a_10723_39095# a_10373_39095# a_10628_39095# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.07245 pd=0.765 as=0.0651 ps=0.73 w=0.42 l=0.15
+X7 uio_out[6] VGND sky130_fd_pr__res_generic_po w=0.48 l=0.045
+X8 a_10628_39095# a_10101_39095# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.066 pd=0.745 as=0.2205 ps=1.89 w=0.42 l=0.15
+X9 a_21320_8342# a_7447_1066# sky130_fd_pr__cap_mim_m3_1 l=28 w=28
+X10 VGND a_27043_39095# uo_out[1] VGND sky130_fd_pr__nfet_01v8 ad=0.17225 pd=1.83 as=0.08775 ps=0.92 w=0.65 l=0.15
+X11 a_11288_39095# a_10207_39095# a_10941_39337# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0588 pd=0.7 as=0.12915 ps=1.185 w=0.42 l=0.15
+X12 a_15713_39095# a_15235_39069# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.26 pd=2.52 as=0.3012 ps=2.66 w=1 l=0.15
+X13 a_21004_39095# a_20787_39095# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.17225 pd=1.83 as=0.1228 ps=1.065 w=0.65 l=0.25
+X14 VGND a_13395_39069# a_13329_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.12495 pd=1.015 as=0.0669 ps=0.75 w=0.42 l=0.15
+X15 a_10941_39337# a_10723_39095# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.0999 pd=0.985 as=0.1346 ps=1.15 w=0.64 l=0.15
+X16 VGND rst_n a_7213_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.1346 pd=1.15 as=0.0441 ps=0.63 w=0.42 l=0.15
+X17 a_21320_8342# a_7447_1066# sky130_fd_pr__cap_mim_m3_1 l=28 w=28
+X18 a_20235_39345# a_20230_39247# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.08775 pd=0.92 as=0.169 ps=1.82 w=0.65 l=0.15
+X19 a_5838_39461# a_4761_39095# a_5676_39095# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0567 pd=0.69 as=0.0588 ps=0.7 w=0.42 l=0.15
+X20 a_3695_1066# a_2367_1288# ua[1] VDPWR sky130_fd_pr__pfet_01v8 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=0.15
+X21 a_4925_12380# a_3805_12380# VGND sky130_fd_pr__res_xhigh_po_0p35 l=17.5
+X22 a_19990_39095# a_19577_39095# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.26 pd=2.52 as=0.26 ps=2.52 w=1 l=0.15
+X23 a_16332_39095# a_15713_39095# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.066 pd=0.745 as=0.2205 ps=1.89 w=0.42 l=0.15
+X24 a_9145_39095# a_9101_39337# a_8979_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.0441 pd=0.63 as=0.1401 ps=1.1 w=0.42 l=0.15
+X25 a_4761_39095# a_4595_39095# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.1664 pd=1.8 as=0.0864 ps=0.91 w=0.64 l=0.15
+X26 a_21605_39345# a_21370_39095# a_21523_39345# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.105 pd=1.21 as=0.26 ps=2.52 w=1 l=0.15
+X27 a_10101_39095# a_9623_39069# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.169 pd=1.82 as=0.2087 ps=2.02 w=0.65 l=0.15
+X28 uio_oe[3] VGND sky130_fd_pr__res_generic_po w=0.48 l=0.045
+X29 a_2415_1066# a_2367_1288# ua[0] VDPWR sky130_fd_pr__pfet_01v8 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=0.15
+X30 a_16992_39095# a_16077_39095# a_16645_39337# VGND sky130_fd_pr__special_nfet_01v8 ad=0.0711 pd=0.755 as=0.0999 ps=0.985 w=0.36 l=0.15
+X31 a_14713_39337# a_14495_39095# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.12915 pd=1.185 as=0.2184 ps=2.2 w=0.84 l=0.15
+X32 a_18001_39095# a_17971_39069# a_17917_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.08523 pd=0.925 as=0.0567 ps=0.69 w=0.42 l=0.15
+X33 a_7691_39069# a_7516_39095# a_7870_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.1092 pd=1.36 as=0.06405 ps=0.725 w=0.42 l=0.15
+X34 uio_out[5] VGND sky130_fd_pr__res_generic_po w=0.48 l=0.045
+X35 a_2424_39247# a_17167_39069# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.26 pd=2.52 as=0.3012 ps=2.66 w=1 l=0.15
+X36 a_13382_39461# a_12305_39095# a_13220_39095# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0567 pd=0.69 as=0.0588 ps=0.7 w=0.42 l=0.15
+X37 a_8883_39095# a_8367_39095# a_8788_39095# VGND sky130_fd_pr__special_nfet_01v8 ad=0.0594 pd=0.69 as=0.066 ps=0.745 w=0.36 l=0.15
+X38 a_2367_1288# a_3007_1333# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.08775 pd=0.92 as=0.169 ps=1.82 w=0.65 l=0.15
+X39 VDPWR a_19577_39095# a_21605_39345# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.26 pd=2.52 as=0.105 ps=1.21 w=1 l=0.15
+X40 VDPWR a_16645_39337# a_16535_39461# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.07035 pd=0.755 as=0.1155 ps=0.97 w=0.42 l=0.15
+X41 a_10831_39461# rst_n VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.1092 pd=1.36 as=0.07035 ps=0.755 w=0.42 l=0.15
+X42 a_6980_8306# a_2415_1066# a_2685_8480# VGND sky130_fd_pr__nfet_01v8_lvt ad=1.45 pd=10.58 as=1.45 ps=10.58 w=5 l=1
+X43 a_14603_39461# a_13979_39095# a_14495_39095# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.1155 pd=0.97 as=0.07245 ps=0.765 w=0.42 l=0.15
+X44 VDPWR clk a_4595_39095# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0864 pd=0.91 as=0.1664 ps=1.8 w=0.64 l=0.15
+X45 a_19014_39461# ui_in[3] VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.1092 pd=1.36 as=0.1092 ps=1.36 w=0.42 l=0.15
+X46 a_3441_39095# a_3397_39337# a_3275_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.0441 pd=0.63 as=0.1401 ps=1.1 w=0.42 l=0.15
+X47 VDPWR a_17566_44273# sky130_fd_pr__res_generic_po w=0.48 l=0.045
+X48 a_5207_39095# a_4761_39095# a_5111_39095# VGND sky130_fd_pr__special_nfet_01v8 ad=0.1401 pd=1.1 as=0.0594 ps=0.69 w=0.36 l=0.15
+X49 a_14713_39337# a_14495_39095# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.0999 pd=0.985 as=0.1346 ps=1.15 w=0.64 l=0.15
+X50 a_17917_39095# a_11941_39095# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.0567 pd=0.69 as=0.0567 ps=0.69 w=0.42 l=0.15
+X51 a_7487_1288# a_23404_39345# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.34 pd=2.68 as=0.14575 ps=1.335 w=1 l=0.15
+X52 VDPWR a_6526_44273# sky130_fd_pr__res_generic_po w=0.48 l=0.045
+X53 a_2685_20055# VDPWR VGND sky130_fd_pr__res_xhigh_po_0p35 l=17.5
+X54 a_14145_39095# a_13979_39095# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1092 pd=1.36 as=0.0567 ps=0.69 w=0.42 l=0.15
+X55 a_9623_39069# rst_n VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0567 pd=0.69 as=0.0819 ps=0.81 w=0.42 l=0.15
+X56 a_5851_39069# rst_n VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0567 pd=0.69 as=0.0819 ps=0.81 w=0.42 l=0.15
+X57 a_11941_39095# a_11463_39069# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.26 pd=2.52 as=0.3012 ps=2.66 w=1 l=0.15
+X58 a_4098_39095# rst_n VGND VGND sky130_fd_pr__nfet_01v8 ad=0.06405 pd=0.725 as=0.12495 ps=1.015 w=0.42 l=0.15
+X59 VDPWR a_7691_39069# a_7678_39461# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0819 pd=0.81 as=0.0567 ps=0.69 w=0.42 l=0.15
+X60 a_9101_39337# a_8883_39095# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.12915 pd=1.185 as=0.2184 ps=2.2 w=0.84 l=0.15
+X61 VDPWR a_10941_39337# a_10831_39461# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.07035 pd=0.755 as=0.1155 ps=0.97 w=0.42 l=0.15
+X62 VDPWR clk a_12139_39095# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0864 pd=0.91 as=0.1664 ps=1.8 w=0.64 l=0.15
+X63 a_16535_39461# a_15911_39095# a_16427_39095# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.1155 pd=0.97 as=0.07245 ps=0.765 w=0.42 l=0.15
+X64 a_2685_12380# a_2685_8480# VGND sky130_fd_pr__res_xhigh_po_0p35 l=17.5
+X65 a_8767_1288# a_24232_39345# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.34 pd=2.68 as=0.14575 ps=1.335 w=1 l=0.15
+X66 VDPWR a_7487_1288# a_27043_39095# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.149 pd=1.325 as=0.1664 ps=1.8 w=0.64 l=0.15
+X67 VDPWR a_12046_44273# sky130_fd_pr__res_generic_po w=0.48 l=0.045
+X68 a_4397_39095# a_3919_39069# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.169 pd=1.82 as=0.2087 ps=2.02 w=0.65 l=0.15
+X69 a_7447_1066# a_7165_20055# VGND VGND sky130_fd_pr__nfet_01v8 ad=1.45 pd=10.58 as=1.45 ps=10.58 w=5 l=4
+X70 a_12560_39095# a_11941_39095# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0651 pd=0.73 as=0.1092 ps=1.36 w=0.42 l=0.15
+X71 VDPWR a_5974_44273# sky130_fd_pr__res_generic_po w=0.48 l=0.045
+X72 VDPWR a_21004_39095# a_21115_39095# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.2726 pd=1.61 as=0.2173 ps=2.17 w=0.82 l=0.25
+X73 a_14603_39461# rst_n VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.1092 pd=1.36 as=0.07035 ps=0.755 w=0.42 l=0.15
+X74 VDPWR a_8182_44273# sky130_fd_pr__res_generic_po w=0.48 l=0.045
+X75 a_9060_8306# a_3007_1333# a_18007_8342# VDPWR sky130_fd_pr__pfet_01v8 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=0.15
+X76 a_2510_39095# a_2424_39247# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.26 pd=2.52 as=0.26 ps=2.52 w=1 l=0.15
+X77 a_7678_39461# a_6601_39095# a_7516_39095# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0567 pd=0.69 as=0.0588 ps=0.7 w=0.42 l=0.15
+X78 VDPWR a_11494_44273# sky130_fd_pr__res_generic_po w=0.48 l=0.045
+X79 uio_out[1] VGND sky130_fd_pr__res_generic_po w=0.48 l=0.045
+X80 a_3397_39337# a_3179_39095# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.12915 pd=1.185 as=0.2184 ps=2.2 w=0.84 l=0.15
+X81 a_13395_39069# a_13220_39095# a_13574_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.1092 pd=1.36 as=0.06405 ps=0.725 w=0.42 l=0.15
+X82 a_10831_39461# a_10207_39095# a_10723_39095# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.1155 pd=0.97 as=0.07245 ps=0.765 w=0.42 l=0.15
+X83 a_6601_39095# a_6435_39095# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.1664 pd=1.8 as=0.0864 ps=0.91 w=0.64 l=0.15
+X84 a_17751_39095# ui_in[2] a_18001_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.1092 pd=1.36 as=0.08523 ps=0.925 w=0.42 l=0.15
+X85 a_18001_39095# a_19014_39461# a_19202_39461# VGND sky130_fd_pr__nfet_01v8 ad=0.1092 pd=1.36 as=0.15102 ps=1.285 w=0.42 l=0.15
+X86 a_7870_39095# rst_n VGND VGND sky130_fd_pr__nfet_01v8 ad=0.06405 pd=0.725 as=0.12495 ps=1.015 w=0.42 l=0.15
+X87 VGND ui_in[2] a_17971_39069# VGND sky130_fd_pr__nfet_01v8 ad=0.1092 pd=1.36 as=0.1092 ps=1.36 w=0.42 l=0.15
+X88 a_11397_39095# a_10207_39095# a_11288_39095# VGND sky130_fd_pr__special_nfet_01v8 ad=0.0669 pd=0.75 as=0.0711 ps=0.755 w=0.36 l=0.15
+X89 a_25234_39095# ui_in[0] VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.26 pd=2.52 as=0.26 ps=2.52 w=1 l=0.15
+X90 a_15060_39095# a_14145_39095# a_14713_39337# VGND sky130_fd_pr__special_nfet_01v8 ad=0.0711 pd=0.755 as=0.0999 ps=0.985 w=0.36 l=0.15
+X91 a_3007_1333# a_25679_39095# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.08775 pd=0.92 as=0.169 ps=1.82 w=0.65 l=0.15
+X92 a_12917_39095# a_12873_39337# a_12751_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.0441 pd=0.63 as=0.1401 ps=1.1 w=0.42 l=0.15
+X93 a_2829_39095# a_2663_39095# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.1664 pd=1.8 as=0.0864 ps=0.91 w=0.64 l=0.15
+X94 a_15060_39095# a_13979_39095# a_14713_39337# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0588 pd=0.7 as=0.12915 ps=1.185 w=0.42 l=0.15
+X95 VGND a_17167_39069# a_17101_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.12495 pd=1.015 as=0.0669 ps=0.75 w=0.42 l=0.15
+X96 VGND rst_n a_16689_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.1346 pd=1.15 as=0.0441 ps=0.63 w=0.42 l=0.15
+X97 a_15222_39461# a_14145_39095# a_15060_39095# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0567 pd=0.69 as=0.0588 ps=0.7 w=0.42 l=0.15
+X98 a_20230_39247# a_22403_39095# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.495 pd=2.99 as=0.2726 ps=1.61 w=1 l=0.15
+X99 VGND a_20235_39345# a_20787_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.1228 pd=1.065 as=0.1134 ps=1.38 w=0.42 l=0.15
+X100 VGND a_3919_39069# a_3853_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.12495 pd=1.015 as=0.0669 ps=0.75 w=0.42 l=0.15
+X101 a_18474_39145# a_19014_39461# a_19202_39461# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.2688 pd=2.12 as=0.09207 ps=0.99 w=0.42 l=0.15
+X102 VDPWR a_8734_44273# sky130_fd_pr__res_generic_po w=0.48 l=0.045
+X103 a_2415_1066# a_3007_1333# ua[1] VDPWR sky130_fd_pr__pfet_01v8 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=0.15
+X104 a_11288_39095# a_10373_39095# a_10941_39337# VGND sky130_fd_pr__special_nfet_01v8 ad=0.0711 pd=0.755 as=0.0999 ps=0.985 w=0.36 l=0.15
+X105 VDPWR clk a_6435_39095# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0864 pd=0.91 as=0.1664 ps=1.8 w=0.64 l=0.15
+X106 a_5329_39337# a_5111_39095# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.12915 pd=1.185 as=0.2184 ps=2.2 w=0.84 l=0.15
+X107 a_9060_8306# a_3695_1066# a_8802_8306# VGND sky130_fd_pr__nfet_01v8_lvt ad=1.45 pd=10.58 as=1.45 ps=10.58 w=5 l=1
+X108 VGND a_13873_39095# a_17751_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.0567 pd=0.69 as=0.1092 ps=1.36 w=0.42 l=0.15
+X109 a_4925_20055# a_3805_20055# VGND sky130_fd_pr__res_xhigh_po_0p35 l=17.5
+X110 a_8533_39095# a_8367_39095# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.1664 pd=1.8 as=0.0864 ps=0.91 w=0.64 l=0.15
+X111 VDPWR a_3744_39095# a_3919_39069# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.1134 pd=1.38 as=0.0567 ps=0.69 w=0.42 l=0.15
+X112 a_24655_8306# a_3007_1333# a_21782_8306# VGND sky130_fd_pr__nfet_01v8 ad=0.145 pd=1.58 as=0.145 ps=1.58 w=0.5 l=0.15
+X113 VGND rst_n a_12917_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.1346 pd=1.15 as=0.0441 ps=0.63 w=0.42 l=0.15
+X114 a_23486_39345# a_23026_39095# a_23404_39345# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0441 pd=0.63 as=0.1092 ps=1.36 w=0.42 l=0.15
+X115 VDPWR a_13395_39069# a_13382_39461# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0819 pd=0.81 as=0.0567 ps=0.69 w=0.42 l=0.15
+X116 a_6856_39095# a_6329_39095# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0651 pd=0.73 as=0.1092 ps=1.36 w=0.42 l=0.15
+X117 a_3179_39095# a_2663_39095# a_3084_39095# VGND sky130_fd_pr__special_nfet_01v8 ad=0.0594 pd=0.69 as=0.066 ps=0.745 w=0.36 l=0.15
+X118 a_8815_1066# VGND sky130_fd_pr__cap_mim_m3_1 l=14 w=14
+X119 VGND a_3007_1333# a_2367_1288# VGND sky130_fd_pr__nfet_01v8 ad=0.169 pd=1.82 as=0.08775 ps=0.92 w=0.65 l=0.15
+X120 VDPWR a_14254_44273# sky130_fd_pr__res_generic_po w=0.48 l=0.045
+X121 uo_out[1] a_27043_39095# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.135 pd=1.27 as=0.149 ps=1.325 w=1 l=0.15
+X122 VGND a_21004_39095# a_21115_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.1856 pd=1.26 as=0.17225 ps=1.83 w=0.65 l=0.25
+X123 uo_out[4] VGND sky130_fd_pr__res_generic_po w=0.48 l=0.045
+X124 a_7535_1066# a_7487_1288# a_7447_1066# VGND sky130_fd_pr__nfet_01v8 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=0.15
+X125 a_19055_1066# a_7487_1288# a_8815_1066# VGND sky130_fd_pr__nfet_01v8 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=0.15
+X126 a_25510_39345# a_25234_39095# a_25428_39345# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0441 pd=0.63 as=0.1092 ps=1.36 w=0.42 l=0.15
+X127 a_8883_39095# a_8533_39095# a_8788_39095# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.07245 pd=0.765 as=0.0651 ps=0.73 w=0.42 l=0.15
+X128 uo_out[0] a_26675_39095# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.08775 pd=0.92 as=0.097 ps=0.975 w=0.65 l=0.15
+X129 a_17154_39461# a_16077_39095# a_16992_39095# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0567 pd=0.69 as=0.0588 ps=0.7 w=0.42 l=0.15
+X130 VGND a_11463_39069# a_11397_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.12495 pd=1.015 as=0.0669 ps=0.75 w=0.42 l=0.15
+X131 a_24314_39345# a_23026_39095# a_24232_39345# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0441 pd=0.63 as=0.1092 ps=1.36 w=0.42 l=0.15
+X132 a_19014_39461# ui_in[3] VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1092 pd=1.36 as=0.1092 ps=1.36 w=0.42 l=0.15
+X133 a_17917_39461# a_11941_39095# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.1092 pd=1.36 as=0.0567 ps=0.69 w=0.42 l=0.15
+X134 a_9448_39095# a_8367_39095# a_9101_39337# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0588 pd=0.7 as=0.12915 ps=1.185 w=0.42 l=0.15
+X135 VDPWR a_20235_39345# a_23486_39345# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.14575 pd=1.335 as=0.0441 ps=0.63 w=0.42 l=0.15
+X136 VDPWR clk a_8367_39095# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0864 pd=0.91 as=0.1664 ps=1.8 w=0.64 l=0.15
+X137 VGND a_25679_39095# a_3007_1333# VGND sky130_fd_pr__nfet_01v8 ad=0.169 pd=1.82 as=0.08775 ps=0.92 w=0.65 l=0.15
+X138 a_4761_39095# a_4595_39095# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1092 pd=1.36 as=0.0567 ps=0.69 w=0.42 l=0.15
+X139 a_19577_39095# a_19202_39461# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.169 pd=1.82 as=0.169 ps=1.82 w=0.65 l=0.15
+X140 a_3919_39069# rst_n VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0567 pd=0.69 as=0.0819 ps=0.81 w=0.42 l=0.15
+X141 a_8815_1066# a_8767_1288# a_7447_1066# VGND sky130_fd_pr__nfet_01v8 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=0.15
+X142 VDPWR a_9448_39095# a_9623_39069# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.1134 pd=1.38 as=0.0567 ps=0.69 w=0.42 l=0.15
+X143 a_8127_1333# a_7487_1288# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.169 pd=1.82 as=0.169 ps=1.82 w=0.65 l=0.15
+X144 a_14400_39095# a_13873_39095# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0651 pd=0.73 as=0.1092 ps=1.36 w=0.42 l=0.15
+X145 a_22292_39095# a_22075_39095# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.2173 pd=2.17 as=0.19265 ps=1.415 w=0.82 l=0.25
+X146 a_7535_1066# VGND sky130_fd_pr__cap_mim_m3_1 l=14 w=14
+X147 VDPWR a_4397_39095# a_25510_39345# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.14575 pd=1.335 as=0.0441 ps=0.63 w=0.42 l=0.15
+X148 a_12305_39095# a_12139_39095# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.1664 pd=1.8 as=0.0864 ps=0.91 w=0.64 l=0.15
+X149 VDPWR a_21523_39345# a_24314_39345# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.14575 pd=1.335 as=0.0441 ps=0.63 w=0.42 l=0.15
+X150 a_6329_39095# a_5851_39069# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.26 pd=2.52 as=0.3012 ps=2.66 w=1 l=0.15
+X151 uio_oe[4] VGND sky130_fd_pr__res_generic_po w=0.48 l=0.045
+X152 a_13574_39095# rst_n VGND VGND sky130_fd_pr__nfet_01v8 ad=0.06405 pd=0.725 as=0.12495 ps=1.015 w=0.42 l=0.15
+X153 VDPWR a_14806_44273# sky130_fd_pr__res_generic_po w=0.48 l=0.045
+X154 a_11450_39461# a_10373_39095# a_11288_39095# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0567 pd=0.69 as=0.0588 ps=0.7 w=0.42 l=0.15
+X155 a_6951_39095# a_6435_39095# a_6856_39095# VGND sky130_fd_pr__special_nfet_01v8 ad=0.0594 pd=0.69 as=0.066 ps=0.745 w=0.36 l=0.15
+X156 a_6980_8306# a_2415_1066# a_2685_8480# VGND sky130_fd_pr__nfet_01v8_lvt ad=1.45 pd=10.58 as=1.45 ps=10.58 w=5 l=1
+X157 VDPWR a_14713_39337# a_14603_39461# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.07035 pd=0.755 as=0.1155 ps=0.97 w=0.42 l=0.15
+X158 VDPWR a_17014_44273# sky130_fd_pr__res_generic_po w=0.48 l=0.045
+X159 a_3744_39095# a_2663_39095# a_3397_39337# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0588 pd=0.7 as=0.12915 ps=1.185 w=0.42 l=0.15
+X160 a_15235_39069# a_15060_39095# a_15414_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.1092 pd=1.36 as=0.06405 ps=0.725 w=0.42 l=0.15
+X161 VGND clk a_4595_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.0567 pd=0.69 as=0.1092 ps=1.36 w=0.42 l=0.15
+X162 VDPWR clk a_2663_39095# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0864 pd=0.91 as=0.1664 ps=1.8 w=0.64 l=0.15
+X163 a_9407_1333# a_8767_1288# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.26 pd=2.52 as=0.26 ps=2.52 w=1 l=0.15
+X164 a_23620_1066# a_19055_1066# a_23362_1066# VGND sky130_fd_pr__nfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=1
+X165 a_13873_39095# a_13395_39069# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.169 pd=1.82 as=0.2087 ps=2.02 w=0.65 l=0.15
+X166 uio_out[2] VGND sky130_fd_pr__res_generic_po w=0.48 l=0.045
+X167 a_8169_39095# a_7691_39069# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.169 pd=1.82 as=0.2087 ps=2.02 w=0.65 l=0.15
+X168 a_16427_39095# a_15911_39095# a_16332_39095# VGND sky130_fd_pr__special_nfet_01v8 ad=0.0594 pd=0.69 as=0.066 ps=0.745 w=0.36 l=0.15
+X169 a_3275_39095# a_2829_39095# a_3179_39095# VGND sky130_fd_pr__special_nfet_01v8 ad=0.1401 pd=1.1 as=0.0594 ps=0.69 w=0.36 l=0.15
+X170 a_16332_39095# a_15713_39095# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0651 pd=0.73 as=0.1092 ps=1.36 w=0.42 l=0.15
+X171 a_8991_39461# rst_n VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.1092 pd=1.36 as=0.07035 ps=0.755 w=0.42 l=0.15
+X172 a_18001_39095# a_17971_39069# a_17751_39461# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0567 pd=0.69 as=0.1092 ps=1.36 w=0.42 l=0.15
+X173 a_25679_39095# a_25428_39345# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.34 pd=2.68 as=0.14575 ps=1.335 w=1 l=0.15
+X174 a_2415_1066# a_3007_1333# ua[0] VGND sky130_fd_pr__nfet_01v8 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=0.15
+X175 a_23026_39095# ui_in[1] VGND VGND sky130_fd_pr__nfet_01v8 ad=0.169 pd=1.82 as=0.169 ps=1.82 w=0.65 l=0.15
+X176 VDPWR a_21523_39345# a_22075_39095# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.19265 pd=1.415 as=0.27 ps=2.54 w=1 l=0.15
+X177 a_21320_8342# a_12400_15981# a_18007_8342# VDPWR sky130_fd_pr__pfet_01v8_lvt ad=0.58 pd=4.58 as=0.58 ps=4.58 w=2 l=2
+X178 a_7691_39069# rst_n VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0567 pd=0.69 as=0.0819 ps=0.81 w=0.42 l=0.15
+X179 VGND a_7487_1288# a_27043_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.097 pd=0.975 as=0.1092 ps=1.36 w=0.42 l=0.15
+X180 a_6980_8306# a_2367_1288# a_18007_8342# VDPWR sky130_fd_pr__pfet_01v8 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=0.15
+X181 a_20360_8342# a_12400_15981# a_17367_8342# VDPWR sky130_fd_pr__pfet_01v8_lvt ad=0.58 pd=4.58 as=0.58 ps=4.58 w=2 l=2
+X182 VDPWR a_16462_44273# sky130_fd_pr__res_generic_po w=0.48 l=0.045
+X183 a_12400_15981# a_12400_15981# VDPWR VDPWR sky130_fd_pr__pfet_01v8_lvt ad=0.145 pd=1.58 as=0.145 ps=1.58 w=0.5 l=8
+X184 VGND clk a_12139_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.0567 pd=0.69 as=0.1092 ps=1.36 w=0.42 l=0.15
+X185 a_5219_39461# a_4595_39095# a_5111_39095# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.1155 pd=0.97 as=0.07245 ps=0.765 w=0.42 l=0.15
+X186 a_24175_8306# a_20360_8342# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X187 a_7169_39337# a_6951_39095# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.12915 pd=1.185 as=0.2184 ps=2.2 w=0.84 l=0.15
+X188 a_5016_39095# a_4397_39095# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.066 pd=0.745 as=0.2205 ps=1.89 w=0.42 l=0.15
+X189 a_5676_39095# a_4595_39095# a_5329_39337# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0588 pd=0.7 as=0.12915 ps=1.185 w=0.42 l=0.15
+X190 a_17167_39069# a_16992_39095# a_17346_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.1092 pd=1.36 as=0.06405 ps=0.725 w=0.42 l=0.15
+X191 a_12400_15981# a_7165_20055# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X192 a_7447_1066# a_21320_8342# VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=1.5
+X193 a_18481_39411# a_15713_39095# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.1092 pd=1.36 as=0.0567 ps=0.69 w=0.42 l=0.15
+X194 VGND rst_n a_14757_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.1346 pd=1.15 as=0.0441 ps=0.63 w=0.42 l=0.15
+X195 a_8979_39095# a_8533_39095# a_8883_39095# VGND sky130_fd_pr__special_nfet_01v8 ad=0.1401 pd=1.1 as=0.0594 ps=0.69 w=0.36 l=0.15
+X196 a_5329_39337# a_5111_39095# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.0999 pd=0.985 as=0.1346 ps=1.15 w=0.64 l=0.15
+X197 a_6045_12380# a_4925_12380# VGND sky130_fd_pr__res_xhigh_po_0p35 l=17.5
+X198 VGND rst_n a_10985_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.1346 pd=1.15 as=0.0441 ps=0.63 w=0.42 l=0.15
+X199 a_10723_39095# a_10207_39095# a_10628_39095# VGND sky130_fd_pr__special_nfet_01v8 ad=0.0594 pd=0.69 as=0.066 ps=0.745 w=0.36 l=0.15
+X200 VDPWR a_15235_39069# a_15222_39461# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0819 pd=0.81 as=0.0567 ps=0.69 w=0.42 l=0.15
+X201 a_10628_39095# a_10101_39095# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0651 pd=0.73 as=0.1092 ps=1.36 w=0.42 l=0.15
+X202 a_3287_39461# rst_n VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.1092 pd=1.36 as=0.07035 ps=0.755 w=0.42 l=0.15
+X203 a_15169_39095# a_13979_39095# a_15060_39095# VGND sky130_fd_pr__special_nfet_01v8 ad=0.0669 pd=0.75 as=0.0711 ps=0.755 w=0.36 l=0.15
+X204 a_22292_39095# a_22075_39095# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.17225 pd=1.83 as=0.1228 ps=1.065 w=0.65 l=0.25
+X205 a_21370_39095# a_21115_39095# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.495 pd=2.99 as=0.2726 ps=1.61 w=1 l=0.15
+X206 VDPWR a_13873_39095# a_17751_39461# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0567 pd=0.69 as=0.1092 ps=1.36 w=0.42 l=0.15
+X207 a_5851_39069# a_5676_39095# a_6030_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.1092 pd=1.36 as=0.06405 ps=0.725 w=0.42 l=0.15
+X208 a_16689_39095# a_16645_39337# a_16523_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.0441 pd=0.63 as=0.1401 ps=1.1 w=0.42 l=0.15
+X209 uo_out[5] VGND sky130_fd_pr__res_generic_po w=0.48 l=0.045
+X210 uio_oe[0] VGND sky130_fd_pr__res_generic_po w=0.48 l=0.045
+X211 VDPWR a_27043_39095# uo_out[1] VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.265 pd=2.53 as=0.135 ps=1.27 w=1 l=0.15
+X212 a_6980_8306# a_9840_15981# VDPWR VDPWR sky130_fd_pr__pfet_01v8_lvt ad=0.58 pd=4.58 as=0.58 ps=4.58 w=2 l=4
+X213 VDPWR clk a_15911_39095# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0864 pd=0.91 as=0.1664 ps=1.8 w=0.64 l=0.15
+X214 a_6601_39095# a_6435_39095# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1092 pd=1.36 as=0.0567 ps=0.69 w=0.42 l=0.15
+X215 a_11463_39069# a_11288_39095# a_11642_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.1092 pd=1.36 as=0.06405 ps=0.725 w=0.42 l=0.15
+X216 a_16523_39095# a_16077_39095# a_16427_39095# VGND sky130_fd_pr__special_nfet_01v8 ad=0.1401 pd=1.1 as=0.0594 ps=0.69 w=0.36 l=0.15
+X217 a_24655_8306# a_20360_8342# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X218 a_12873_39337# a_12655_39095# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.0999 pd=0.985 as=0.1346 ps=1.15 w=0.64 l=0.15
+X219 a_3179_39095# a_2829_39095# a_3084_39095# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.07245 pd=0.765 as=0.0651 ps=0.73 w=0.42 l=0.15
+X220 a_16080_16017# a_9840_15981# VDPWR VDPWR sky130_fd_pr__pfet_01v8_lvt ad=0.58 pd=4.58 as=0.58 ps=4.58 w=2 l=4
+X221 a_20317_39345# a_20230_39247# a_20235_39345# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.105 pd=1.21 as=0.26 ps=2.52 w=1 l=0.15
+X222 VGND a_26675_39095# uo_out[0] VGND sky130_fd_pr__nfet_01v8 ad=0.17225 pd=1.83 as=0.08775 ps=0.92 w=0.65 l=0.15
+X223 a_12655_39095# a_12139_39095# a_12560_39095# VGND sky130_fd_pr__special_nfet_01v8 ad=0.0594 pd=0.69 as=0.066 ps=0.745 w=0.36 l=0.15
+X224 VDPWR a_17167_39069# a_17154_39461# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0819 pd=0.81 as=0.0567 ps=0.69 w=0.42 l=0.15
+X225 a_9060_8306# a_2367_1288# a_17367_8342# VDPWR sky130_fd_pr__pfet_01v8 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=0.15
+X226 a_5219_39461# rst_n VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.1092 pd=1.36 as=0.07035 ps=0.755 w=0.42 l=0.15
+X227 a_8991_39461# a_8367_39095# a_8883_39095# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.1155 pd=0.97 as=0.07245 ps=0.765 w=0.42 l=0.15
+X228 VDPWR a_10390_44273# sky130_fd_pr__res_generic_po w=0.48 l=0.045
+X229 a_23620_1066# a_23620_1066# VDPWR VDPWR sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=1
+X230 a_18474_39145# ui_in[2] a_18481_39411# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0567 pd=0.69 as=0.1079 ps=1.36 w=0.42 l=0.15
+X231 uo_out[6] VGND sky130_fd_pr__res_generic_po w=0.48 l=0.045
+X232 a_2829_39095# a_2663_39095# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1092 pd=1.36 as=0.0567 ps=0.69 w=0.42 l=0.15
+X233 a_3695_1066# a_2367_1288# ua[0] VGND sky130_fd_pr__nfet_01v8 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=0.15
+X234 a_10985_39095# a_10941_39337# a_10819_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.0441 pd=0.63 as=0.1401 ps=1.1 w=0.42 l=0.15
+X235 a_10101_39095# a_9623_39069# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.26 pd=2.52 as=0.3012 ps=2.66 w=1 l=0.15
+X236 a_15414_39095# rst_n VGND VGND sky130_fd_pr__nfet_01v8 ad=0.06405 pd=0.725 as=0.12495 ps=1.015 w=0.42 l=0.15
+X237 VGND a_15235_39069# a_15169_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.12495 pd=1.015 as=0.0669 ps=0.75 w=0.42 l=0.15
+X238 a_7447_1066# a_7165_20055# VGND VGND sky130_fd_pr__nfet_01v8 ad=1.45 pd=10.58 as=1.45 ps=10.58 w=5 l=4
+X239 VGND clk a_6435_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.0567 pd=0.69 as=0.1092 ps=1.36 w=0.42 l=0.15
+X240 VDPWR a_19990_39095# a_20317_39345# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.26 pd=2.52 as=0.105 ps=1.21 w=1 l=0.15
+X241 a_9060_8306# a_3695_1066# a_8802_8306# VGND sky130_fd_pr__nfet_01v8_lvt ad=1.45 pd=10.58 as=1.45 ps=10.58 w=5 l=1
+X242 a_8533_39095# a_8367_39095# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1092 pd=1.36 as=0.0567 ps=0.69 w=0.42 l=0.15
+X243 a_13395_39069# rst_n VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0567 pd=0.69 as=0.0819 ps=0.81 w=0.42 l=0.15
+X244 a_15713_39095# a_15235_39069# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.169 pd=1.82 as=0.2087 ps=2.02 w=0.65 l=0.15
+X245 a_6045_20055# a_4925_20055# VGND sky130_fd_pr__res_xhigh_po_0p35 l=17.5
+X246 a_2367_1288# a_3007_1333# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.135 pd=1.27 as=0.26 ps=2.52 w=1 l=0.15
+X247 a_18474_39145# ui_in[2] a_18392_39145# VGND sky130_fd_pr__nfet_01v8 ad=0.0567 pd=0.69 as=0.1092 ps=1.36 w=0.42 l=0.15
+X248 VDPWR a_11463_39069# a_11450_39461# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0819 pd=0.81 as=0.0567 ps=0.69 w=0.42 l=0.15
+X249 a_7447_1066# a_7165_20055# VGND VGND sky130_fd_pr__nfet_01v8 ad=1.45 pd=10.58 as=1.45 ps=10.58 w=5 l=4
+X250 a_12873_39337# a_12655_39095# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.12915 pd=1.185 as=0.2184 ps=2.2 w=0.84 l=0.15
+X251 VDPWR a_7630_44273# sky130_fd_pr__res_generic_po w=0.48 l=0.045
+X252 a_19990_39095# a_19577_39095# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.169 pd=1.82 as=0.169 ps=1.82 w=0.65 l=0.15
+X253 a_16077_39095# a_15911_39095# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.1664 pd=1.8 as=0.0864 ps=0.91 w=0.64 l=0.15
+X254 a_7165_20055# a_7165_20055# VGND VGND sky130_fd_pr__nfet_01v8 ad=1.45 pd=10.58 as=1.45 ps=10.58 w=5 l=4
+X255 a_21523_39345# a_21370_39095# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.08775 pd=0.92 as=0.169 ps=1.82 w=0.65 l=0.15
+X256 a_17346_39095# rst_n VGND VGND sky130_fd_pr__nfet_01v8 ad=0.06405 pd=0.725 as=0.12495 ps=1.015 w=0.42 l=0.15
+X257 VDPWR a_2424_39247# a_18647_39411# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0567 pd=0.69 as=0.09013 ps=0.995 w=0.42 l=0.15
+X258 VDPWR a_10942_44273# sky130_fd_pr__res_generic_po w=0.48 l=0.045
+X259 a_6951_39095# a_6601_39095# a_6856_39095# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.07245 pd=0.765 as=0.0651 ps=0.73 w=0.42 l=0.15
+X260 a_17917_39461# ui_in[2] a_18001_39095# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.1079 pd=1.36 as=0.0567 ps=0.69 w=0.42 l=0.15
+X261 VDPWR a_13150_44273# sky130_fd_pr__res_generic_po w=0.48 l=0.045
+X262 a_3084_39095# a_2510_39095# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.066 pd=0.745 as=0.2205 ps=1.89 w=0.42 l=0.15
+X263 VGND clk a_8367_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.0567 pd=0.69 as=0.1092 ps=1.36 w=0.42 l=0.15
+X264 a_7516_39095# a_6435_39095# a_7169_39337# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0588 pd=0.7 as=0.12915 ps=1.185 w=0.42 l=0.15
+X265 a_10205_12380# a_8802_8306# VGND sky130_fd_pr__res_xhigh_po_0p35 l=17.5
+X266 a_2424_39247# a_17167_39069# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.169 pd=1.82 as=0.2087 ps=2.02 w=0.65 l=0.15
+X267 a_7169_39337# a_6951_39095# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.0999 pd=0.985 as=0.1346 ps=1.15 w=0.64 l=0.15
+X268 VDPWR a_7516_39095# a_7691_39069# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.1134 pd=1.38 as=0.0567 ps=0.69 w=0.42 l=0.15
+X269 a_12751_39095# a_12305_39095# a_12655_39095# VGND sky130_fd_pr__special_nfet_01v8 ad=0.1401 pd=1.1 as=0.0594 ps=0.69 w=0.36 l=0.15
+X270 a_7047_39095# a_6601_39095# a_6951_39095# VGND sky130_fd_pr__special_nfet_01v8 ad=0.1401 pd=1.1 as=0.0594 ps=0.69 w=0.36 l=0.15
+X271 uio_oe[5] VGND sky130_fd_pr__res_generic_po w=0.48 l=0.045
+X272 a_3695_1066# a_3007_1333# ua[1] VGND sky130_fd_pr__nfet_01v8 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=0.15
+X273 a_19055_1066# a_8127_1333# a_8815_1066# VDPWR sky130_fd_pr__pfet_01v8 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=0.15
+X274 a_12305_39095# a_12139_39095# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1092 pd=1.36 as=0.0567 ps=0.69 w=0.42 l=0.15
+X275 a_10373_39095# a_10207_39095# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.1664 pd=1.8 as=0.0864 ps=0.91 w=0.64 l=0.15
+X276 a_24655_8306# a_2367_1288# a_22902_8306# VGND sky130_fd_pr__nfet_01v8 ad=0.145 pd=1.58 as=0.145 ps=1.58 w=0.5 l=0.15
+X277 a_4397_39095# a_3919_39069# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.26 pd=2.52 as=0.3012 ps=2.66 w=1 l=0.15
+X278 a_19055_1066# a_8767_1288# a_7535_1066# VGND sky130_fd_pr__nfet_01v8 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=0.15
+X279 uio_out[7] VGND sky130_fd_pr__res_generic_po w=0.48 l=0.045
+X280 a_11642_39095# rst_n VGND VGND sky130_fd_pr__nfet_01v8 ad=0.06405 pd=0.725 as=0.12495 ps=1.015 w=0.42 l=0.15
+X281 VDPWR a_5851_39069# a_5838_39461# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0819 pd=0.81 as=0.0567 ps=0.69 w=0.42 l=0.15
+X282 VDPWR a_3397_39337# a_3287_39461# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.07035 pd=0.755 as=0.1155 ps=0.97 w=0.42 l=0.15
+X283 a_19202_39461# ui_in[3] a_18001_39095# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.09207 pd=0.99 as=0.1092 ps=1.36 w=0.42 l=0.15
+X284 a_5785_39095# a_4595_39095# a_5676_39095# VGND sky130_fd_pr__special_nfet_01v8 ad=0.0669 pd=0.75 as=0.0711 ps=0.755 w=0.36 l=0.15
+X285 VDPWR a_2367_1288# a_26675_39095# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.149 pd=1.325 as=0.1664 ps=1.8 w=0.64 l=0.15
+X286 a_18558_39145# a_15713_39095# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1092 pd=1.36 as=0.0567 ps=0.69 w=0.42 l=0.15
+X287 a_23404_39345# a_23026_39095# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.0567 pd=0.69 as=0.1092 ps=1.36 w=0.42 l=0.15
+X288 a_8788_39095# a_8169_39095# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.066 pd=0.745 as=0.2205 ps=1.89 w=0.42 l=0.15
+X289 VDPWR clk a_13979_39095# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0864 pd=0.91 as=0.1664 ps=1.8 w=0.64 l=0.15
+X290 VGND clk a_2663_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.0567 pd=0.69 as=0.1092 ps=1.36 w=0.42 l=0.15
+X291 a_7487_1288# a_23404_39345# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.169 pd=1.82 as=0.10025 ps=0.985 w=0.65 l=0.15
+X292 uio_oe[6] VGND sky130_fd_pr__res_generic_po w=0.48 l=0.045
+X293 a_11941_39095# a_11463_39069# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.169 pd=1.82 as=0.2087 ps=2.02 w=0.65 l=0.15
+X294 a_9101_39337# a_8883_39095# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.0999 pd=0.985 as=0.1346 ps=1.15 w=0.64 l=0.15
+X295 a_9610_39461# a_8533_39095# a_9448_39095# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0567 pd=0.69 as=0.0588 ps=0.7 w=0.42 l=0.15
+X296 VDPWR a_13702_44273# sky130_fd_pr__res_generic_po w=0.48 l=0.045
+X297 a_14495_39095# a_13979_39095# a_14400_39095# VGND sky130_fd_pr__special_nfet_01v8 ad=0.0594 pd=0.69 as=0.066 ps=0.745 w=0.36 l=0.15
+X298 a_11325_12380# a_10205_12380# VGND sky130_fd_pr__res_xhigh_po_0p35 l=17.5
+X299 a_12763_39461# rst_n VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.1092 pd=1.36 as=0.07035 ps=0.755 w=0.42 l=0.15
+X300 VDPWR a_9101_39337# a_8991_39461# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.07035 pd=0.755 as=0.1155 ps=0.97 w=0.42 l=0.15
+X301 a_7059_39461# rst_n VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.1092 pd=1.36 as=0.07035 ps=0.755 w=0.42 l=0.15
+X302 a_24232_39345# a_23026_39095# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.0567 pd=0.69 as=0.1092 ps=1.36 w=0.42 l=0.15
+X303 a_5676_39095# a_4761_39095# a_5329_39337# VGND sky130_fd_pr__special_nfet_01v8 ad=0.0711 pd=0.755 as=0.0999 ps=0.985 w=0.36 l=0.15
+X304 VDPWR clk a_10207_39095# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0864 pd=0.91 as=0.1664 ps=1.8 w=0.64 l=0.15
+X305 a_8767_1288# a_24232_39345# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.169 pd=1.82 as=0.10025 ps=0.985 w=0.65 l=0.15
+X306 VDPWR a_11288_39095# a_11463_39069# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.1134 pd=1.38 as=0.0567 ps=0.69 w=0.42 l=0.15
+X307 uio_out[4] VGND sky130_fd_pr__res_generic_po w=0.48 l=0.045
+X308 VDPWR a_5329_39337# a_5219_39461# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.07035 pd=0.755 as=0.1155 ps=0.97 w=0.42 l=0.15
+X309 a_3287_39461# a_2663_39095# a_3179_39095# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.1155 pd=0.97 as=0.07245 ps=0.765 w=0.42 l=0.15
+X310 a_3007_1333# a_25679_39095# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.135 pd=1.27 as=0.26 ps=2.52 w=1 l=0.15
+X311 a_18647_39411# a_17971_39069# a_18474_39145# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.09013 pd=0.995 as=0.0567 ps=0.69 w=0.42 l=0.15
+X312 a_21320_8342# a_7447_1066# sky130_fd_pr__cap_mim_m3_1 l=28 w=28
+X313 a_15235_39069# rst_n VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0567 pd=0.69 as=0.0819 ps=0.81 w=0.42 l=0.15
+X314 VDPWR a_22292_39095# a_22403_39095# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.2726 pd=1.61 as=0.2173 ps=2.17 w=0.82 l=0.25
+X315 VDPWR a_16992_39095# a_17167_39069# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.1134 pd=1.38 as=0.0567 ps=0.69 w=0.42 l=0.15
+X316 VDPWR ui_in[2] a_17971_39069# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.1079 pd=1.36 as=0.1083 ps=1.36 w=0.42 l=0.15
+X317 a_12655_39095# a_12305_39095# a_12560_39095# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.07245 pd=0.765 as=0.0651 ps=0.73 w=0.42 l=0.15
+X318 VDPWR a_20235_39345# a_20787_39095# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.19265 pd=1.415 as=0.27 ps=2.54 w=1 l=0.15
+X319 VGND a_5851_39069# a_5785_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.12495 pd=1.015 as=0.0669 ps=0.75 w=0.42 l=0.15
+X320 a_2510_39095# a_2424_39247# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.169 pd=1.82 as=0.169 ps=1.82 w=0.65 l=0.15
+X321 a_3397_39337# a_3179_39095# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.0999 pd=0.985 as=0.1346 ps=1.15 w=0.64 l=0.15
+X322 a_6980_8306# a_3007_1333# a_17367_8342# VDPWR sky130_fd_pr__pfet_01v8 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=0.15
+X323 a_13220_39095# a_12305_39095# a_12873_39337# VGND sky130_fd_pr__special_nfet_01v8 ad=0.0711 pd=0.755 as=0.0999 ps=0.985 w=0.36 l=0.15
+X324 a_13220_39095# a_12139_39095# a_12873_39337# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0588 pd=0.7 as=0.12915 ps=1.185 w=0.42 l=0.15
+X325 a_12445_12380# a_11325_12380# VGND sky130_fd_pr__res_xhigh_po_0p35 l=17.5
+X326 a_20360_8342# a_16080_16017# a_21782_8306# VGND sky130_fd_pr__nfet_01v8 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X327 a_8815_1066# a_9407_1333# a_7447_1066# VDPWR sky130_fd_pr__pfet_01v8 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=0.15
+X328 a_14757_39095# a_14713_39337# a_14591_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.0441 pd=0.63 as=0.1401 ps=1.1 w=0.42 l=0.15
+X329 VDPWR a_13220_39095# a_13395_39069# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.1134 pd=1.38 as=0.0567 ps=0.69 w=0.42 l=0.15
+X330 VGND rst_n a_9145_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.1346 pd=1.15 as=0.0441 ps=0.63 w=0.42 l=0.15
+X331 VDPWR a_7078_44273# sky130_fd_pr__res_generic_po w=0.48 l=0.045
+X332 a_8788_39095# a_8169_39095# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0651 pd=0.73 as=0.1092 ps=1.36 w=0.42 l=0.15
+X333 a_5111_39095# a_4595_39095# a_5016_39095# VGND sky130_fd_pr__special_nfet_01v8 ad=0.0594 pd=0.69 as=0.066 ps=0.745 w=0.36 l=0.15
+X334 uio_oe[1] VGND sky130_fd_pr__res_generic_po w=0.48 l=0.045
+X335 VDPWR a_3007_1333# a_2367_1288# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.26 pd=2.52 as=0.135 ps=1.27 w=1 l=0.15
+X336 a_25234_39095# ui_in[0] VGND VGND sky130_fd_pr__nfet_01v8 ad=0.169 pd=1.82 as=0.169 ps=1.82 w=0.65 l=0.15
+X337 a_18558_39145# a_17971_39069# a_18474_39145# VGND sky130_fd_pr__nfet_01v8 ad=0.10795 pd=1.36 as=0.0567 ps=0.69 w=0.42 l=0.15
+X338 a_23362_1066# a_7165_20055# VGND VGND sky130_fd_pr__nfet_01v8 ad=1.45 pd=10.58 as=1.45 ps=10.58 w=5 l=4
+X339 VGND clk a_15911_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.0567 pd=0.69 as=0.1092 ps=1.36 w=0.42 l=0.15
+X340 ua[2] ua[2] a_23362_1066# VGND sky130_fd_pr__nfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=1
+X341 uio_out[3] VGND sky130_fd_pr__res_generic_po w=0.48 l=0.045
+X342 a_17167_39069# rst_n VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0567 pd=0.69 as=0.0819 ps=0.81 w=0.42 l=0.15
+X343 a_14591_39095# a_14145_39095# a_14495_39095# VGND sky130_fd_pr__special_nfet_01v8 ad=0.1401 pd=1.1 as=0.0594 ps=0.69 w=0.36 l=0.15
+X344 uo_out[0] a_26675_39095# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.135 pd=1.27 as=0.149 ps=1.325 w=1 l=0.15
+X345 VGND a_19577_39095# a_21523_39345# VGND sky130_fd_pr__nfet_01v8 ad=0.169 pd=1.82 as=0.08775 ps=0.92 w=0.65 l=0.15
+X346 a_5016_39095# a_4397_39095# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0651 pd=0.73 as=0.1092 ps=1.36 w=0.42 l=0.15
+X347 a_20230_39247# a_22403_39095# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.2079 pd=1.83 as=0.1856 ps=1.26 w=0.42 l=0.15
+X348 VDPWR a_25679_39095# a_3007_1333# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.26 pd=2.52 as=0.135 ps=1.27 w=1 l=0.15
+X349 a_9623_39069# a_9448_39095# a_9802_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.1092 pd=1.36 as=0.06405 ps=0.725 w=0.42 l=0.15
+X350 uio_oe[2] VGND sky130_fd_pr__res_generic_po w=0.48 l=0.045
+X351 VGND a_2424_39247# a_18392_39145# VGND sky130_fd_pr__nfet_01v8 ad=0.0567 pd=0.69 as=0.1079 ps=1.36 w=0.42 l=0.15
+X352 a_7447_1066# a_21320_8342# VDPWR VDPWR sky130_fd_pr__pfet_01v8 ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=1.5
+X353 a_19577_39095# a_19202_39461# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.26 pd=2.52 as=0.26 ps=2.52 w=1 l=0.15
+X354 VDPWR a_15910_44273# sky130_fd_pr__res_generic_po w=0.48 l=0.045
+X355 a_8127_1333# a_7487_1288# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.26 pd=2.52 as=0.26 ps=2.52 w=1 l=0.15
+X356 a_10819_39095# a_10373_39095# a_10723_39095# VGND sky130_fd_pr__special_nfet_01v8 ad=0.1401 pd=1.1 as=0.0594 ps=0.69 w=0.36 l=0.15
+X357 VGND rst_n a_3441_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.1346 pd=1.15 as=0.0441 ps=0.63 w=0.42 l=0.15
+X358 a_6045_12380# a_12445_12380# VGND sky130_fd_pr__res_xhigh_po_0p35 l=17.5
+X359 a_21320_8342# a_16080_16017# a_22902_8306# VGND sky130_fd_pr__nfet_01v8 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X360 a_7625_39095# a_6435_39095# a_7516_39095# VGND sky130_fd_pr__special_nfet_01v8 ad=0.0669 pd=0.75 as=0.0711 ps=0.755 w=0.36 l=0.15
+X361 uo_out[1] a_27043_39095# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.08775 pd=0.92 as=0.097 ps=0.975 w=0.65 l=0.15
+X362 a_12560_39095# a_11941_39095# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.066 pd=0.745 as=0.2205 ps=1.89 w=0.42 l=0.15
+X363 a_5373_39095# a_5329_39337# a_5207_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.0441 pd=0.63 as=0.1401 ps=1.1 w=0.42 l=0.15
+X364 uio_out[0] VGND sky130_fd_pr__res_generic_po w=0.48 l=0.045
+X365 a_23362_1066# a_7165_20055# VGND VGND sky130_fd_pr__nfet_01v8 ad=1.45 pd=10.58 as=1.45 ps=10.58 w=5 l=4
+X366 a_11463_39069# rst_n VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0567 pd=0.69 as=0.0819 ps=0.81 w=0.42 l=0.15
+X367 a_16645_39337# a_16427_39095# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.0999 pd=0.985 as=0.1346 ps=1.15 w=0.64 l=0.15
+X368 VGND a_22292_39095# a_22403_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.1856 pd=1.26 as=0.17225 ps=1.83 w=0.65 l=0.25
+X369 a_2415_1066# a_2367_1288# ua[1] VGND sky130_fd_pr__nfet_01v8 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=0.15
+X370 a_3695_1066# a_3007_1333# ua[0] VDPWR sky130_fd_pr__pfet_01v8 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=0.15
+X371 a_7516_39095# a_6601_39095# a_7169_39337# VGND sky130_fd_pr__special_nfet_01v8 ad=0.0711 pd=0.755 as=0.0999 ps=0.985 w=0.36 l=0.15
+X372 a_16077_39095# a_15911_39095# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1092 pd=1.36 as=0.0567 ps=0.69 w=0.42 l=0.15
+X373 a_10941_39337# a_10723_39095# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.12915 pd=1.185 as=0.2184 ps=2.2 w=0.84 l=0.15
+X374 VGND a_20235_39345# a_23404_39345# VGND sky130_fd_pr__nfet_01v8 ad=0.10025 pd=0.985 as=0.0567 ps=0.69 w=0.42 l=0.15
+X375 a_14145_39095# a_13979_39095# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.1664 pd=1.8 as=0.0864 ps=0.91 w=0.64 l=0.15
+X376 a_13873_39095# a_13395_39069# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.26 pd=2.52 as=0.3012 ps=2.66 w=1 l=0.15
+X377 a_8169_39095# a_7691_39069# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.26 pd=2.52 as=0.3012 ps=2.66 w=1 l=0.15
+X378 a_19202_39461# ui_in[3] a_18474_39145# VGND sky130_fd_pr__nfet_01v8 ad=0.15102 pd=1.285 as=0.1092 ps=1.36 w=0.42 l=0.15
+X379 a_9840_15981# a_7165_20055# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X380 VGND rst_n a_5373_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.1346 pd=1.15 as=0.0441 ps=0.63 w=0.42 l=0.15
+X381 VDPWR a_9623_39069# a_9610_39461# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0819 pd=0.81 as=0.0567 ps=0.69 w=0.42 l=0.15
+X382 a_3805_20055# a_2685_20055# VGND sky130_fd_pr__res_xhigh_po_0p35 l=17.5
+X383 VDPWR a_12873_39337# a_12763_39461# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.07035 pd=0.755 as=0.1155 ps=0.97 w=0.42 l=0.15
+X384 a_9557_39095# a_8367_39095# a_9448_39095# VGND sky130_fd_pr__special_nfet_01v8 ad=0.0669 pd=0.75 as=0.0711 ps=0.755 w=0.36 l=0.15
+X385 VDPWR a_7169_39337# a_7059_39461# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.07035 pd=0.755 as=0.1155 ps=0.97 w=0.42 l=0.15
+X386 VGND a_4397_39095# a_25428_39345# VGND sky130_fd_pr__nfet_01v8 ad=0.10025 pd=0.985 as=0.0567 ps=0.69 w=0.42 l=0.15
+X387 a_23026_39095# ui_in[1] VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.26 pd=2.52 as=0.26 ps=2.52 w=1 l=0.15
+X388 VDPWR a_9286_44273# sky130_fd_pr__res_generic_po w=0.48 l=0.045
+X389 VGND a_21523_39345# a_24232_39345# VGND sky130_fd_pr__nfet_01v8 ad=0.10025 pd=0.985 as=0.0567 ps=0.69 w=0.42 l=0.15
+X390 a_6329_39095# a_5851_39069# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.169 pd=1.82 as=0.2087 ps=2.02 w=0.65 l=0.15
+X391 a_14495_39095# a_14145_39095# a_14400_39095# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.07245 pd=0.765 as=0.0651 ps=0.73 w=0.42 l=0.15
+X392 VGND a_7691_39069# a_7625_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.12495 pd=1.015 as=0.0669 ps=0.75 w=0.42 l=0.15
+X393 VDPWR a_12598_44273# sky130_fd_pr__res_generic_po w=0.48 l=0.045
+X394 a_24175_8306# a_2367_1288# a_21782_8306# VGND sky130_fd_pr__nfet_01v8 ad=0.145 pd=1.58 as=0.145 ps=1.58 w=0.5 l=0.15
+X395 uo_out[7] VGND sky130_fd_pr__res_generic_po w=0.48 l=0.045
+X396 a_16535_39461# rst_n VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.1092 pd=1.36 as=0.07035 ps=0.755 w=0.42 l=0.15
+X397 VGND a_2367_1288# a_26675_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.097 pd=0.975 as=0.1092 ps=1.36 w=0.42 l=0.15
+X398 a_16645_39337# a_16427_39095# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.12915 pd=1.185 as=0.2184 ps=2.2 w=0.84 l=0.15
+X399 a_9448_39095# a_8533_39095# a_9101_39337# VGND sky130_fd_pr__special_nfet_01v8 ad=0.0711 pd=0.755 as=0.0999 ps=0.985 w=0.36 l=0.15
+X400 ua[2] a_23620_1066# VDPWR VDPWR sky130_fd_pr__pfet_01v8_lvt ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=1
+X401 a_21004_39095# a_20787_39095# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.2173 pd=2.17 as=0.19265 ps=1.415 w=0.82 l=0.25
+X402 a_10373_39095# a_10207_39095# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1092 pd=1.36 as=0.0567 ps=0.69 w=0.42 l=0.15
+X403 uo_out[3] VGND sky130_fd_pr__res_generic_po w=0.48 l=0.045
+X404 a_9407_1333# a_8767_1288# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.169 pd=1.82 as=0.169 ps=1.82 w=0.65 l=0.15
+X405 VDPWR a_15060_39095# a_15235_39069# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.1134 pd=1.38 as=0.0567 ps=0.69 w=0.42 l=0.15
+X406 a_17101_39095# a_15911_39095# a_16992_39095# VGND sky130_fd_pr__special_nfet_01v8 ad=0.0669 pd=0.75 as=0.0711 ps=0.755 w=0.36 l=0.15
+X407 VDPWR a_3919_39069# a_3906_39461# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0819 pd=0.81 as=0.0567 ps=0.69 w=0.42 l=0.15
+X408 a_25428_39345# a_25234_39095# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.0567 pd=0.69 as=0.1092 ps=1.36 w=0.42 l=0.15
+X409 a_3853_39095# a_2663_39095# a_3744_39095# VGND sky130_fd_pr__special_nfet_01v8 ad=0.0669 pd=0.75 as=0.0711 ps=0.755 w=0.36 l=0.15
+X410 a_25679_39095# a_25428_39345# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.169 pd=1.82 as=0.10025 ps=0.985 w=0.65 l=0.15
+X411 VGND clk a_13979_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.0567 pd=0.69 as=0.1092 ps=1.36 w=0.42 l=0.15
+X412 a_12763_39461# a_12139_39095# a_12655_39095# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.1155 pd=0.97 as=0.07245 ps=0.765 w=0.42 l=0.15
+X413 a_7059_39461# a_6435_39095# a_6951_39095# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.1155 pd=0.97 as=0.07245 ps=0.765 w=0.42 l=0.15
+X414 uio_oe[7] VGND sky130_fd_pr__res_generic_po w=0.48 l=0.045
+X415 a_6856_39095# a_6329_39095# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.066 pd=0.745 as=0.2205 ps=1.89 w=0.42 l=0.15
+X416 VGND a_21523_39345# a_22075_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.1228 pd=1.065 as=0.1134 ps=1.38 w=0.42 l=0.15
+X417 a_9802_39095# rst_n VGND VGND sky130_fd_pr__nfet_01v8 ad=0.06405 pd=0.725 as=0.12495 ps=1.015 w=0.42 l=0.15
+X418 a_6030_39095# rst_n VGND VGND sky130_fd_pr__nfet_01v8 ad=0.06405 pd=0.725 as=0.12495 ps=1.015 w=0.42 l=0.15
+X419 a_16427_39095# a_16077_39095# a_16332_39095# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.07245 pd=0.765 as=0.0651 ps=0.73 w=0.42 l=0.15
+X420 a_3084_39095# a_2510_39095# VDPWR VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0651 pd=0.73 as=0.1092 ps=1.36 w=0.42 l=0.15
+X421 VGND a_9623_39069# a_9557_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.12495 pd=1.015 as=0.0669 ps=0.75 w=0.42 l=0.15
+X422 VDPWR a_9838_44273# sky130_fd_pr__res_generic_po w=0.48 l=0.045
+X423 a_13329_39095# a_12139_39095# a_13220_39095# VGND sky130_fd_pr__special_nfet_01v8 ad=0.0669 pd=0.75 as=0.0711 ps=0.755 w=0.36 l=0.15
+X424 a_7165_20055# a_6045_20055# VGND sky130_fd_pr__res_xhigh_po_0p35 l=17.5
+X425 a_16080_16017# a_16080_16017# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=20
+X426 a_16992_39095# a_15911_39095# a_16645_39337# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0588 pd=0.7 as=0.12915 ps=1.185 w=0.42 l=0.15
+X427 a_19055_1066# a_9407_1333# a_7535_1066# VDPWR sky130_fd_pr__pfet_01v8 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=0.15
+X428 VGND clk a_10207_39095# VGND sky130_fd_pr__nfet_01v8 ad=0.0567 pd=0.69 as=0.1092 ps=1.36 w=0.42 l=0.15
+X429 a_6045_12380# a_7165_20055# VGND VGND sky130_fd_pr__nfet_01v8 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=4
+X430 a_7535_1066# a_8127_1333# a_7447_1066# VDPWR sky130_fd_pr__pfet_01v8 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=0.15
+X431 a_3744_39095# a_2829_39095# a_3397_39337# VGND sky130_fd_pr__special_nfet_01v8 ad=0.0711 pd=0.755 as=0.0999 ps=0.985 w=0.36 l=0.15
+X432 a_7447_1066# a_7165_20055# VGND VGND sky130_fd_pr__nfet_01v8 ad=1.45 pd=10.58 as=1.45 ps=10.58 w=5 l=4
+X433 a_5111_39095# a_4761_39095# a_5016_39095# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.07245 pd=0.765 as=0.0651 ps=0.73 w=0.42 l=0.15
+X434 a_3805_12380# a_2685_12380# VGND sky130_fd_pr__res_xhigh_po_0p35 l=17.5
+X435 VDPWR a_26675_39095# uo_out[0] VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.265 pd=2.53 as=0.135 ps=1.27 w=1 l=0.15
+X436 a_3906_39461# a_2829_39095# a_3744_39095# VDPWR sky130_fd_pr__pfet_01v8_hvt ad=0.0567 pd=0.69 as=0.0588 ps=0.7 w=0.42 l=0.15
+X437 a_9060_8306# a_9840_15981# VDPWR VDPWR sky130_fd_pr__pfet_01v8_lvt ad=0.58 pd=4.58 as=0.58 ps=4.58 w=2 l=4
+X438 VDPWR a_15358_44273# sky130_fd_pr__res_generic_po w=0.48 l=0.045
+X439 a_9840_15981# a_9840_15981# VDPWR VDPWR sky130_fd_pr__pfet_01v8_lvt ad=0.58 pd=4.58 as=0.58 ps=4.58 w=2 l=4
+X440 VGND a_19990_39095# a_20235_39345# VGND sky130_fd_pr__nfet_01v8 ad=0.169 pd=1.82 as=0.08775 ps=0.92 w=0.65 l=0.15
+X441 uo_out[2] VGND sky130_fd_pr__res_generic_po w=0.48 l=0.045
+C0 a_21370_39095# a_20317_39345# 0
+C1 a_20235_39345# a_23026_39095# 0.7002f
+C2 a_13574_39095# a_13873_39095# 0
+C3 a_7487_1288# a_20230_39247# 0.00286f
+C4 a_2424_39247# a_18474_39145# 0.06665f
+C5 a_2415_1066# a_10205_12380# 0
+C6 a_10207_39095# a_10723_39095# 0.10647f
+C7 rst_n a_16645_39337# 0.1141f
+C8 rst_n a_9407_1333# 0.22493f
+C9 a_2424_39247# a_17167_39069# 0.06396f
+C10 a_3853_39095# a_4397_39095# 0
+C11 a_14145_39095# a_14400_39095# 0.04878f
+C12 a_14757_39095# rst_n 0.00396f
+C13 a_2424_39247# a_5838_39461# 0
+C14 a_17751_39095# a_17751_39461# 0.00493f
+C15 a_2424_39247# a_18481_39411# 0.03886f
+C16 a_2424_39247# a_14145_39095# 0.01079f
+C17 a_8127_1333# a_24655_8306# 0
+C18 a_8367_39095# a_4397_39095# 0
+C19 a_8883_39095# rst_n 0.09631f
+C20 a_25428_39345# uo_out[0] 0.00372f
+C21 a_16080_16017# a_7447_1066# 3.90118f
+C22 a_16080_16017# a_7165_20055# 7.62519f
+C23 a_2367_1288# a_24655_8306# 1.42355f
+C24 a_3007_1333# a_25234_39095# 0.0505f
+C25 rst_n a_12139_39095# 0.17721f
+C26 a_6856_39095# a_6435_39095# 0.06089f
+C27 VDPWR a_7169_39337# 0.17438f
+C28 a_3179_39095# a_2663_39095# 0.10647f
+C29 a_7487_1288# a_8127_1333# 15.7436f
+C30 ui_in[4] ui_in[5] 0.01551f
+C31 a_24314_39345# a_9407_1333# 0
+C32 a_16992_39095# a_16645_39337# 0.02725f
+C33 a_7487_1288# a_2367_1288# 0.5387f
+C34 a_14495_39095# a_14400_39095# 0.02667f
+C35 a_22403_39095# ui_in[1] 0.01373f
+C36 a_2424_39247# a_14495_39095# 0.00519f
+C37 a_3007_1333# a_23362_1066# 0.00127f
+C38 a_15358_44273# VDPWR 0.07039f
+C39 a_9448_39095# a_8367_39095# 0.06243f
+C40 a_25234_39095# a_9407_1333# 0.0535f
+C41 a_2424_39247# a_5016_39095# 0.00179f
+C42 a_8367_39095# a_6435_39095# 0
+C43 a_4397_39095# a_4098_39095# 0
+C44 a_13329_39095# a_12873_39337# 0
+C45 a_16077_39095# a_13979_39095# 0
+C46 a_10628_39095# a_10723_39095# 0.02667f
+C47 a_12305_39095# VDPWR 0.40599f
+C48 a_12873_39337# a_12763_39461# 0.05795f
+C49 a_21004_39095# a_22075_39095# 0
+C50 ua[6] VDPWR 0.0051f
+C51 a_4761_39095# a_6329_39095# 0.00168f
+C52 a_7447_1066# a_7535_1066# 1.41287f
+C53 a_8767_1288# a_8127_1333# 14.7426f
+C54 a_2424_39247# a_10207_39095# 0.01059f
+C55 a_23362_1066# a_9407_1333# 0
+C56 a_8169_39095# rst_n 0.23174f
+C57 a_20235_39345# a_21004_39095# 0.01803f
+C58 a_24175_8306# a_21782_8306# 1.24951f
+C59 ui_in[2] a_19202_39461# 0
+C60 a_10101_39095# a_10207_39095# 0.21616f
+C61 a_8767_1288# a_2367_1288# 0.20502f
+C62 a_12560_39095# VDPWR 0.05733f
+C63 uio_in[6] uio_in[5] 0.01551f
+C64 a_8815_1066# ua[0] 0.47637f
+C65 a_4595_39095# rst_n 0.17848f
+C66 a_23404_39345# a_23486_39345# 0.00477f
+C67 a_5329_39337# VDPWR 0.17438f
+C68 ui_in[3] a_18558_39145# 0.00219f
+C69 a_9448_39095# a_9610_39461# 0.00645f
+C70 a_17367_8342# a_9840_15981# 0.02906f
+C71 ui_in[2] a_26675_39095# 0
+C72 uo_out[6] a_15910_44273# 0.01005f
+C73 a_10207_39095# a_11288_39095# 0.06243f
+C74 a_23404_39345# a_22292_39095# 0
+C75 a_21370_39095# a_21115_39095# 0.08442f
+C76 a_15911_39095# a_15713_39095# 0.16391f
+C77 a_13395_39069# a_11941_39095# 0.00147f
+C78 rst_n a_10985_39095# 0.00396f
+C79 a_14145_39095# a_12139_39095# 0
+C80 uo_out[7] uio_out[0] 0.06892f
+C81 a_2510_39095# a_3287_39461# 0.00206f
+C82 a_2415_1066# ua[0] 1.31863f
+C83 ui_in[2] a_21370_39095# 0.10349f
+C84 ui_in[1] clk 0.18048f
+C85 ui_in[1] m2_27484_39160# 0
+C86 a_19577_39095# clk 0.1575f
+C87 a_8367_39095# a_8533_39095# 0.53895f
+C88 a_21523_39345# a_22075_39095# 0.17964f
+C89 a_8979_39095# a_10101_39095# 0
+C90 a_2424_39247# a_8979_39095# 0
+C91 a_3275_39095# rst_n 0.00176f
+C92 a_12305_39095# a_13220_39095# 0.07685f
+C93 a_7447_1066# VDPWR 2.64827f
+C94 ui_in[3] ui_in[1] 0.52363f
+C95 VDPWR a_7165_20055# 1.36599f
+C96 a_20235_39345# a_21523_39345# 0.10333f
+C97 a_19577_39095# ui_in[3] 0.81772f
+C98 a_14757_39095# a_14495_39095# 0.00171f
+C99 a_2415_1066# a_21782_8306# 0
+C100 a_3007_1333# a_9840_15981# 0.11982f
+C101 a_9840_15981# a_12400_15981# 5.59836f
+C102 a_5207_39095# a_6329_39095# 0
+C103 a_20787_39095# clk 0
+C104 a_17971_39069# a_16077_39095# 0
+C105 a_4397_39095# a_7169_39337# 0
+C106 a_2424_39247# a_10628_39095# 0.00211f
+C107 a_10628_39095# a_10101_39095# 0.11562f
+C108 a_23404_39345# rst_n 0
+C109 a_15911_39095# a_15235_39069# 0.00111f
+C110 a_6951_39095# a_6329_39095# 0.00908f
+C111 a_3695_1066# a_9840_15981# 0.15474f
+C112 a_9840_15981# a_22902_8306# 0
+C113 a_7516_39095# a_6329_39095# 0.00239f
+C114 a_20787_39095# ui_in[3] 0
+C115 a_25428_39345# a_25679_39095# 0.08273f
+C116 uio_out[3] a_12598_44273# 0.04997f
+C117 a_18001_39095# a_16077_39095# 0
+C118 a_15911_39095# VDPWR 0.3989f
+C119 a_7059_39461# rst_n 0.01574f
+C120 uio_oe[2] a_9286_44273# 0.01005f
+C121 a_3084_39095# a_2829_39095# 0.04878f
+C122 a_9840_15981# a_9407_1333# 0.1026f
+C123 a_8533_39095# a_9610_39461# 0
+C124 a_12139_39095# a_10207_39095# 0
+C125 ua[0] ua[2] 0.89678f
+C126 a_8991_39461# a_9101_39337# 0.05795f
+C127 a_12305_39095# a_4397_39095# 0
+C128 a_14591_39095# a_15713_39095# 0
+C129 VDPWR uio_out[1] 0.47484f
+C130 a_16992_39095# a_17751_39461# 0
+C131 a_10373_39095# a_11941_39095# 0.00162f
+C132 a_12917_39095# a_12873_39337# 0
+C133 uo_out[0] a_15713_39095# 0.37501f
+C134 a_6980_8306# a_12445_12380# 0.00406f
+C135 a_21370_39095# a_23026_39095# 0
+C136 a_6435_39095# a_7169_39337# 0.05641f
+C137 a_15169_39095# a_13979_39095# 0
+C138 a_18001_39095# a_20230_39247# 0
+C139 rst_n a_10819_39095# 0.00176f
+C140 a_25679_39095# uo_out[0] 0.12815f
+C141 VDPWR a_11325_12380# 0.01428f
+C142 rst_n ui_in[0] 0.28369f
+C143 a_5373_39095# a_4397_39095# 0
+C144 a_25428_39345# VDPWR 0.13037f
+C145 a_3919_39069# clk 0.01144f
+C146 a_13329_39095# a_2424_39247# 0
+C147 a_15910_44273# a_16462_44273# 0
+C148 clk a_2663_39095# 0.19042f
+C149 clk a_11463_39069# 0.01138f
+C150 a_6045_12380# a_12445_12380# 0.32316f
+C151 a_7447_1066# a_9060_8306# 0
+C152 uo_out[1] a_22292_39095# 0
+C153 a_2424_39247# a_16077_39095# 0.01188f
+C154 a_9060_8306# a_7165_20055# 0.49402f
+C155 a_10942_44273# a_10390_44273# 0
+C156 a_2424_39247# a_12763_39461# 0.00187f
+C157 a_4397_39095# a_5329_39337# 0.00615f
+C158 a_18474_39145# a_17751_39461# 0
+C159 a_8883_39095# a_8979_39095# 0.01379f
+C160 a_4595_39095# a_5016_39095# 0.06089f
+C161 a_2424_39247# a_17101_39095# 0
+C162 a_3007_1333# a_19055_1066# 0
+C163 a_5785_39095# a_5329_39337# 0
+C164 a_17167_39069# a_17751_39461# 0
+C165 a_3179_39095# a_2829_39095# 0.1477f
+C166 VDPWR uo_out[0] 0.36923f
+C167 a_23362_1066# a_21320_8342# 0.00402f
+C168 a_8169_39095# a_10207_39095# 0
+C169 a_18647_39411# a_20235_39345# 0
+C170 a_9448_39095# a_9557_39095# 0.00742f
+C171 a_22403_39095# ui_in[2] 0
+C172 a_7447_1066# ua[1] 0.32746f
+C173 a_25234_39095# ui_in[0] 0.5405f
+C174 ui_in[2] a_16427_39095# 0
+C175 a_19055_1066# a_9407_1333# 0.87753f
+C176 ua[1] a_7165_20055# 1.16256f
+C177 rst_n uo_out[1] 0.05766f
+C178 a_24175_8306# a_20360_8342# 0.94602f
+C179 a_6951_39095# a_6856_39095# 0.02667f
+C180 a_11325_12380# a_9060_8306# 0.00235f
+C181 a_9286_44273# a_8734_44273# 0
+C182 a_15911_39095# a_4397_39095# 0
+C183 a_3805_12380# a_4925_12380# 0.26922f
+C184 a_2424_39247# a_16523_39095# 0
+C185 a_21370_39095# a_21004_39095# 0.01931f
+C186 VDPWR a_5219_39461# 0.10015f
+C187 a_14603_39461# a_13873_39095# 0.00352f
+C188 a_8979_39095# a_8169_39095# 0
+C189 a_14254_44273# a_13702_44273# 0
+C190 a_16077_39095# a_16645_39337# 0.12921f
+C191 a_2424_39247# a_11397_39095# 0
+C192 a_2367_1288# a_17367_8342# 1.15267f
+C193 a_10101_39095# a_11397_39095# 0
+C194 a_24232_39345# uo_out[0] 0.00346f
+C195 a_19577_39095# ui_in[1] 0.00378f
+C196 a_13329_39095# a_12139_39095# 0
+C197 a_17101_39095# a_16645_39337# 0
+C198 a_8367_39095# a_7516_39095# 0
+C199 ui_in[2] a_13873_39095# 0.00812f
+C200 a_16080_16017# VDPWR 0.88551f
+C201 a_10390_44273# VDPWR 0.07039f
+C202 a_21115_39095# clk 0
+C203 a_25234_39095# uo_out[1] 0.10353f
+C204 a_12139_39095# a_12763_39461# 0
+C205 a_2415_1066# a_20360_8342# 0.00137f
+C206 a_22403_39095# a_23026_39095# 0.00273f
+C207 a_11288_39095# a_11397_39095# 0.00742f
+C208 ui_in[2] clk 0.23008f
+C209 a_8533_39095# a_9557_39095# 0
+C210 a_25428_39345# a_4397_39095# 0.12236f
+C211 a_2424_39247# a_6329_39095# 0.13944f
+C212 uo_out[4] uo_out[5] 0.06892f
+C213 ui_in[2] m2_27484_39160# 0.00326f
+C214 ui_in[3] a_21115_39095# 0
+C215 a_2424_39247# a_12917_39095# 0
+C216 a_19577_39095# a_20787_39095# 0
+C217 a_3007_1333# a_8127_1333# 0.17701f
+C218 a_7447_1066# a_18007_8342# 0
+C219 a_12400_15981# a_8127_1333# 0.1276f
+C220 a_10942_44273# VDPWR 0.07039f
+C221 a_18392_39145# rst_n 0
+C222 ui_in[2] ui_in[3] 1.51045f
+C223 a_7165_20055# a_18007_8342# 0
+C224 a_9840_15981# a_21320_8342# 3.95042f
+C225 a_3695_1066# a_8127_1333# 0.11188f
+C226 a_3007_1333# a_2367_1288# 18.877f
+C227 a_2367_1288# a_12400_15981# 0.30508f
+C228 a_20230_39247# a_21605_39345# 0
+C229 a_6980_8306# a_6045_12380# 1.78746f
+C230 a_9286_44273# a_9838_44273# 0
+C231 a_21370_39095# a_21523_39345# 0.67887f
+C232 a_3695_1066# a_2367_1288# 2.62085f
+C233 rst_n a_3287_39461# 0.01546f
+C234 a_2424_39247# a_15169_39095# 0
+C235 VDPWR a_4925_12380# 0.01428f
+C236 a_4397_39095# uo_out[0] 0.11513f
+C237 a_2367_1288# a_22902_8306# 1.3042f
+C238 a_3805_12380# VDPWR 0.01428f
+C239 uio_oe[6] a_7078_44273# 0.01005f
+C240 a_10819_39095# a_10207_39095# 0.00188f
+C241 a_16523_39095# a_16645_39337# 0
+C242 a_10373_39095# a_11450_39461# 0
+C243 ua[2] a_23620_1066# 1.27181f
+C244 a_9407_1333# a_8127_1333# 0.24447f
+C245 VDPWR a_7535_1066# 0.27308f
+C246 a_15235_39069# a_15713_39095# 0.06381f
+C247 a_2367_1288# a_9407_1333# 0.20362f
+C248 a_9145_39095# rst_n 0.00396f
+C249 a_16535_39461# a_16427_39095# 0.03269f
+C250 a_7047_39095# a_6601_39095# 0
+C251 VDPWR a_15713_39095# 0.6698f
+C252 a_15060_39095# a_13873_39095# 0.00276f
+C253 a_25679_39095# VDPWR 0.43941f
+C254 clk a_23026_39095# 0.14906f
+C255 a_10941_39337# a_11941_39095# 0.00168f
+C256 a_2424_39247# a_3397_39337# 0.00469f
+C257 ua[4] a_8815_1066# 0.00545f
+C258 clk a_15060_39095# 0.00534f
+C259 ui_in[3] a_23026_39095# 0.16897f
+C260 a_27043_39095# ui_in[0] 0
+C261 a_2415_1066# a_8802_8306# 0
+C262 a_12305_39095# a_12751_39095# 0
+C263 a_18474_39145# a_18392_39145# 0.02492f
+C264 a_4397_39095# a_5219_39461# 0.00376f
+C265 clk a_2829_39095# 0.00909f
+C266 a_7165_20055# a_6045_20055# 0.24273f
+C267 a_15235_39069# VDPWR 0.2818f
+C268 a_2510_39095# a_3084_39095# 0.11038f
+C269 a_10942_44273# uio_out[6] 0.04997f
+C270 a_4761_39095# a_5329_39337# 0.12921f
+C271 a_19055_1066# a_21320_8342# 0.37607f
+C272 a_6980_8306# a_10205_12380# 0.00406f
+C273 a_10628_39095# a_10819_39095# 0
+C274 a_7447_1066# a_24655_8306# 0
+C275 a_24655_8306# a_7165_20055# 0
+C276 a_12560_39095# a_12751_39095# 0
+C277 a_20235_39345# a_23486_39345# 0.00126f
+C278 a_2424_39247# a_6856_39095# 0.0024f
+C279 a_22292_39095# a_22075_39095# 0.07398f
+C280 a_6951_39095# a_7169_39337# 0.14035f
+C281 a_7516_39095# a_7169_39337# 0.02725f
+C282 a_10205_12380# a_6045_12380# 0.22982f
+C283 a_20235_39345# a_22292_39095# 0
+C284 a_17751_39461# a_16077_39095# 0
+C285 uo_out[1] uo_out[3] 0
+C286 a_15358_44273# a_14806_44273# 0
+C287 a_11941_39095# a_16427_39095# 0
+C288 a_19014_39461# uo_out[0] 0.00346f
+C289 a_17566_44273# uo_out[3] 0.01005f
+C290 a_7487_1288# a_7447_1066# 1.72611f
+C291 a_7487_1288# a_7165_20055# 0.30842f
+C292 a_3853_39095# a_2424_39247# 0
+C293 a_27043_39095# uo_out[1] 0.14603f
+C294 a_2424_39247# a_17154_39461# 0
+C295 ui_in[2] a_18558_39145# 0
+C296 a_8367_39095# a_10101_39095# 0.00102f
+C297 a_2424_39247# a_8367_39095# 0.01167f
+C298 a_3919_39069# a_2663_39095# 0.0228f
+C299 a_22403_39095# a_21523_39345# 0.00988f
+C300 rst_n a_7625_39095# 0
+C301 a_23404_39345# a_20230_39247# 0
+C302 a_19990_39095# uo_out[0] 0.14062f
+C303 rst_n a_22075_39095# 0
+C304 uio_out[4] a_12598_44273# 0.01005f
+C305 a_12305_39095# a_13979_39095# 0
+C306 a_6329_39095# a_8169_39095# 0.01546f
+C307 a_2510_39095# a_3179_39095# 0.00702f
+C308 a_5851_39069# a_5676_39095# 0.16144f
+C309 a_21004_39095# clk 0
+C310 a_19577_39095# a_21115_39095# 0
+C311 a_5207_39095# a_5329_39337# 0
+C312 a_12305_39095# a_12873_39337# 0.12921f
+C313 a_20235_39345# rst_n 0.15207f
+C314 a_3744_39095# VDPWR 0.23571f
+C315 ua[1] a_7535_1066# 0.30219f
+C316 a_24232_39345# VDPWR 0.13991f
+C317 a_8767_1288# a_7447_1066# 1.72379f
+C318 a_11941_39095# a_13873_39095# 1.51234f
+C319 ui_in[2] ui_in[1] 1.06501f
+C320 a_13395_39069# rst_n 0.20917f
+C321 a_8767_1288# a_7165_20055# 0.30842f
+C322 uio_oe[6] a_6526_44273# 0.04997f
+C323 VDPWR a_13220_39095# 0.23444f
+C324 a_4595_39095# a_6329_39095# 0
+C325 a_4397_39095# a_15713_39095# 0.19963f
+C326 ui_in[2] a_19577_39095# 0.15794f
+C327 a_7691_39069# rst_n 0.21018f
+C328 ui_in[3] a_21004_39095# 0
+C329 VDPWR a_9060_8306# 0.45904f
+C330 a_2424_39247# a_4098_39095# 0
+C331 a_25679_39095# a_4397_39095# 0.28801f
+C332 a_16080_16017# a_18007_8342# 0
+C333 clk a_11941_39095# 0.48182f
+C334 a_2424_39247# a_9610_39461# 0
+C335 a_20787_39095# a_21115_39095# 0
+C336 VDPWR uio_out[6] 0.47484f
+C337 a_5851_39069# a_6030_39095# 0.00806f
+C338 a_14254_44273# uio_out[1] 0.01005f
+C339 a_9610_39461# a_10101_39095# 0
+C340 ui_in[6] ui_in[5] 0.01551f
+C341 a_15358_44273# uo_out[6] 0.04997f
+C342 a_23404_39345# a_8127_1333# 0.0042f
+C343 ui_in[2] a_20787_39095# 0
+C344 a_21320_8342# a_8127_1333# 0.35749f
+C345 a_2367_1288# a_21320_8342# 0.59553f
+C346 a_4397_39095# a_15235_39069# 0
+C347 a_3441_39095# a_3179_39095# 0.00171f
+C348 a_2829_39095# a_3906_39461# 0
+C349 a_17154_39461# a_16645_39337# 0
+C350 clk a_21523_39345# 0.15752f
+C351 a_7870_39095# rst_n 0.00385f
+C352 a_4397_39095# VDPWR 0.70696f
+C353 VDPWR ua[1] 0.42097f
+C354 a_7487_1288# uo_out[0] 0.28748f
+C355 a_14713_39337# a_13873_39095# 0.00575f
+C356 a_8883_39095# a_8367_39095# 0.10647f
+C357 ui_in[3] a_21523_39345# 0.37608f
+C358 a_18474_39145# a_20235_39345# 0.00124f
+C359 a_12655_39095# a_13873_39095# 0.00105f
+C360 a_16689_39095# a_16427_39095# 0.00171f
+C361 rst_n a_9623_39069# 0.21054f
+C362 a_13574_39095# a_11941_39095# 0
+C363 a_7059_39461# a_6329_39095# 0.00365f
+C364 a_10941_39337# a_11450_39461# 0
+C365 a_25428_39345# a_8767_1288# 0
+C366 ui_in[1] a_23026_39095# 0.42785f
+C367 a_9101_39337# rst_n 0.11514f
+C368 a_10373_39095# rst_n 0.0369f
+C369 a_19577_39095# a_23026_39095# 0
+C370 ui_in[0] a_8127_1333# 0.0476f
+C371 clk a_14713_39337# 0.00243f
+C372 clk a_12655_39095# 0.00169f
+C373 a_9448_39095# VDPWR 0.23444f
+C374 a_2367_1288# ui_in[0] 0.16357f
+C375 a_15911_39095# a_13979_39095# 0
+C376 a_3695_1066# a_2685_12380# 0.00211f
+C377 a_18481_39411# a_20235_39345# 0
+C378 uo_out[4] uo_out[3] 0.06892f
+C379 a_20230_39247# uo_out[1] 0.10351f
+C380 VDPWR a_6435_39095# 0.37177f
+C381 a_14145_39095# a_13395_39069# 0
+C382 a_19014_39461# a_15713_39095# 0.0012f
+C383 a_17917_39461# VDPWR 0.13465f
+C384 a_6856_39095# a_8169_39095# 0
+C385 a_8767_1288# uo_out[0] 0.13314f
+C386 a_6601_39095# a_5851_39069# 0
+C387 a_11642_39095# a_11463_39069# 0.00806f
+C388 a_3275_39095# a_3397_39337# 0
+C389 a_16080_16017# a_24655_8306# 0
+C390 a_2424_39247# a_7169_39337# 0.00451f
+C391 a_3744_39095# a_4397_39095# 0.00563f
+C392 a_13382_39461# a_13873_39095# 0
+C393 a_6856_39095# a_4595_39095# 0
+C394 a_24232_39345# a_4397_39095# 0
+C395 a_4761_39095# a_5219_39461# 0.03462f
+C396 a_4397_39095# a_13220_39095# 0
+C397 a_19990_39095# a_15713_39095# 0
+C398 a_2685_8480# a_2685_12380# 0.59402f
+C399 a_8367_39095# a_8169_39095# 0.16209f
+C400 VDPWR a_18007_8342# 0.40645f
+C401 a_7487_1288# a_16080_16017# 0.09511f
+C402 uo_out[1] a_8127_1333# 0.04757f
+C403 a_2424_39247# a_12305_39095# 0.01079f
+C404 a_2367_1288# uo_out[1] 0.14251f
+C405 a_19014_39461# VDPWR 0.20542f
+C406 a_14591_39095# a_13979_39095# 0.00188f
+C407 a_5373_39095# a_2424_39247# 0
+C408 a_3084_39095# rst_n 0.00102f
+C409 a_2424_39247# a_12560_39095# 0.0024f
+C410 a_8533_39095# VDPWR 0.40599f
+C411 a_12305_39095# a_11288_39095# 0
+C412 rst_n a_5676_39095# 0.1781f
+C413 a_2510_39095# clk 0.49716f
+C414 a_19202_39461# rst_n 0
+C415 a_2424_39247# a_9557_39095# 0
+C416 a_10101_39095# a_9557_39095# 0
+C417 a_2424_39247# a_5329_39337# 0.00451f
+C418 a_19577_39095# a_21004_39095# 0
+C419 a_15911_39095# a_17971_39069# 0
+C420 a_19990_39095# VDPWR 0.40358f
+C421 a_3919_39069# a_2829_39095# 0.02182f
+C422 a_8767_1288# a_16080_16017# 0.09511f
+C423 a_8169_39095# a_9610_39461# 0
+C424 a_4397_39095# a_5785_39095# 0
+C425 a_2663_39095# a_2829_39095# 0.53895f
+C426 a_12560_39095# a_11288_39095# 0
+C427 a_5111_39095# rst_n 0.09612f
+C428 a_7487_1288# a_7535_1066# 0.94201f
+C429 a_15911_39095# a_18001_39095# 0
+C430 ui_in[3] ui_in[5] 0.00229f
+C431 uio_out[3] VDPWR 0.47484f
+C432 ui_in[2] a_21115_39095# 0
+C433 a_20787_39095# a_21004_39095# 0.07398f
+C434 rst_n a_6030_39095# 0.00418f
+C435 a_21370_39095# rst_n 0.10351f
+C436 a_9448_39095# a_4397_39095# 0
+C437 VDPWR a_6045_20055# 0.01428f
+C438 a_9060_8306# a_18007_8342# 0.98239f
+C439 a_17367_8342# a_7447_1066# 0
+C440 a_4397_39095# a_6435_39095# 0
+C441 a_7487_1288# a_25679_39095# 0
+C442 a_15222_39461# a_13873_39095# 0
+C443 a_17367_8342# a_7165_20055# 0
+C444 a_15358_44273# uo_out[7] 0.01005f
+C445 ui_in[1] a_21523_39345# 0.43456f
+C446 rst_n a_3179_39095# 0.09564f
+C447 VDPWR a_24655_8306# 0.07298f
+C448 clk a_5851_39069# 0.01783f
+C449 a_10831_39461# VDPWR 0.10015f
+C450 a_8767_1288# a_7535_1066# 1.0924f
+C451 a_9623_39069# a_10207_39095# 0.00237f
+C452 a_19577_39095# a_21523_39345# 0.97113f
+C453 a_12305_39095# a_12139_39095# 0.53895f
+C454 a_10373_39095# a_10207_39095# 0.53895f
+C455 a_18474_39145# a_19202_39461# 0.09002f
+C456 a_2424_39247# a_15911_39095# 0.01152f
+C457 a_26675_39095# a_25234_39095# 0
+C458 a_6951_39095# a_7213_39095# 0.00171f
+C459 a_17751_39095# a_13873_39095# 0.03648f
+C460 a_3007_1333# a_7447_1066# 0.52701f
+C461 a_7487_1288# VDPWR 0.90421f
+C462 a_12400_15981# a_7447_1066# 0.18998f
+C463 a_25679_39095# a_8767_1288# 0.00365f
+C464 a_4761_39095# VDPWR 0.40599f
+C465 a_5838_39461# a_5676_39095# 0.00645f
+C466 a_3007_1333# a_7165_20055# 3.11752f
+C467 a_12400_15981# a_7165_20055# 1.1079f
+C468 a_18001_39095# uo_out[0] 0.00459f
+C469 a_12560_39095# a_12139_39095# 0.06089f
+C470 a_3695_1066# a_7447_1066# 0.80172f
+C471 uio_oe[2] a_8734_44273# 0.04997f
+C472 a_3695_1066# a_7165_20055# 0.40348f
+C473 a_14254_44273# VDPWR 0.07039f
+C474 a_7447_1066# a_22902_8306# 0
+C475 a_19014_39461# a_4397_39095# 0
+C476 a_8169_39095# a_7169_39337# 0.00147f
+C477 ui_in[2] a_23026_39095# 0.14866f
+C478 a_22902_8306# a_7165_20055# 0
+C479 a_6601_39095# rst_n 0.03857f
+C480 a_11941_39095# a_11463_39069# 0.05529f
+C481 a_10941_39337# rst_n 0.11438f
+C482 a_8533_39095# a_4397_39095# 0
+C483 a_22403_39095# a_22292_39095# 0.20392f
+C484 a_8979_39095# a_9101_39337# 0
+C485 a_7447_1066# a_9407_1333# 4.45299f
+C486 a_9407_1333# a_7165_20055# 4.41225f
+C487 a_24175_8306# a_9840_15981# 0
+C488 a_8767_1288# VDPWR 0.74873f
+C489 a_19990_39095# a_4397_39095# 0.10136f
+C490 uio_out[2] a_13702_44273# 0.01005f
+C491 a_2510_39095# a_3906_39461# 0
+C492 a_15713_39095# a_13979_39095# 0
+C493 a_18647_39411# a_18558_39145# 0
+C494 a_2685_8480# a_7165_20055# 0.00414f
+C495 a_14400_39095# a_14591_39095# 0
+C496 a_23362_1066# ua[2] 1.83486f
+C497 a_10373_39095# a_10628_39095# 0.04878f
+C498 a_2424_39247# uo_out[0] 0.0451f
+C499 a_7078_44273# a_7630_44273# 0
+C500 a_2424_39247# a_14591_39095# 0
+C501 a_20230_39247# a_22075_39095# 0.00371f
+C502 a_7487_1288# a_24232_39345# 0.00148f
+C503 a_20235_39345# a_20230_39247# 1.30071f
+C504 a_15911_39095# a_16645_39337# 0.05641f
+C505 a_3744_39095# a_4761_39095# 0
+C506 a_9448_39095# a_8533_39095# 0.07685f
+C507 a_5111_39095# a_5016_39095# 0.02667f
+C508 a_3007_1333# a_25428_39345# 0.00192f
+C509 a_11494_44273# a_12046_44273# 0
+C510 a_8533_39095# a_6435_39095# 0
+C511 a_8169_39095# a_9557_39095# 0
+C512 a_3397_39337# a_3287_39461# 0.05795f
+C513 a_3695_1066# a_11325_12380# 0.00185f
+C514 a_2685_20055# VDPWR 0.25242f
+C515 a_22403_39095# rst_n 0
+C516 a_16332_39095# a_16427_39095# 0.02667f
+C517 a_6951_39095# VDPWR 0.16673f
+C518 a_14806_44273# VDPWR 0.07039f
+C519 rst_n a_16427_39095# 0.09588f
+C520 a_7516_39095# VDPWR 0.2357f
+C521 a_15235_39069# a_13979_39095# 0.0228f
+C522 a_6980_8306# a_8802_8306# 0.025f
+C523 a_2415_1066# a_9840_15981# 3.89802f
+C524 a_4595_39095# a_5329_39337# 0.05641f
+C525 VDPWR a_13979_39095# 0.37177f
+C526 a_7059_39461# a_7169_39337# 0.05795f
+C527 a_3007_1333# uo_out[0] 0.13562f
+C528 clk a_22292_39095# 0
+C529 a_21004_39095# a_21115_39095# 0.20392f
+C530 VDPWR a_12873_39337# 0.17438f
+C531 a_8802_8306# a_6045_12380# 1.28212f
+C532 a_24232_39345# a_8767_1288# 0.08153f
+C533 a_20235_39345# a_8127_1333# 0.00238f
+C534 a_2424_39247# a_5219_39461# 0.00187f
+C535 ui_in[3] a_22292_39095# 0
+C536 ui_in[2] a_21004_39095# 0
+C537 a_7487_1288# a_4397_39095# 0.09543f
+C538 a_4761_39095# a_4397_39095# 0.17229f
+C539 a_7487_1288# ua[1] 0.10267f
+C540 a_16992_39095# a_16427_39095# 0
+C541 rst_n a_8788_39095# 0.00126f
+C542 a_4761_39095# a_5785_39095# 0
+C543 a_16332_39095# a_13873_39095# 0
+C544 a_17971_39069# a_15713_39095# 0.00117f
+C545 a_6329_39095# a_7625_39095# 0
+C546 a_9407_1333# uo_out[0] 0.06398f
+C547 a_26675_39095# a_27043_39095# 0
+C548 rst_n a_13873_39095# 0.33255f
+C549 a_19014_39461# a_19990_39095# 0
+C550 ui_in[2] a_11941_39095# 0.09843f
+C551 a_19055_1066# a_8815_1066# 1.24894f
+C552 a_16332_39095# clk 0.00108f
+C553 rst_n clk 6.40375f
+C554 a_18001_39095# a_15713_39095# 0.04168f
+C555 VDPWR uo_out[6] 0.47484f
+C556 a_11642_39095# a_11941_39095# 0
+C557 a_7691_39069# a_6329_39095# 0.00136f
+C558 a_2424_39247# a_7213_39095# 0
+C559 a_8767_1288# a_4397_39095# 0.10131f
+C560 uo_out[0] a_21605_39345# 0
+C561 VDPWR a_10723_39095# 0.16673f
+C562 a_8767_1288# ua[1] 0.11889f
+C563 a_4761_39095# a_6435_39095# 0
+C564 ui_in[3] rst_n 0.05658f
+C565 a_21115_39095# a_21523_39345# 0
+C566 a_15414_39095# a_13873_39095# 0
+C567 a_13220_39095# a_13979_39095# 0
+C568 a_16992_39095# a_13873_39095# 0.00465f
+C569 a_12873_39337# a_13220_39095# 0.02725f
+C570 ui_in[2] a_21523_39345# 0.15705f
+C571 a_3007_1333# a_16080_16017# 0.22812f
+C572 a_12400_15981# a_16080_16017# 0.08073f
+C573 a_2510_39095# a_3919_39069# 0.00137f
+C574 a_2510_39095# a_2663_39095# 0.19147f
+C575 a_17971_39069# VDPWR 0.32008f
+C576 a_14713_39337# a_14603_39461# 0.05795f
+C577 a_16992_39095# clk 0
+C578 a_3695_1066# a_16080_16017# 0.1183f
+C579 a_8802_8306# a_10205_12380# 0.23537f
+C580 uio_oe[5] uio_oe[4] 0.06892f
+C581 a_4397_39095# a_5207_39095# 0
+C582 a_10941_39337# a_10207_39095# 0.05641f
+C583 a_7447_1066# a_21320_8342# 0.22114p
+C584 a_16080_16017# a_22902_8306# 0.57945f
+C585 a_7678_39461# rst_n 0
+C586 a_14400_39095# a_15713_39095# 0
+C587 a_21320_8342# a_7165_20055# 0.34798f
+C588 a_10373_39095# a_11397_39095# 0
+C589 a_6951_39095# a_4397_39095# 0
+C590 a_18001_39095# VDPWR 0.0783f
+C591 a_2424_39247# a_15713_39095# 0.33303f
+C592 clk a_25234_39095# 0.09521f
+C593 a_7870_39095# a_6329_39095# 0
+C594 a_16080_16017# a_9407_1333# 0.11924f
+C595 ua[0] a_23620_1066# 0.00453f
+C596 a_13574_39095# rst_n 0.00433f
+C597 a_7516_39095# a_4397_39095# 0
+C598 a_18474_39145# a_13873_39095# 0
+C599 a_4397_39095# a_13979_39095# 0
+C600 ui_in[3] a_25234_39095# 0
+C601 a_15060_39095# a_11941_39095# 0
+C602 a_17167_39069# a_13873_39095# 0.02759f
+C603 a_4397_39095# a_12873_39337# 0
+C604 a_14145_39095# a_13873_39095# 0.17289f
+C605 a_17167_39069# clk 0
+C606 a_3695_1066# a_3805_12380# 0.00185f
+C607 a_3695_1066# a_4925_12380# 0.00185f
+C608 a_2367_1288# a_24175_8306# 1.54598f
+C609 a_7078_44273# a_6526_44273# 0
+C610 a_18474_39145# ui_in[3] 0.09337f
+C611 a_3007_1333# a_7535_1066# 0.00166f
+C612 a_19055_1066# ua[2] 0.11305f
+C613 a_2424_39247# a_15235_39069# 0.00544f
+C614 a_14145_39095# clk 0.01265f
+C615 a_6951_39095# a_6435_39095# 0.10647f
+C616 a_21523_39345# a_23026_39095# 0.92507f
+C617 a_3695_1066# a_7535_1066# 0
+C618 a_20360_8342# a_21782_8306# 0.90289f
+C619 a_17346_39095# rst_n 0.0038f
+C620 a_8815_1066# a_8127_1333# 0.96714f
+C621 a_2424_39247# VDPWR 1.076f
+C622 a_7516_39095# a_6435_39095# 0.06243f
+C623 a_14400_39095# VDPWR 0.05733f
+C624 a_17367_8342# VDPWR 0.41036f
+C625 a_3007_1333# a_25679_39095# 0.41369f
+C626 a_2367_1288# a_8815_1066# 1.18493f
+C627 VDPWR a_16462_44273# 0.07039f
+C628 VDPWR a_10101_39095# 0.47236f
+C629 a_18481_39411# ui_in[3] 0.00181f
+C630 uio_out[4] VDPWR 0.47484f
+C631 a_14495_39095# a_13873_39095# 0.00894f
+C632 uio_out[2] uio_out[1] 0.06892f
+C633 a_9407_1333# a_7535_1066# 0.98243f
+C634 a_2685_8480# a_3805_12380# 0.37916f
+C635 a_2685_8480# a_4925_12380# 0.56265f
+C636 VDPWR a_11288_39095# 0.2357f
+C637 a_21370_39095# a_20230_39247# 0.06578f
+C638 a_14495_39095# clk 0.0017f
+C639 a_15713_39095# a_16645_39337# 0.00562f
+C640 rst_n a_3906_39461# 0
+C641 clk a_5016_39095# 0.00104f
+C642 a_2415_1066# a_8127_1333# 0.09535f
+C643 ui_in[1] a_22292_39095# 0.00764f
+C644 a_14713_39337# a_15060_39095# 0.02725f
+C645 a_4397_39095# a_10723_39095# 0
+C646 VDPWR uio_out[5] 0.47484f
+C647 a_4595_39095# a_5219_39461# 0
+C648 a_2415_1066# a_2367_1288# 2.68302f
+C649 a_25679_39095# a_9407_1333# 0
+C650 a_23404_39345# uo_out[0] 0.00322f
+C651 a_14757_39095# a_15713_39095# 0
+C652 rst_n a_18558_39145# 0
+C653 a_3007_1333# VDPWR 1.30792f
+C654 a_12400_15981# VDPWR 3.5352f
+C655 a_7487_1288# a_24655_8306# 0
+C656 a_7691_39069# a_8367_39095# 0.00111f
+C657 a_17971_39069# a_4397_39095# 0
+C658 a_3695_1066# VDPWR 1.25614f
+C659 uo_out[3] a_17014_44273# 0.04997f
+C660 a_25428_39345# ui_in[0] 0
+C661 clk a_10207_39095# 0.18452f
+C662 a_26675_39095# a_2367_1288# 0.1585f
+C663 a_2424_39247# a_3744_39095# 0.00507f
+C664 VDPWR a_22902_8306# 0.07298f
+C665 a_7213_39095# a_8169_39095# 0
+C666 a_6329_39095# a_5676_39095# 0.00584f
+C667 a_7516_39095# a_8533_39095# 0
+C668 a_14400_39095# a_13220_39095# 0
+C669 a_2424_39247# a_13220_39095# 0.00562f
+C670 ui_in[1] rst_n 0.17566f
+C671 VDPWR a_16645_39337# 0.17438f
+C672 VDPWR a_9407_1333# 0.78938f
+C673 a_19577_39095# rst_n 0.15777f
+C674 a_17167_39069# a_17346_39095# 0.00806f
+C675 a_8979_39095# a_8788_39095# 0
+C676 a_17367_8342# a_9060_8306# 1.1186f
+C677 a_8767_1288# a_24655_8306# 0
+C678 uio_oe[0] a_10390_44273# 0.01005f
+C679 ua[2] a_8127_1333# 0
+C680 a_2685_8480# VDPWR 0.16111f
+C681 a_5111_39095# a_6329_39095# 0.00104f
+C682 a_21004_39095# a_21523_39345# 0
+C683 a_8883_39095# VDPWR 0.16673f
+C684 uo_out[0] ui_in[0] 0.06324f
+C685 uo_out[7] VDPWR 0.47484f
+C686 a_10390_44273# uio_out[7] 0.04997f
+C687 VDPWR a_12139_39095# 0.3989f
+C688 a_2367_1288# ua[2] 0.03685f
+C689 a_27043_39095# clk 0.00199f
+C690 a_6329_39095# a_6030_39095# 0
+C691 a_27043_39095# m2_27484_39160# 0.00611f
+C692 VDPWR a_21605_39345# 0.01166f
+C693 a_17971_39069# a_17917_39461# 0.05466f
+C694 a_20787_39095# rst_n 0
+C695 a_7487_1288# a_8767_1288# 0.31012f
+C696 a_3007_1333# a_24232_39345# 0
+C697 a_10942_44273# uio_out[7] 0.01005f
+C698 a_8367_39095# a_9623_39069# 0.0228f
+C699 a_18474_39145# a_18558_39145# 0.01545f
+C700 a_18001_39095# a_17917_39461# 0.0322f
+C701 a_3805_20055# a_4925_20055# 0.2546f
+C702 a_8367_39095# a_10373_39095# 0
+C703 uio_out[5] uio_out[6] 0.06892f
+C704 a_8367_39095# a_9101_39337# 0.05641f
+C705 a_2424_39247# a_4397_39095# 0.14949f
+C706 a_25428_39345# uo_out[1] 0
+C707 a_9802_39095# a_10101_39095# 0
+C708 a_4397_39095# a_10101_39095# 0.2654f
+C709 a_3007_1333# a_9060_8306# 1.39485f
+C710 a_2424_39247# a_9802_39095# 0
+C711 a_12400_15981# a_9060_8306# 0.05518f
+C712 a_16080_16017# a_21320_8342# 2.6356f
+C713 a_2424_39247# a_5785_39095# 0
+C714 ui_in[1] a_25234_39095# 0.16727f
+C715 a_10628_39095# clk 0.00101f
+C716 a_16077_39095# a_16427_39095# 0.1477f
+C717 a_2510_39095# a_2829_39095# 0.17614f
+C718 a_3695_1066# a_9060_8306# 2.5643f
+C719 a_9840_15981# a_12445_12380# 0.11004f
+C720 a_18481_39411# a_18558_39145# 0.00678f
+C721 ui_in[2] a_17751_39095# 0.01935f
+C722 a_24232_39345# a_9407_1333# 0.00303f
+C723 a_14713_39337# a_11941_39095# 0
+C724 a_4761_39095# a_5207_39095# 0
+C725 a_4397_39095# a_11288_39095# 0
+C726 a_12655_39095# a_11941_39095# 0.00967f
+C727 uo_out[1] uo_out[0] 0.42908f
+C728 a_17971_39069# a_19014_39461# 0.0014f
+C729 a_22403_39095# a_20230_39247# 0.06473f
+C730 a_17566_44273# uo_out[0] 0
+C731 a_18474_39145# a_19577_39095# 0.0061f
+C732 a_9448_39095# a_2424_39247# 0.00588f
+C733 a_15911_39095# a_18392_39145# 0
+C734 a_9448_39095# a_10101_39095# 0.00697f
+C735 a_10941_39337# a_11397_39095# 0
+C736 a_3919_39069# rst_n 0.2126f
+C737 a_8169_39095# VDPWR 0.5088f
+C738 rst_n a_11463_39069# 0.21011f
+C739 a_7625_39095# a_7169_39337# 0
+C740 a_14806_44273# a_14254_44273# 0
+C741 a_3007_1333# a_4397_39095# 0.00192f
+C742 rst_n a_2663_39095# 0.17311f
+C743 a_2424_39247# a_6435_39095# 0.01002f
+C744 a_9101_39337# a_9610_39461# 0
+C745 a_2424_39247# a_17917_39461# 0.0056f
+C746 a_18001_39095# a_19014_39461# 0.20244f
+C747 a_3007_1333# ua[1] 1.93489f
+C748 a_13329_39095# a_13873_39095# 0
+C749 a_12139_39095# a_13220_39095# 0.06243f
+C750 a_17971_39069# a_19990_39095# 0
+C751 a_6856_39095# a_5676_39095# 0
+C752 a_4595_39095# VDPWR 0.3989f
+C753 a_3695_1066# ua[1] 0.94552f
+C754 a_6329_39095# a_6601_39095# 0.17145f
+C755 a_18474_39145# a_20787_39095# 0
+C756 uio_oe[7] VDPWR 0.45629f
+C757 a_12763_39461# a_13873_39095# 0.00113f
+C758 a_15222_39461# a_15060_39095# 0.00645f
+C759 a_16077_39095# a_13873_39095# 0
+C760 a_5974_44273# a_6526_44273# 0
+C761 a_18001_39095# a_19990_39095# 0
+C762 a_13382_39461# a_11941_39095# 0
+C763 clk a_16077_39095# 0.011f
+C764 a_4397_39095# a_9407_1333# 0.04769f
+C765 a_3179_39095# a_3397_39337# 0.14035f
+C766 a_4397_39095# a_16645_39337# 0
+C767 a_12751_39095# a_12873_39337# 0
+C768 a_9407_1333# ua[1] 0.1026f
+C769 a_16523_39095# a_16427_39095# 0.01379f
+C770 uio_oe[0] VDPWR 0.47484f
+C771 a_17367_8342# a_18007_8342# 0.63187f
+C772 VDPWR uio_out[7] 0.47484f
+C773 a_18474_39145# a_20317_39345# 0
+C774 a_10831_39461# a_10723_39095# 0.03269f
+C775 a_8883_39095# a_4397_39095# 0
+C776 a_3275_39095# VDPWR 0
+C777 a_12305_39095# a_13395_39069# 0.02182f
+C778 a_2424_39247# a_19014_39461# 0
+C779 a_4397_39095# a_12139_39095# 0
+C780 a_20230_39247# clk 0.10353f
+C781 a_18392_39145# uo_out[0] 0
+C782 VDPWR a_17751_39461# 0.08239f
+C783 ui_in[2] a_22292_39095# 0
+C784 a_23404_39345# VDPWR 0.1354f
+C785 a_2424_39247# a_8533_39095# 0.01079f
+C786 a_8533_39095# a_10101_39095# 0.00176f
+C787 a_3744_39095# a_4595_39095# 0
+C788 ui_in[3] a_20230_39247# 0.11282f
+C789 VDPWR a_21320_8342# 2.24153f
+C790 a_6951_39095# a_7516_39095# 0
+C791 a_2424_39247# a_19990_39095# 0
+C792 a_12400_15981# a_18007_8342# 0.76672f
+C793 a_25679_39095# ui_in[0] 0.00223f
+C794 a_7059_39461# VDPWR 0.10015f
+C795 a_3007_1333# a_18007_8342# 1.1195f
+C796 a_8883_39095# a_9448_39095# 0
+C797 VDPWR uio_out[2] 0.47484f
+C798 a_3695_1066# a_18007_8342# 0.00457f
+C799 a_11450_39461# a_11941_39095# 0
+C800 rst_n a_14603_39461# 0.01534f
+C801 clk a_8127_1333# 0.10431f
+C802 a_21115_39095# rst_n 0
+C803 uio_out[4] uio_out[3] 0.06892f
+C804 m2_27484_39160# a_8127_1333# 0.10443f
+C805 a_6980_8306# a_9840_15981# 0.89567f
+C806 a_2415_1066# a_2685_12380# 0
+C807 a_27043_39095# ui_in[1] 0
+C808 a_2367_1288# clk 0.21929f
+C809 ui_in[2] rst_n 0.50005f
+C810 a_4397_39095# a_8169_39095# 0.26534f
+C811 a_2367_1288# m2_27484_39160# 0.13685f
+C812 a_8169_39095# a_9802_39095# 0
+C813 VDPWR ui_in[0] 0.16806f
+C814 ui_in[3] a_8127_1333# 0.20688f
+C815 a_12305_39095# a_10373_39095# 0
+C816 a_23486_39345# a_23026_39095# 0
+C817 a_6856_39095# a_6601_39095# 0.04878f
+C818 a_9840_15981# a_6045_12380# 0.01613f
+C819 uo_out[1] a_15713_39095# 0.15939f
+C820 a_4397_39095# a_4595_39095# 0.16795f
+C821 a_11642_39095# rst_n 0.00433f
+C822 a_2424_39247# a_10831_39461# 0.00187f
+C823 a_2663_39095# a_5016_39095# 0
+C824 uio_out[7] uio_out[6] 0.06892f
+C825 a_12917_39095# a_13873_39095# 0
+C826 a_22292_39095# a_23026_39095# 0.00131f
+C827 a_10831_39461# a_10101_39095# 0.00415f
+C828 a_25679_39095# uo_out[1] 0.06647f
+C829 a_6329_39095# clk 0.55069f
+C830 a_4595_39095# a_5785_39095# 0
+C831 a_9448_39095# a_8169_39095# 0.0023f
+C832 a_9101_39337# a_9557_39095# 0
+C833 a_15169_39095# a_13873_39095# 0
+C834 ui_in[2] a_16992_39095# 0
+C835 a_8169_39095# a_6435_39095# 0
+C836 a_2424_39247# a_4761_39095# 0.01079f
+C837 a_8367_39095# a_6601_39095# 0
+C838 a_10207_39095# a_11463_39069# 0.0228f
+C839 a_8883_39095# a_8533_39095# 0.1477f
+C840 a_17751_39095# a_11941_39095# 0.03656f
+C841 a_4397_39095# a_3275_39095# 0
+C842 ui_in[2] a_25234_39095# 0.10351f
+C843 a_17917_39095# a_11941_39095# 0
+C844 a_4595_39095# a_6435_39095# 0
+C845 a_3007_1333# a_24655_8306# 1.14421f
+C846 a_19990_39095# a_21605_39345# 0
+C847 VDPWR uo_out[1] 0.1975f
+C848 VDPWR a_17566_44273# 0.07039f
+C849 rst_n a_23026_39095# 0.14931f
+C850 a_2424_39247# a_12751_39095# 0
+C851 a_16332_39095# a_15060_39095# 0
+C852 a_7678_39461# a_6329_39095# 0
+C853 ui_in[2] a_18474_39145# 0.07883f
+C854 a_3695_1066# a_24655_8306# 0.00445f
+C855 a_23404_39345# a_4397_39095# 0
+C856 rst_n a_15060_39095# 0.17734f
+C857 a_14145_39095# a_14603_39461# 0.03462f
+C858 a_22902_8306# a_24655_8306# 1.47405f
+C859 a_15222_39461# a_14713_39337# 0
+C860 a_21320_8342# ua[1] 0.11794f
+C861 ui_in[2] a_17167_39069# 0
+C862 a_7487_1288# a_12400_15981# 0.1276f
+C863 a_7487_1288# a_3007_1333# 14.5191f
+C864 rst_n a_2829_39095# 0.03555f
+C865 a_18392_39145# a_15713_39095# 0
+C866 a_9407_1333# a_24655_8306# 0
+C867 uo_out[0] a_22075_39095# 0.00518f
+C868 clk a_3397_39337# 0.00233f
+C869 ui_in[2] a_18481_39411# 0.02979f
+C870 a_7487_1288# a_3695_1066# 0.11502f
+C871 a_20235_39345# uo_out[0] 0.19666f
+C872 a_24175_8306# a_7447_1066# 0
+C873 a_14495_39095# a_14603_39461# 0.03269f
+C874 a_2424_39247# a_5207_39095# 0
+C875 a_24175_8306# a_7165_20055# 0
+C876 a_7487_1288# a_9407_1333# 0.29274f
+C877 a_17917_39461# a_17751_39461# 0.03029f
+C878 a_8533_39095# a_8169_39095# 0.17106f
+C879 a_20230_39247# ui_in[1] 0.38231f
+C880 a_16535_39461# rst_n 0.01537f
+C881 a_23362_1066# ua[0] 0.61374f
+C882 a_2424_39247# a_6951_39095# 0.00519f
+C883 a_4397_39095# ui_in[0] 0.04835f
+C884 a_19577_39095# a_20230_39247# 0.17948f
+C885 a_3007_1333# a_8767_1288# 0.17238f
+C886 a_8767_1288# a_12400_15981# 0.1276f
+C887 a_5329_39337# a_5676_39095# 0.02725f
+C888 a_7059_39461# a_6435_39095# 0
+C889 a_24232_39345# uo_out[1] 0
+C890 a_2424_39247# a_7516_39095# 0.00588f
+C891 a_8815_1066# a_7447_1066# 0.82576f
+C892 VDPWR a_18392_39145# 0.00243f
+C893 a_3695_1066# a_8767_1288# 0.11159f
+C894 a_6856_39095# clk 0.00126f
+C895 a_14400_39095# a_13979_39095# 0.06089f
+C896 a_8367_39095# a_8788_39095# 0.06089f
+C897 a_2424_39247# a_13979_39095# 0.01075f
+C898 a_5373_39095# a_5111_39095# 0.00171f
+C899 VDPWR uio_oe[5] 0.47484f
+C900 a_20787_39095# a_20230_39247# 0
+C901 a_2424_39247# a_12873_39337# 0.00451f
+C902 a_13150_44273# a_12598_44273# 0
+C903 VDPWR a_3287_39461# 0.10015f
+C904 a_2510_39095# a_3441_39095# 0
+C905 a_5111_39095# a_5329_39337# 0.14035f
+C906 a_8767_1288# a_9407_1333# 15.4474f
+C907 a_21320_8342# a_18007_8342# 0.04589f
+C908 a_21004_39095# rst_n 0
+C909 ui_in[1] a_8127_1333# 0.09519f
+C910 a_2415_1066# a_7447_1066# 2.02065f
+C911 a_12751_39095# a_12139_39095# 0.00188f
+C912 a_8367_39095# clk 0.17885f
+C913 a_14145_39095# a_15060_39095# 0.07685f
+C914 a_2415_1066# a_7165_20055# 0.67106f
+C915 VDPWR uio_oe[1] 0.47484f
+C916 a_2367_1288# ui_in[1] 0.25272f
+C917 a_21523_39345# a_22292_39095# 0.01875f
+C918 a_7047_39095# rst_n 0.00176f
+C919 a_17971_39069# a_18001_39095# 0.2234f
+C920 uo_out[2] uo_out[3] 0.06892f
+C921 a_20230_39247# a_20317_39345# 0.00184f
+C922 a_6601_39095# a_7169_39337# 0.12921f
+C923 a_4397_39095# uo_out[1] 1.81004f
+C924 a_16332_39095# a_11941_39095# 0
+C925 a_8991_39461# rst_n 0.01578f
+C926 rst_n a_11941_39095# 0.29182f
+C927 a_6980_8306# a_2367_1288# 1.19298f
+C928 ui_in[2] a_27043_39095# 0
+C929 a_14495_39095# a_15060_39095# 0
+C930 VDPWR uo_out[4] 0.47484f
+C931 a_2424_39247# a_10723_39095# 0.00519f
+C932 a_10101_39095# a_10723_39095# 0.01013f
+C933 a_13150_44273# a_13702_44273# 0
+C934 a_4761_39095# a_4595_39095# 0.53895f
+C935 uo_out[7] a_14806_44273# 0.04997f
+C936 a_3397_39337# a_3906_39461# 0
+C937 rst_n a_21523_39345# 0.15783f
+C938 a_7447_1066# ua[2] 0.94283f
+C939 a_2424_39247# a_17971_39069# 0.11626f
+C940 a_17917_39461# uo_out[1] 0
+C941 a_16992_39095# a_11941_39095# 0.0019f
+C942 a_11288_39095# a_10723_39095# 0
+C943 ua[2] a_7165_20055# 0.18143f
+C944 a_2415_1066# a_11325_12380# 0
+C945 a_9840_15981# a_21782_8306# 0
+C946 a_12139_39095# a_13979_39095# 0
+C947 a_12598_44273# a_12046_44273# 0
+C948 a_20235_39345# a_15713_39095# 0
+C949 uio_out[3] uio_out[2] 0.06892f
+C950 a_12139_39095# a_12873_39337# 0.05641f
+C951 a_2424_39247# a_18001_39095# 0.04961f
+C952 rst_n a_14713_39337# 0.11401f
+C953 a_21320_8342# a_24655_8306# 0
+C954 rst_n a_12655_39095# 0.09552f
+C955 a_18474_39145# a_11941_39095# 0
+C956 a_24314_39345# a_21523_39345# 0.00126f
+C957 a_4397_39095# a_3287_39461# 0.00113f
+C958 a_17167_39069# a_11941_39095# 0.00172f
+C959 a_19202_39461# uo_out[0] 0.00661f
+C960 a_7487_1288# a_23404_39345# 0.09378f
+C961 a_25234_39095# a_21523_39345# 0.00442f
+C962 a_19014_39461# uo_out[1] 0
+C963 a_7487_1288# a_21320_8342# 0.28303f
+C964 a_14145_39095# a_11941_39095# 0
+C965 VDPWR a_22075_39095# 0.22507f
+C966 a_5207_39095# a_4595_39095# 0.00188f
+C967 a_6951_39095# a_8169_39095# 0
+C968 uo_out[7] uo_out[6] 0.06892f
+C969 a_24175_8306# a_16080_16017# 0.00142f
+C970 a_20235_39345# VDPWR 0.50046f
+C971 a_2424_39247# a_14400_39095# 0.0024f
+C972 a_7516_39095# a_8169_39095# 0.00662f
+C973 a_26675_39095# uo_out[0] 0.13927f
+C974 a_2424_39247# a_10101_39095# 0.14727f
+C975 ui_in[2] a_16077_39095# 0
+C976 a_13395_39069# VDPWR 0.27828f
+C977 a_13382_39461# rst_n 0
+C978 a_23362_1066# a_23620_1066# 1.03591f
+C979 a_19055_1066# ua[0] 0.00566f
+C980 a_7691_39069# VDPWR 0.2818f
+C981 a_19990_39095# uo_out[1] 0.10122f
+C982 a_17971_39069# a_16645_39337# 0
+C983 a_17751_39095# a_17917_39095# 0.00665f
+C984 clk a_7169_39337# 0.00251f
+C985 a_16689_39095# rst_n 0.00396f
+C986 a_21370_39095# uo_out[0] 0.13299f
+C987 uio_oe[2] uio_oe[3] 0.06892f
+C988 a_14495_39095# a_11941_39095# 0
+C989 a_2424_39247# a_11288_39095# 0.0053f
+C990 a_10101_39095# a_11288_39095# 0.0028f
+C991 ui_in[2] a_20230_39247# 0.1035f
+C992 a_12305_39095# a_13873_39095# 0.00169f
+C993 a_8767_1288# a_21320_8342# 0.28345f
+C994 a_7487_1288# ui_in[0] 0.10653f
+C995 a_18647_39411# rst_n 0
+C996 uio_out[4] uio_out[5] 0.06892f
+C997 a_12305_39095# clk 0.01265f
+C998 a_3007_1333# a_17367_8342# 1.16649f
+C999 a_17367_8342# a_12400_15981# 0.64249f
+C1000 a_2510_39095# rst_n 0.03538f
+C1001 a_2415_1066# a_16080_16017# 0.05278f
+C1002 a_12560_39095# a_13873_39095# 0
+C1003 a_3695_1066# a_17367_8342# 0.00457f
+C1004 a_14145_39095# a_14713_39337# 0.12921f
+C1005 a_10207_39095# a_11941_39095# 0
+C1006 a_5111_39095# a_5219_39461# 0.03269f
+C1007 a_7678_39461# a_7169_39337# 0
+C1008 a_19014_39461# a_18392_39145# 0
+C1009 a_3397_39337# a_2663_39095# 0.05641f
+C1010 a_12560_39095# clk 0
+C1011 rst_n a_11450_39461# 0
+C1012 VDPWR a_9623_39069# 0.27828f
+C1013 ui_in[2] a_8127_1333# 0.109f
+C1014 a_8815_1066# a_7535_1066# 2.79618f
+C1015 a_8767_1288# ui_in[0] 0.07666f
+C1016 a_6951_39095# a_7059_39461# 0.03269f
+C1017 a_15911_39095# a_16427_39095# 0.10647f
+C1018 a_10373_39095# VDPWR 0.40546f
+C1019 a_15060_39095# a_16077_39095# 0
+C1020 a_9101_39337# VDPWR 0.17438f
+C1021 a_2424_39247# a_16645_39337# 0.00572f
+C1022 a_5329_39337# clk 0.00248f
+C1023 a_13395_39069# a_13220_39095# 0.16144f
+C1024 ui_in[2] a_2367_1288# 0.23044f
+C1025 a_3007_1333# a_12400_15981# 0.28707f
+C1026 a_14495_39095# a_14713_39337# 0.14035f
+C1027 a_7487_1288# uo_out[1] 0.45854f
+C1028 a_2424_39247# a_14757_39095# 0
+C1029 a_3007_1333# a_3695_1066# 2.77034f
+C1030 a_2415_1066# a_4925_12380# 0.02749f
+C1031 a_8883_39095# a_10101_39095# 0.00102f
+C1032 a_3695_1066# a_12400_15981# 2.75625f
+C1033 a_14400_39095# a_12139_39095# 0
+C1034 a_8883_39095# a_2424_39247# 0.00519f
+C1035 a_2415_1066# a_3805_12380# 0
+C1036 a_2424_39247# a_12139_39095# 0.01061f
+C1037 a_3441_39095# rst_n 0.00396f
+C1038 a_12139_39095# a_10101_39095# 0
+C1039 a_20230_39247# a_23026_39095# 0.04429f
+C1040 a_25510_39345# a_25234_39095# 0.00124f
+C1041 a_3007_1333# a_22902_8306# 1.2635f
+C1042 a_12400_15981# a_22902_8306# 0
+C1043 a_10985_39095# a_10723_39095# 0.00171f
+C1044 a_15222_39461# rst_n 0
+C1045 rst_n a_5851_39069# 0.21155f
+C1046 a_24175_8306# VDPWR 0.07298f
+C1047 a_4397_39095# a_22075_39095# 0
+C1048 a_18474_39145# a_18647_39411# 0.003f
+C1049 ua[0] a_8127_1333# 0.1244f
+C1050 a_3695_1066# a_22902_8306# 0.00445f
+C1051 a_4397_39095# a_20235_39345# 0.1516f
+C1052 a_3007_1333# a_9407_1333# 0.20196f
+C1053 a_2367_1288# ua[0] 2.25216f
+C1054 a_12400_15981# a_9407_1333# 0.13509f
+C1055 a_12139_39095# a_11288_39095# 0
+C1056 a_13395_39069# a_4397_39095# 0
+C1057 a_16535_39461# a_16077_39095# 0.03462f
+C1058 a_7691_39069# a_4397_39095# 0
+C1059 a_10628_39095# a_11941_39095# 0
+C1060 a_3695_1066# a_9407_1333# 0.1117f
+C1061 a_3853_39095# a_2663_39095# 0
+C1062 a_8767_1288# uo_out[1] 0.10087f
+C1063 a_15911_39095# a_13873_39095# 0
+C1064 uio_oe[3] a_8734_44273# 0.01005f
+C1065 a_18481_39411# a_18647_39411# 0.00996f
+C1066 a_8815_1066# VDPWR 0.28464f
+C1067 a_2367_1288# a_21782_8306# 1.20359f
+C1068 a_22403_39095# uo_out[0] 0.00528f
+C1069 a_15911_39095# clk 0.2018f
+C1070 a_8127_1333# a_23026_39095# 0.54081f
+C1071 a_3695_1066# a_2685_8480# 0.00348f
+C1072 a_17751_39095# rst_n 0
+C1073 a_7625_39095# a_6435_39095# 0
+C1074 a_25679_39095# a_26675_39095# 0
+C1075 a_8169_39095# a_10101_39095# 0.01551f
+C1076 a_17971_39069# a_17751_39461# 0.0067f
+C1077 a_2424_39247# a_8169_39095# 0.14538f
+C1078 VDPWR a_3084_39095# 0.05735f
+C1079 VDPWR a_5676_39095# 0.23444f
+C1080 a_7691_39069# a_6435_39095# 0.0228f
+C1081 a_7165_20055# a_12445_12380# 0
+C1082 a_2415_1066# VDPWR 0.61751f
+C1083 a_19202_39461# VDPWR 0.22525f
+C1084 a_2424_39247# a_4595_39095# 0.01075f
+C1085 a_3919_39069# a_4098_39095# 0.00806f
+C1086 a_18001_39095# a_17751_39461# 0.02837f
+C1087 a_13329_39095# a_11941_39095# 0
+C1088 a_17751_39095# a_16992_39095# 0
+C1089 a_25428_39345# clk 0
+C1090 a_10819_39095# a_10723_39095# 0.01379f
+C1091 a_19055_1066# a_23620_1066# 0.90134f
+C1092 a_26675_39095# VDPWR 0.21434f
+C1093 a_11941_39095# a_16077_39095# 0.00101f
+C1094 a_2424_39247# a_10985_39095# 0
+C1095 a_11941_39095# a_12763_39461# 0.00363f
+C1096 a_5111_39095# VDPWR 0.16673f
+C1097 a_10101_39095# a_10985_39095# 0
+C1098 a_4397_39095# a_9623_39069# 0
+C1099 a_14591_39095# a_13873_39095# 0
+C1100 a_9802_39095# a_9623_39069# 0.00806f
+C1101 a_10373_39095# a_4397_39095# 0
+C1102 a_9101_39337# a_4397_39095# 0
+C1103 a_14145_39095# a_15222_39461# 0
+C1104 a_21370_39095# VDPWR 0.29863f
+C1105 a_15169_39095# a_15060_39095# 0.00742f
+C1106 a_2424_39247# a_3275_39095# 0
+C1107 clk uo_out[0] 0.11826f
+C1108 a_19014_39461# a_20235_39345# 0
+C1109 uo_out[0] m2_27484_39160# 0
+C1110 a_17167_39069# a_17751_39095# 0
+C1111 ui_in[3] uo_out[0] 0.07294f
+C1112 a_2424_39247# a_17751_39461# 0.0281f
+C1113 VDPWR a_3179_39095# 0.16676f
+C1114 a_9448_39095# a_9623_39069# 0.16144f
+C1115 VDPWR ua[2] 0.76895f
+C1116 a_9448_39095# a_10373_39095# 0
+C1117 a_9448_39095# a_9101_39337# 0.02725f
+C1118 rst_n a_22292_39095# 0
+C1119 a_11325_12380# a_12445_12380# 0.2546f
+C1120 a_19990_39095# a_20235_39345# 1.0301f
+C1121 a_7691_39069# a_8533_39095# 0
+C1122 a_2415_1066# a_9060_8306# 0
+C1123 a_2424_39247# a_7059_39461# 0.00187f
+C1124 a_20230_39247# a_21523_39345# 0.43819f
+C1125 a_8883_39095# a_8169_39095# 0.00882f
+C1126 a_8815_1066# ua[1] 0.44002f
+C1127 a_12655_39095# a_12763_39461# 0.03269f
+C1128 a_3397_39337# a_2829_39095# 0.12921f
+C1129 a_11941_39095# a_11397_39095# 0
+C1130 a_17971_39069# uo_out[1] 0
+C1131 a_8182_44273# a_7630_44273# 0
+C1132 a_2424_39247# a_10819_39095# 0
+C1133 a_10819_39095# a_10101_39095# 0
+C1134 a_9286_44273# VDPWR 0.07039f
+C1135 a_16332_39095# rst_n 0.00109f
+C1136 VDPWR a_6601_39095# 0.40546f
+C1137 a_4397_39095# a_3084_39095# 0
+C1138 a_3007_1333# a_21320_8342# 0.41753f
+C1139 a_12400_15981# a_21320_8342# 1.28307f
+C1140 a_15911_39095# a_18558_39145# 0
+C1141 a_4397_39095# a_5676_39095# 0.0028f
+C1142 a_10941_39337# VDPWR 0.17438f
+C1143 a_2415_1066# ua[1] 1.38909f
+C1144 a_23620_1066# a_8127_1333# 0
+C1145 a_18001_39095# uo_out[1] 0
+C1146 a_15713_39095# a_16427_39095# 0.00864f
+C1147 a_3695_1066# a_21320_8342# 0.124f
+C1148 a_4397_39095# a_19202_39461# 0
+C1149 a_3744_39095# a_3179_39095# 0
+C1150 a_7047_39095# a_6329_39095# 0
+C1151 a_5785_39095# a_5676_39095# 0.00742f
+C1152 a_21320_8342# a_22902_8306# 0.09066f
+C1153 a_21523_39345# a_8127_1333# 0.04995f
+C1154 a_2367_1288# a_23620_1066# 0
+C1155 a_6980_8306# a_7447_1066# 0
+C1156 a_12305_39095# a_11463_39069# 0
+C1157 a_12917_39095# a_11941_39095# 0
+C1158 a_6980_8306# a_7165_20055# 0.37866f
+C1159 a_8533_39095# a_9623_39069# 0.02182f
+C1160 a_8533_39095# a_9101_39337# 0.12921f
+C1161 a_26675_39095# a_4397_39095# 0
+C1162 a_7487_1288# a_22075_39095# 0
+C1163 a_8127_1333# a_20360_8342# 0
+C1164 a_9407_1333# a_21320_8342# 0.31969f
+C1165 a_8533_39095# a_10373_39095# 0.00102f
+C1166 a_5111_39095# a_4397_39095# 0.01008f
+C1167 a_2367_1288# a_20360_8342# 0.18993f
+C1168 a_7487_1288# a_20235_39345# 0.53611f
+C1169 uio_in[1] uio_in[2] 0.01551f
+C1170 rst_n a_15414_39095# 0.00374f
+C1171 a_4397_39095# a_6030_39095# 0
+C1172 a_16992_39095# rst_n 0.178f
+C1173 a_7447_1066# a_6045_12380# 0.00188f
+C1174 a_7165_20055# a_6045_12380# 0.55024f
+C1175 a_21370_39095# a_4397_39095# 0.1035f
+C1176 a_3007_1333# ui_in[0] 0.15172f
+C1177 a_8182_44273# a_8734_44273# 0
+C1178 uio_oe[4] a_7630_44273# 0.04997f
+C1179 a_6435_39095# a_5676_39095# 0
+C1180 a_3853_39095# a_2829_39095# 0
+C1181 a_22403_39095# VDPWR 0.16515f
+C1182 rst_n a_25234_39095# 0.09544f
+C1183 a_2424_39247# uo_out[1] 0
+C1184 VDPWR a_16427_39095# 0.16673f
+C1185 a_15713_39095# a_13873_39095# 0.68894f
+C1186 a_4397_39095# a_3179_39095# 0.001f
+C1187 ua[2] ua[1] 0.24772f
+C1188 a_17971_39069# a_18392_39145# 0.01675f
+C1189 uio_in[4] uio_in[5] 0.01551f
+C1190 clk a_15713_39095# 0.4844f
+C1191 uo_out[0] a_18558_39145# 0
+C1192 a_18474_39145# rst_n 0
+C1193 a_25428_39345# ui_in[1] 0
+C1194 a_8767_1288# a_20235_39345# 0
+C1195 a_9407_1333# ui_in[0] 0.42385f
+C1196 a_25679_39095# clk 0.1535f
+C1197 a_17167_39069# rst_n 0.21652f
+C1198 a_2415_1066# a_18007_8342# 0
+C1199 a_18001_39095# a_18392_39145# 0.02235f
+C1200 VDPWR uio_oe[6] 0.47484f
+C1201 a_6980_8306# a_11325_12380# 0.00406f
+C1202 ui_in[3] a_15713_39095# 0.46614f
+C1203 a_5838_39461# rst_n 0
+C1204 a_12655_39095# a_12917_39095# 0.00171f
+C1205 VDPWR a_17014_44273# 0.07039f
+C1206 a_18481_39411# rst_n 0
+C1207 a_14145_39095# rst_n 0.03598f
+C1208 VDPWR a_8788_39095# 0.05733f
+C1209 a_10373_39095# a_10831_39461# 0.03462f
+C1210 a_15235_39069# a_13873_39095# 0.00189f
+C1211 VDPWR a_13150_44273# 0.07039f
+C1212 a_3007_1333# uo_out[1] 0.12237f
+C1213 a_11325_12380# a_6045_12380# 0.22924f
+C1214 a_19014_39461# a_19202_39461# 0.07838f
+C1215 ui_in[1] uo_out[0] 0.06937f
+C1216 a_15169_39095# a_14713_39337# 0
+C1217 VDPWR a_13873_39095# 0.61722f
+C1218 a_18474_39145# a_16992_39095# 0
+C1219 a_15235_39069# clk 0.01106f
+C1220 a_7516_39095# a_7625_39095# 0.00742f
+C1221 a_19577_39095# uo_out[0] 0.21362f
+C1222 a_4397_39095# a_6601_39095# 0
+C1223 a_6856_39095# a_7047_39095# 0
+C1224 a_10205_12380# a_7165_20055# 0
+C1225 a_17167_39069# a_16992_39095# 0.16144f
+C1226 a_10941_39337# a_4397_39095# 0
+C1227 a_24175_8306# a_24655_8306# 0.33718f
+C1228 a_14495_39095# rst_n 0.09583f
+C1229 VDPWR clk 1.73773f
+C1230 a_7059_39461# a_8169_39095# 0
+C1231 uio_oe[0] uio_out[7] 0.06892f
+C1232 VDPWR m2_27484_39160# 0
+C1233 a_19990_39095# a_19202_39461# 0.00129f
+C1234 rst_n a_5016_39095# 0
+C1235 a_20787_39095# uo_out[0] 0.00497f
+C1236 a_2424_39247# a_18392_39145# 0.00889f
+C1237 a_9407_1333# uo_out[1] 0.04766f
+C1238 VDPWR a_3805_20055# 0.01428f
+C1239 a_7691_39069# a_7516_39095# 0.16144f
+C1240 ui_in[3] VDPWR 0.33402f
+C1241 a_13395_39069# a_13979_39095# 0.00237f
+C1242 a_2424_39247# a_3287_39461# 0.00187f
+C1243 a_17167_39069# a_18474_39145# 0
+C1244 ui_in[7] ui_in[6] 0.01551f
+C1245 a_2415_1066# a_6045_20055# 0
+C1246 a_8367_39095# a_8991_39461# 0
+C1247 a_6601_39095# a_6435_39095# 0.53895f
+C1248 a_21370_39095# a_19990_39095# 0.00543f
+C1249 rst_n a_10207_39095# 0.17856f
+C1250 a_18481_39411# a_18474_39145# 0.0883f
+C1251 a_7678_39461# VDPWR 0
+C1252 a_7487_1288# a_8815_1066# 1.10008f
+C1253 a_17346_39095# a_15713_39095# 0
+C1254 a_22403_39095# a_4397_39095# 0
+C1255 a_2424_39247# a_9145_39095# 0
+C1256 a_9145_39095# a_10101_39095# 0
+C1257 a_13220_39095# a_13873_39095# 0.00656f
+C1258 a_4397_39095# a_16427_39095# 0
+C1259 VDPWR a_12445_12380# 0.0364f
+C1260 a_2415_1066# a_24655_8306# 0
+C1261 a_11325_12380# a_10205_12380# 0.2546f
+C1262 a_3744_39095# clk 0.00532f
+C1263 VDPWR a_12046_44273# 0.07039f
+C1264 a_24232_39345# clk 0
+C1265 clk a_13220_39095# 0.00747f
+C1266 uo_out[4] a_16462_44273# 0.04997f
+C1267 a_24232_39345# ui_in[3] 0.00104f
+C1268 a_4761_39095# a_5676_39095# 0.07685f
+C1269 a_2415_1066# a_7487_1288# 0.09528f
+C1270 uo_out[5] a_15910_44273# 0.04997f
+C1271 a_8979_39095# rst_n 0.00176f
+C1272 a_8767_1288# a_8815_1066# 1.05593f
+C1273 a_18558_39145# a_15713_39095# 0.03537f
+C1274 a_14145_39095# a_14495_39095# 0.1477f
+C1275 a_17971_39069# a_20235_39345# 0
+C1276 a_6329_39095# a_5851_39069# 0.05641f
+C1277 a_4397_39095# a_13873_39095# 0.18327f
+C1278 a_7487_1288# a_26675_39095# 0.02176f
+C1279 a_5111_39095# a_4761_39095# 0.1477f
+C1280 a_10628_39095# rst_n 0.00108f
+C1281 a_8533_39095# a_6601_39095# 0
+C1282 a_2510_39095# a_3397_39337# 0.00482f
+C1283 ui_in[2] a_15911_39095# 0
+C1284 a_18001_39095# a_20235_39345# 0
+C1285 a_4397_39095# clk 5.63513f
+C1286 a_6980_8306# a_4925_12380# 0.0028f
+C1287 ua[0] a_7447_1066# 0.35689f
+C1288 a_2415_1066# a_8767_1288# 0.09546f
+C1289 ua[0] a_7165_20055# 0.16216f
+C1290 VDPWR a_3906_39461# 0
+C1291 a_19577_39095# a_15713_39095# 0
+C1292 a_9060_8306# a_12445_12380# 0.00235f
+C1293 ui_in[3] a_4397_39095# 0.05671f
+C1294 a_25679_39095# ui_in[1] 0
+C1295 a_4925_12380# a_6045_12380# 0.11728f
+C1296 a_8788_39095# a_6435_39095# 0
+C1297 a_7447_1066# a_21782_8306# 0
+C1298 a_7487_1288# ua[2] 0
+C1299 VDPWR a_18558_39145# 0.00441f
+C1300 a_21782_8306# a_7165_20055# 0
+C1301 a_8883_39095# a_9145_39095# 0.00171f
+C1302 a_20230_39247# a_22292_39095# 0.00963f
+C1303 a_2424_39247# a_7625_39095# 0
+C1304 a_25428_39345# ui_in[2] 0
+C1305 a_17917_39461# a_13873_39095# 0
+C1306 a_9448_39095# clk 0.00801f
+C1307 a_10373_39095# a_10723_39095# 0.1477f
+C1308 a_13329_39095# rst_n 0
+C1309 clk a_6435_39095# 0.2154f
+C1310 a_7047_39095# a_7169_39337# 0
+C1311 a_16332_39095# a_16077_39095# 0.04878f
+C1312 a_2424_39247# a_20235_39345# 0
+C1313 a_3441_39095# a_3397_39337# 0
+C1314 a_23404_39345# uo_out[1] 0
+C1315 a_2424_39247# a_13395_39069# 0.00594f
+C1316 rst_n a_12763_39461# 0.01556f
+C1317 a_7691_39069# a_2424_39247# 0.00625f
+C1318 rst_n a_16077_39095# 0.03611f
+C1319 VDPWR ui_in[1] 0.19023f
+C1320 a_3853_39095# a_2510_39095# 0
+C1321 a_21115_39095# uo_out[0] 0.00528f
+C1322 a_5111_39095# a_5207_39095# 0.01379f
+C1323 a_10941_39337# a_10831_39461# 0.05795f
+C1324 a_8767_1288# ua[2] 0
+C1325 uo_out[2] uo_out[0] 0
+C1326 a_17101_39095# rst_n 0
+C1327 a_19577_39095# VDPWR 0.54867f
+C1328 ui_in[2] uo_out[0] 0.14596f
+C1329 a_23486_39345# a_8127_1333# 0
+C1330 a_3744_39095# a_3906_39461# 0.00645f
+C1331 a_15911_39095# a_15060_39095# 0
+C1332 a_6980_8306# VDPWR 0.40384f
+C1333 a_8127_1333# a_22292_39095# 0
+C1334 a_4761_39095# a_6601_39095# 0.00102f
+C1335 a_20230_39247# rst_n 0.10354f
+C1336 a_19014_39461# a_13873_39095# 0
+C1337 a_12305_39095# a_11941_39095# 0.17135f
+C1338 a_20787_39095# VDPWR 0.22681f
+C1339 VDPWR a_6045_12380# 0.01652f
+C1340 a_8533_39095# a_8788_39095# 0.04878f
+C1341 uio_in[7] uo_out[0] 0.01551f
+C1342 a_16992_39095# a_16077_39095# 0.07685f
+C1343 uio_in[7] uio_in[6] 0.01551f
+C1344 a_8169_39095# a_9145_39095# 0
+C1345 uo_out[1] ui_in[0] 0.04894f
+C1346 a_19014_39461# clk 0
+C1347 a_17101_39095# a_16992_39095# 0.00742f
+C1348 a_2424_39247# a_7870_39095# 0
+C1349 a_23362_1066# a_19055_1066# 0.95402f
+C1350 a_2510_39095# a_4098_39095# 0
+C1351 a_12560_39095# a_11941_39095# 0.11339f
+C1352 a_19014_39461# ui_in[3] 0.1665f
+C1353 a_8533_39095# clk 0.01122f
+C1354 a_16332_39095# a_16523_39095# 0
+C1355 a_16535_39461# a_15911_39095# 0
+C1356 a_20235_39345# a_9407_1333# 0
+C1357 a_19990_39095# clk 0.10155f
+C1358 uio_out[3] a_13150_44273# 0.01005f
+C1359 a_20317_39345# VDPWR 0.01164f
+C1360 rst_n a_16523_39095# 0.00176f
+C1361 a_2424_39247# a_9101_39337# 0.00451f
+C1362 a_2424_39247# a_9623_39069# 0.0063f
+C1363 a_9623_39069# a_10101_39095# 0.06604f
+C1364 a_18474_39145# a_16077_39095# 0
+C1365 a_2424_39247# a_10373_39095# 0.01079f
+C1366 rst_n a_8127_1333# 0.114f
+C1367 a_4397_39095# a_3906_39461# 0
+C1368 a_10373_39095# a_10101_39095# 0.17319f
+C1369 uio_oe[0] uio_oe[1] 0.06892f
+C1370 a_9101_39337# a_10101_39095# 0.00166f
+C1371 a_22403_39095# a_7487_1288# 0
+C1372 a_17167_39069# a_16077_39095# 0.02182f
+C1373 a_2367_1288# rst_n 0.4709f
+C1374 rst_n a_11397_39095# 0
+C1375 uo_out[0] a_23026_39095# 0.19679f
+C1376 a_19990_39095# ui_in[3] 0.10257f
+C1377 a_3919_39069# VDPWR 0.2818f
+C1378 a_18481_39411# a_16077_39095# 0
+C1379 a_14145_39095# a_16077_39095# 0
+C1380 VDPWR a_11463_39069# 0.2818f
+C1381 VDPWR a_2663_39095# 0.37551f
+C1382 a_10373_39095# a_11288_39095# 0.07685f
+C1383 a_13395_39069# a_12139_39095# 0.0228f
+C1384 a_17971_39069# a_19202_39461# 0
+C1385 a_10628_39095# a_10207_39095# 0.06089f
+C1386 a_12305_39095# a_12655_39095# 0.1477f
+C1387 a_6980_8306# a_9060_8306# 2.43642f
+C1388 a_18474_39145# a_20230_39247# 0
+C1389 a_17566_44273# uo_out[1] 0.00215f
+C1390 a_6951_39095# a_6601_39095# 0.1477f
+C1391 a_6329_39095# rst_n 0.22843f
+C1392 a_24314_39345# a_8127_1333# 0
+C1393 a_7516_39095# a_6601_39095# 0.07685f
+C1394 VDPWR a_10205_12380# 0.01428f
+C1395 a_18001_39095# a_19202_39461# 0.05977f
+C1396 rst_n a_12917_39095# 0.00396f
+C1397 a_9060_8306# a_6045_12380# 0.12528f
+C1398 a_12560_39095# a_12655_39095# 0.02667f
+C1399 a_4397_39095# ui_in[1] 0.05379f
+C1400 a_25234_39095# a_8127_1333# 0
+C1401 a_19577_39095# a_4397_39095# 0.15731f
+C1402 a_7447_1066# a_23620_1066# 0
+C1403 a_2367_1288# a_25234_39095# 0
+C1404 a_15911_39095# a_11941_39095# 0
+C1405 a_23620_1066# a_7165_20055# 0.00512f
+C1406 rst_n a_15169_39095# 0
+C1407 a_8169_39095# a_7625_39095# 0
+C1408 a_14603_39461# a_15713_39095# 0.00101f
+C1409 a_12305_39095# a_13382_39461# 0
+C1410 a_7487_1288# clk 0.42616f
+C1411 a_7447_1066# a_20360_8342# 0
+C1412 a_3007_1333# a_24175_8306# 1.34051f
+C1413 a_16080_16017# a_21782_8306# 0.64142f
+C1414 a_7487_1288# m2_27484_39160# 0.11175f
+C1415 a_20787_39095# a_4397_39095# 0
+C1416 a_20360_8342# a_7165_20055# 0
+C1417 a_4761_39095# clk 0.01336f
+C1418 a_3744_39095# a_3919_39069# 0.16144f
+C1419 a_3744_39095# a_2663_39095# 0.06243f
+C1420 a_3695_1066# a_24175_8306# 0.00458f
+C1421 a_12751_39095# a_13873_39095# 0
+C1422 a_2424_39247# a_3084_39095# 0.00265f
+C1423 a_23362_1066# a_8127_1333# 0
+C1424 ui_in[2] a_15713_39095# 0.18974f
+C1425 a_7691_39069# a_8169_39095# 0.06426f
+C1426 a_2424_39247# a_5676_39095# 0.00506f
+C1427 a_7487_1288# ui_in[3] 0.16605f
+C1428 a_23362_1066# a_2367_1288# 0.47041f
+C1429 ui_in[2] a_25679_39095# 0.00264f
+C1430 a_2424_39247# a_19202_39461# 0
+C1431 a_2415_1066# a_17367_8342# 0
+C1432 a_8883_39095# a_9101_39337# 0.14035f
+C1433 a_24175_8306# a_22902_8306# 1.63675f
+C1434 a_10373_39095# a_12139_39095# 0
+C1435 a_3007_1333# a_8815_1066# 0.00158f
+C1436 rst_n a_3397_39337# 0.1142f
+C1437 uio_oe[2] VDPWR 0.47484f
+C1438 a_21004_39095# uo_out[0] 0.00607f
+C1439 ua[0] a_7535_1066# 3.17378f
+C1440 a_19014_39461# a_18558_39145# 0.00648f
+C1441 a_2424_39247# a_5111_39095# 0.00519f
+C1442 VDPWR a_14603_39461# 0.10015f
+C1443 a_8767_1288# clk 0.1577f
+C1444 a_10941_39337# a_10723_39095# 0.14035f
+C1445 a_8767_1288# m2_27484_39160# 0.10443f
+C1446 a_10205_12380# a_9060_8306# 0.00731f
+C1447 a_5838_39461# a_6329_39095# 0
+C1448 a_2424_39247# a_6030_39095# 0
+C1449 a_21115_39095# VDPWR 0.16299f
+C1450 a_2415_1066# a_12400_15981# 0.13589f
+C1451 a_8815_1066# a_9407_1333# 1.15715f
+C1452 uo_out[2] VDPWR 0.46146f
+C1453 a_2415_1066# a_3007_1333# 2.85416f
+C1454 a_8767_1288# ui_in[3] 0.44196f
+C1455 ui_in[2] VDPWR 0.48483f
+C1456 a_7870_39095# a_8169_39095# 0
+C1457 a_3919_39069# a_4397_39095# 0.05496f
+C1458 a_7516_39095# a_8788_39095# 0
+C1459 a_4397_39095# a_2663_39095# 0
+C1460 a_2415_1066# a_3695_1066# 14.2941f
+C1461 a_4397_39095# a_11463_39069# 0
+C1462 a_6856_39095# rst_n 0.00122f
+C1463 a_2415_1066# a_22902_8306# 0
+C1464 a_6980_8306# a_18007_8342# 0.83896f
+C1465 a_2424_39247# a_3179_39095# 0.00589f
+C1466 a_3007_1333# a_26675_39095# 0
+C1467 a_19014_39461# a_19577_39095# 0.01873f
+C1468 a_14145_39095# a_15169_39095# 0
+C1469 a_23404_39345# a_20235_39345# 0.12953f
+C1470 a_6951_39095# clk 0.00171f
+C1471 a_15060_39095# a_15713_39095# 0.00576f
+C1472 a_8169_39095# a_9623_39069# 0.00144f
+C1473 a_9101_39337# a_8169_39095# 0.00576f
+C1474 a_7447_1066# a_8802_8306# 0
+C1475 a_13979_39095# a_13873_39095# 0.21238f
+C1476 a_10390_44273# a_9838_44273# 0
+C1477 a_2415_1066# a_9407_1333# 0.09566f
+C1478 a_6329_39095# a_5016_39095# 0
+C1479 uo_out[0] a_21523_39345# 0.20299f
+C1480 a_3853_39095# rst_n 0
+C1481 a_7516_39095# clk 0.00691f
+C1482 a_8802_8306# a_7165_20055# 0.01882f
+C1483 VDPWR a_7630_44273# 0.07039f
+C1484 a_12873_39337# a_13873_39095# 0.00161f
+C1485 uo_out[4] uo_out[1] 0
+C1486 a_2685_20055# a_3805_20055# 0.2546f
+C1487 a_10207_39095# a_11397_39095# 0
+C1488 ua[0] VDPWR 0.3823f
+C1489 rst_n a_17154_39461# 0
+C1490 clk a_13979_39095# 0.20706f
+C1491 a_19577_39095# a_19990_39095# 0.50178f
+C1492 a_19014_39461# a_20787_39095# 0
+C1493 a_8367_39095# rst_n 0.18075f
+C1494 clk a_12873_39337# 0.00244f
+C1495 a_9840_15981# a_8127_1333# 0.09511f
+C1496 a_2415_1066# a_2685_8480# 2.27785f
+C1497 a_2367_1288# a_9840_15981# 0.11559f
+C1498 VDPWR a_21782_8306# 0.09567f
+C1499 a_3007_1333# ua[2] 0
+C1500 a_14591_39095# a_14713_39337# 0
+C1501 a_17971_39069# a_16427_39095# 0
+C1502 a_15235_39069# a_15060_39095# 0.16144f
+C1503 ui_in[2] a_24232_39345# 0
+C1504 a_19990_39095# a_20787_39095# 0.00416f
+C1505 VDPWR a_23026_39095# 0.48525f
+C1506 VDPWR a_7078_44273# 0.07039f
+C1507 a_2424_39247# a_6601_39095# 0.01079f
+C1508 a_16535_39461# a_15713_39095# 0.00346f
+C1509 a_2424_39247# a_10941_39337# 0.00451f
+C1510 a_2367_1288# a_27043_39095# 0.00154f
+C1511 a_10941_39337# a_10101_39095# 0.00611f
+C1512 a_16992_39095# a_17154_39461# 0.00645f
+C1513 VDPWR a_15060_39095# 0.2357f
+C1514 a_7678_39461# a_7516_39095# 0.00645f
+C1515 a_4098_39095# rst_n 0.00407f
+C1516 VDPWR a_2829_39095# 0.40609f
+C1517 VDPWR a_8734_44273# 0.07039f
+C1518 a_21370_39095# a_21605_39345# 0.00172f
+C1519 ua[2] a_9407_1333# 0
+C1520 a_9610_39461# rst_n 0
+C1521 a_10941_39337# a_11288_39095# 0.02725f
+C1522 a_19990_39095# a_20317_39345# 0
+C1523 a_17101_39095# a_16077_39095# 0
+C1524 clk a_10723_39095# 0.00153f
+C1525 a_4397_39095# a_21115_39095# 0
+C1526 a_17971_39069# a_13873_39095# 0.01133f
+C1527 uo_out[1] a_22075_39095# 0
+C1528 a_16080_16017# a_20360_8342# 0.61698f
+C1529 a_25428_39345# a_25510_39345# 0.00477f
+C1530 ui_in[2] a_4397_39095# 0.06228f
+C1531 a_7487_1288# ui_in[1] 0.27047f
+C1532 a_16535_39461# VDPWR 0.10015f
+C1533 a_20235_39345# uo_out[1] 0.15146f
+C1534 a_4595_39095# a_5676_39095# 0.06243f
+C1535 a_17971_39069# clk 0
+C1536 a_19055_1066# a_8127_1333# 0.87756f
+C1537 a_18001_39095# a_13873_39095# 0.00324f
+C1538 a_2424_39247# a_16427_39095# 0.00591f
+C1539 a_24232_39345# a_23026_39095# 0.07462f
+C1540 a_24175_8306# a_21320_8342# 0.00189f
+C1541 a_2367_1288# a_19055_1066# 0
+C1542 a_18647_39411# uo_out[0] 0
+C1543 a_10373_39095# a_10819_39095# 0
+C1544 a_17971_39069# ui_in[3] 0
+C1545 a_11941_39095# a_15713_39095# 0.15242f
+C1546 VDPWR a_9838_44273# 0.07039f
+C1547 a_5111_39095# a_4595_39095# 0.10647f
+C1548 a_3744_39095# a_2829_39095# 0.07685f
+C1549 a_25510_39345# uo_out[0] 0
+C1550 clk ena 0.01551f
+C1551 a_18001_39095# ui_in[3] 0.09123f
+C1552 a_16523_39095# a_16077_39095# 0
+C1553 ua[0] ua[1] 5.50805f
+C1554 a_8815_1066# a_21320_8342# 0
+C1555 a_3275_39095# a_3084_39095# 0
+C1556 a_8767_1288# ui_in[1] 0.19285f
+C1557 a_17014_44273# a_16462_44273# 0
+C1558 a_2424_39247# a_8788_39095# 0.0024f
+C1559 a_21004_39095# VDPWR 0.1954f
+C1560 a_10101_39095# a_8788_39095# 0
+C1561 ui_in[2] a_17917_39461# 0.02274f
+C1562 a_15911_39095# a_17751_39095# 0
+C1563 a_2424_39247# a_13873_39095# 0.35604f
+C1564 a_15235_39069# a_11941_39095# 0
+C1565 a_14400_39095# a_13873_39095# 0.11179f
+C1566 rst_n a_7169_39337# 0.11499f
+C1567 a_4397_39095# a_23026_39095# 0.14888f
+C1568 VDPWR a_11941_39095# 0.71927f
+C1569 a_20230_39247# a_8127_1333# 0
+C1570 a_8991_39461# VDPWR 0.10015f
+C1571 a_14400_39095# clk 0.00118f
+C1572 clk a_10101_39095# 0.4591f
+C1573 a_2415_1066# a_21320_8342# 3.03659f
+C1574 a_2424_39247# clk 0.70385f
+C1575 a_4397_39095# a_15060_39095# 0
+C1576 a_14713_39337# a_15713_39095# 0.00152f
+C1577 a_8367_39095# a_10207_39095# 0
+C1578 a_3919_39069# a_4761_39095# 0
+C1579 a_2424_39247# ui_in[3] 0
+C1580 a_16427_39095# a_16645_39337# 0.14035f
+C1581 a_4397_39095# a_2829_39095# 0.00162f
+C1582 VDPWR a_6526_44273# 0.07039f
+C1583 a_4761_39095# a_2663_39095# 0
+C1584 a_12305_39095# rst_n 0.03689f
+C1585 ui_in[2] a_19014_39461# 0
+C1586 clk a_11288_39095# 0.00559f
+C1587 VDPWR a_23620_1066# 1.39906f
+C1588 VDPWR a_21523_39345# 0.48352f
+C1589 a_3275_39095# a_3179_39095# 0.01379f
+C1590 ua[3] a_7535_1066# 0.00118f
+C1591 a_8169_39095# a_6601_39095# 0.00152f
+C1592 a_19990_39095# a_21115_39095# 0
+C1593 a_12560_39095# rst_n 0.00112f
+C1594 a_5373_39095# rst_n 0.00396f
+C1595 a_3007_1333# clk 0.16737f
+C1596 VDPWR a_20360_8342# 0.41076f
+C1597 rst_n a_9557_39095# 0
+C1598 a_4595_39095# a_6601_39095# 0
+C1599 a_7678_39461# a_2424_39247# 0
+C1600 a_3007_1333# m2_27484_39160# 0.10443f
+C1601 a_2367_1288# a_8127_1333# 0.20808f
+C1602 ui_in[2] a_19990_39095# 0.10286f
+C1603 uio_in[1] uio_in[0] 0.01551f
+C1604 a_5329_39337# rst_n 0.11443f
+C1605 a_2424_39247# a_13574_39095# 0
+C1606 a_8367_39095# a_8979_39095# 0.00188f
+C1607 VDPWR a_14713_39337# 0.17438f
+C1608 ua[2] a_21320_8342# 0.90155f
+C1609 a_3007_1333# ui_in[3] 0
+C1610 a_16645_39337# a_13873_39095# 0
+C1611 VDPWR a_12655_39095# 0.16673f
+C1612 a_16689_39095# a_15713_39095# 0
+C1613 a_21782_8306# a_18007_8342# 0.00487f
+C1614 a_26675_39095# ui_in[0] 0
+C1615 a_11941_39095# a_13220_39095# 0.00263f
+C1616 a_8883_39095# a_8788_39095# 0.02667f
+C1617 a_10941_39337# a_10985_39095# 0
+C1618 a_17971_39069# a_18558_39145# 0.01935f
+C1619 clk a_9407_1333# 0.29566f
+C1620 uio_out[4] a_12046_44273# 0.04997f
+C1621 clk a_16645_39337# 0.0015f
+C1622 a_14757_39095# a_13873_39095# 0
+C1623 a_9407_1333# m2_27484_39160# 0.12014f
+C1624 a_8367_39095# a_10628_39095# 0
+C1625 a_12139_39095# a_13873_39095# 0.00103f
+C1626 VDPWR a_5974_44273# 0.06146f
+C1627 ui_in[3] a_9407_1333# 0.05958f
+C1628 a_18647_39411# a_15713_39095# 0
+C1629 ua[3] VDPWR 0.0051f
+C1630 a_4397_39095# a_21004_39095# 0
+C1631 a_8883_39095# clk 0.00166f
+C1632 a_18001_39095# a_18558_39145# 0.04444f
+C1633 a_24232_39345# a_21523_39345# 0.13349f
+C1634 clk a_12139_39095# 0.18352f
+C1635 a_2424_39247# a_17346_39095# 0
+C1636 uio_out[5] a_12046_44273# 0.01005f
+C1637 a_19202_39461# uo_out[1] 0
+C1638 a_25679_39095# a_25510_39345# 0.00154f
+C1639 a_3695_1066# a_12445_12380# 0.00185f
+C1640 a_13382_39461# VDPWR 0
+C1641 a_14145_39095# a_12305_39095# 0.00102f
+C1642 a_15911_39095# a_16332_39095# 0.06089f
+C1643 a_17971_39069# a_19577_39095# 0
+C1644 a_4397_39095# a_11941_39095# 1.63833f
+C1645 a_15911_39095# rst_n 0.17829f
+C1646 a_20360_8342# a_9060_8306# 0
+C1647 a_7059_39461# a_6601_39095# 0.03462f
+C1648 a_26675_39095# uo_out[1] 0.00157f
+C1649 a_7487_1288# ui_in[2] 0.21609f
+C1650 a_2424_39247# a_3906_39461# 0
+C1651 a_9101_39337# a_9145_39095# 0
+C1652 a_12655_39095# a_13220_39095# 0
+C1653 VDPWR a_8802_8306# 0.03471f
+C1654 a_18001_39095# a_19577_39095# 0.00268f
+C1655 a_8169_39095# a_8788_39095# 0.11168f
+C1656 a_21370_39095# uo_out[1] 0.10349f
+C1657 a_18647_39411# VDPWR 0.00316f
+C1658 uio_oe[7] uio_oe[6] 0.06892f
+C1659 uo_out[0] a_22292_39095# 0.00607f
+C1660 a_10942_44273# a_11494_44273# 0
+C1661 a_17154_39461# a_16077_39095# 0
+C1662 a_2424_39247# a_18558_39145# 0.03051f
+C1663 a_5838_39461# a_5329_39337# 0
+C1664 a_25510_39345# VDPWR 0.00203f
+C1665 a_23620_1066# ua[1] 0.47788f
+C1666 a_2510_39095# VDPWR 0.43597f
+C1667 a_4397_39095# a_21523_39345# 0.15731f
+C1668 a_7047_39095# a_6435_39095# 0.00188f
+C1669 ua[4] VDPWR 0.0051f
+C1670 a_15911_39095# a_16992_39095# 0.06243f
+C1671 a_18001_39095# a_20787_39095# 0
+C1672 a_10941_39337# a_10819_39095# 0
+C1673 a_25428_39345# rst_n 0
+C1674 a_15222_39461# a_15713_39095# 0
+C1675 a_21782_8306# a_24655_8306# 0.09957f
+C1676 a_8169_39095# clk 0.4304f
+C1677 a_7487_1288# ua[0] 0.13365f
+C1678 a_17917_39461# a_11941_39095# 0.01291f
+C1679 ui_in[2] a_8767_1288# 0.18058f
+C1680 a_4595_39095# clk 0.18604f
+C1681 a_23362_1066# a_7447_1066# 0.4723f
+C1682 VDPWR a_11450_39461# 0
+C1683 a_23362_1066# a_7165_20055# 1.56397f
+C1684 a_13382_39461# a_13220_39095# 0.00645f
+C1685 uio_oe[3] a_8182_44273# 0.04997f
+C1686 a_4397_39095# a_14713_39337# 0
+C1687 a_2424_39247# a_19577_39095# 0
+C1688 a_12305_39095# a_10207_39095# 0
+C1689 a_4397_39095# a_12655_39095# 0
+C1690 rst_n a_14591_39095# 0.00176f
+C1691 a_15911_39095# a_18474_39145# 0
+C1692 rst_n uo_out[0] 1.93687f
+C1693 a_6980_8306# a_17367_8342# 0.89727f
+C1694 a_17751_39095# a_15713_39095# 0
+C1695 a_7487_1288# a_23026_39095# 0.19006f
+C1696 a_3441_39095# VDPWR 0
+C1697 a_15911_39095# a_17167_39069# 0.0228f
+C1698 a_12560_39095# a_10207_39095# 0
+C1699 a_8767_1288# ua[0] 0.1079f
+C1700 a_8802_8306# a_9060_8306# 1.82197f
+C1701 a_15222_39461# VDPWR 0
+C1702 a_14603_39461# a_13979_39095# 0
+C1703 VDPWR a_5851_39069# 0.27828f
+C1704 a_7678_39461# a_8169_39095# 0
+C1705 a_19990_39095# a_21004_39095# 0
+C1706 a_17751_39461# a_13873_39095# 0.04034f
+C1707 a_15911_39095# a_14145_39095# 0
+C1708 a_25428_39345# a_25234_39095# 0.10189f
+C1709 a_3744_39095# a_2510_39095# 0.00196f
+C1710 a_4761_39095# a_2829_39095# 0
+C1711 a_3007_1333# ui_in[1] 0.20236f
+C1712 a_6856_39095# a_6329_39095# 0.11203f
+C1713 a_8991_39461# a_8533_39095# 0.03462f
+C1714 uio_oe[3] uio_oe[4] 0.06892f
+C1715 a_7691_39069# a_7870_39095# 0.00806f
+C1716 a_3007_1333# a_6980_8306# 1.16265f
+C1717 a_11494_44273# VDPWR 0.07039f
+C1718 uio_out[2] a_13150_44273# 0.04997f
+C1719 a_23404_39345# clk 0
+C1720 a_8767_1288# a_23026_39095# 0.00381f
+C1721 uio_out[1] uio_out[0] 0.06892f
+C1722 ua[7] VDPWR 0.0051f
+C1723 a_6980_8306# a_3695_1066# 0.13365f
+C1724 a_25234_39095# uo_out[0] 0.12488f
+C1725 a_20360_8342# a_18007_8342# 0.69874f
+C1726 a_17751_39095# VDPWR 0.00403f
+C1727 a_23404_39345# ui_in[3] 0
+C1728 rst_n a_5219_39461# 0.01549f
+C1729 VDPWR a_17917_39095# 0
+C1730 ui_in[1] a_9407_1333# 0.13621f
+C1731 a_8367_39095# a_6329_39095# 0
+C1732 a_3179_39095# a_3287_39461# 0.03269f
+C1733 a_2424_39247# a_3919_39069# 0.00612f
+C1734 a_3695_1066# a_6045_12380# 0.21584f
+C1735 a_18474_39145# uo_out[0] 0.00551f
+C1736 a_2424_39247# a_2663_39095# 0.02004f
+C1737 a_2424_39247# a_11463_39069# 0.00589f
+C1738 a_10101_39095# a_11463_39069# 0.00152f
+C1739 a_25510_39345# a_4397_39095# 0
+C1740 a_9840_15981# a_7447_1066# 2.17318f
+C1741 a_2510_39095# a_4397_39095# 0
+C1742 a_22403_39095# uo_out[1] 0
+C1743 a_9840_15981# a_7165_20055# 2.51871f
+C1744 a_19990_39095# a_21523_39345# 0
+C1745 a_19577_39095# a_21605_39345# 0
+C1746 a_6980_8306# a_2685_8480# 1.43605f
+C1747 a_18481_39411# uo_out[0] 0.00157f
+C1748 clk ui_in[0] 0.69561f
+C1749 a_14145_39095# a_14591_39095# 0
+C1750 a_11288_39095# a_11463_39069# 0.16144f
+C1751 m2_27484_39160# ui_in[0] 0
+C1752 a_7213_39095# rst_n 0.00396f
+C1753 a_15358_44273# a_15910_44273# 0
+C1754 a_10831_39461# a_11941_39095# 0.00113f
+C1755 ui_in[3] ui_in[0] 0.00558f
+C1756 a_2685_8480# a_6045_12380# 0.37382f
+C1757 a_15060_39095# a_13979_39095# 0.06243f
+C1758 a_13329_39095# a_12305_39095# 0
+C1759 VDPWR uo_out[5] 0.47484f
+C1760 uo_out[1] a_17014_44273# 0.00112f
+C1761 a_3853_39095# a_3397_39337# 0
+C1762 ui_in[2] a_17971_39069# 0.30963f
+C1763 a_14495_39095# a_14591_39095# 0.01379f
+C1764 a_12305_39095# a_12763_39461# 0.03462f
+C1765 a_17566_44273# a_17014_44273# 0
+C1766 a_10373_39095# a_9623_39069# 0
+C1767 a_3441_39095# a_4397_39095# 0
+C1768 a_11494_44273# uio_out[6] 0.01005f
+C1769 a_9286_44273# uio_oe[1] 0.04997f
+C1770 VDPWR a_23486_39345# 0.00203f
+C1771 uo_out[1] a_13873_39095# 0.01316f
+C1772 a_4397_39095# a_5851_39069# 0.0016f
+C1773 a_16332_39095# a_15713_39095# 0.11159f
+C1774 ui_in[2] a_18001_39095# 0.04381f
+C1775 rst_n a_15713_39095# 0.34146f
+C1776 VDPWR a_22292_39095# 0.19555f
+C1777 a_20235_39345# a_19202_39461# 0.00107f
+C1778 clk uo_out[1] 0.35402f
+C1779 a_20360_8342# a_24655_8306# 1.58164f
+C1780 a_3695_1066# a_10205_12380# 0.00523f
+C1781 a_12751_39095# a_11941_39095# 0
+C1782 a_25679_39095# rst_n 0.09614f
+C1783 uo_out[1] m2_27484_39160# 0.02718f
+C1784 a_7487_1288# a_23620_1066# 0
+C1785 a_7487_1288# a_21523_39345# 0.10304f
+C1786 ui_in[4] ui_in[3] 0.0178f
+C1787 ui_in[3] uo_out[1] 0.05729f
+C1788 a_19055_1066# a_7447_1066# 0.15961f
+C1789 a_18647_39411# a_19014_39461# 0
+C1790 a_2424_39247# a_14603_39461# 0.00187f
+C1791 a_21370_39095# a_22075_39095# 0
+C1792 ua[7] ua[1] 0
+C1793 a_12139_39095# a_11463_39069# 0.00111f
+C1794 a_7487_1288# a_20360_8342# 0
+C1795 a_15414_39095# a_15713_39095# 0
+C1796 a_5851_39069# a_6435_39095# 0.00237f
+C1797 a_16992_39095# a_15713_39095# 0.00251f
+C1798 a_21370_39095# a_20235_39345# 0.12423f
+C1799 a_15235_39069# rst_n 0.21872f
+C1800 a_2424_39247# ui_in[2] 0.21206f
+C1801 VDPWR a_16332_39095# 0.05733f
+C1802 VDPWR rst_n 2.29033f
+C1803 a_6951_39095# a_7047_39095# 0.01379f
+C1804 a_8767_1288# a_21523_39345# 0.20375f
+C1805 a_27043_39095# uo_out[0] 0.00917f
+C1806 uio_oe[6] uio_oe[5] 0.06892f
+C1807 a_6329_39095# a_7169_39337# 0.00547f
+C1808 a_2424_39247# a_11642_39095# 0
+C1809 a_11642_39095# a_10101_39095# 0
+C1810 a_25679_39095# a_25234_39095# 0.00897f
+C1811 a_15235_39069# a_15414_39095# 0.00806f
+C1812 a_8767_1288# a_20360_8342# 0
+C1813 a_12751_39095# a_12655_39095# 0.01379f
+C1814 a_18474_39145# a_15713_39095# 0.04521f
+C1815 a_23404_39345# ui_in[1] 0
+C1816 a_15911_39095# a_16077_39095# 0.53895f
+C1817 a_17167_39069# a_15713_39095# 0.0018f
+C1818 a_11941_39095# a_13979_39095# 0
+C1819 a_3007_1333# ui_in[2] 0.16603f
+C1820 a_11941_39095# a_12873_39337# 0.0059f
+C1821 VDPWR a_24314_39345# 0.00223f
+C1822 VDPWR a_16992_39095# 0.23362f
+C1823 a_8182_44273# uio_oe[4] 0.01005f
+C1824 a_15911_39095# a_17101_39095# 0
+C1825 a_18481_39411# a_15713_39095# 0.03459f
+C1826 a_14145_39095# a_15713_39095# 0.00157f
+C1827 a_6601_39095# a_7625_39095# 0
+C1828 a_3919_39069# a_4595_39095# 0.00111f
+C1829 a_16535_39461# a_17971_39069# 0
+C1830 a_4595_39095# a_2663_39095# 0
+C1831 VDPWR a_25234_39095# 0.30204f
+C1832 a_2415_1066# a_24175_8306# 0
+C1833 a_5373_39095# a_6329_39095# 0
+C1834 a_9840_15981# a_16080_16017# 1.3695f
+C1835 a_3744_39095# rst_n 0.1788f
+C1836 uo_out[4] a_17014_44273# 0.01005f
+C1837 a_24232_39345# rst_n 0
+C1838 a_18474_39145# VDPWR 0.1917f
+C1839 a_4397_39095# a_22292_39095# 0
+C1840 ui_in[2] a_16645_39337# 0
+C1841 rst_n a_13220_39095# 0.17497f
+C1842 a_2424_39247# a_15060_39095# 0.00546f
+C1843 ui_in[2] a_9407_1333# 0.12469f
+C1844 a_7691_39069# a_6601_39095# 0.02182f
+C1845 a_6329_39095# a_5329_39337# 0.0016f
+C1846 a_14495_39095# a_15713_39095# 0
+C1847 a_3007_1333# ua[0] 1.91828f
+C1848 a_7447_1066# a_8127_1333# 1.71714f
+C1849 ui_in[1] ui_in[0] 1.52985f
+C1850 a_8127_1333# a_7165_20055# 0.30842f
+C1851 a_2367_1288# a_7447_1066# 0.61306f
+C1852 a_17167_39069# VDPWR 0.27843f
+C1853 a_14145_39095# a_15235_39069# 0.02182f
+C1854 a_2424_39247# a_2829_39095# 0.01073f
+C1855 a_3695_1066# ua[0] 1.32063f
+C1856 a_2367_1288# a_7165_20055# 0.37986f
+C1857 a_23362_1066# VDPWR 0.07277f
+C1858 a_5838_39461# VDPWR 0
+C1859 a_3275_39095# a_2663_39095# 0.00188f
+C1860 a_18481_39411# VDPWR 0.17782f
+C1861 a_14145_39095# VDPWR 0.40546f
+C1862 a_11941_39095# a_10723_39095# 0.00101f
+C1863 a_14713_39337# a_13979_39095# 0.05641f
+C1864 a_3007_1333# a_21782_8306# 1.09307f
+C1865 a_12400_15981# a_21782_8306# 0.03217f
+C1866 a_15911_39095# a_16523_39095# 0.00188f
+C1867 VDPWR uio_out[0] 0.47484f
+C1868 a_24232_39345# a_24314_39345# 0.00477f
+C1869 a_12655_39095# a_12873_39337# 0.14035f
+C1870 a_3695_1066# a_21782_8306# 0.00445f
+C1871 a_22403_39095# a_22075_39095# 0
+C1872 ua[0] a_9407_1333# 0.11667f
+C1873 a_22902_8306# a_21782_8306# 0.47816f
+C1874 a_17971_39069# a_11941_39095# 0.05526f
+C1875 a_16535_39461# a_2424_39247# 0.0029f
+C1876 a_9802_39095# rst_n 0.00376f
+C1877 a_4397_39095# rst_n 0.29356f
+C1878 a_14495_39095# VDPWR 0.16673f
+C1879 a_25510_39345# a_8767_1288# 0
+C1880 a_5785_39095# rst_n 0
+C1881 a_20230_39247# uo_out[0] 0.1369f
+C1882 VDPWR a_5016_39095# 0.05733f
+C1883 a_18001_39095# a_11941_39095# 0.04303f
+C1884 ui_in[1] uo_out[1] 0.05389f
+C1885 a_19577_39095# uo_out[1] 0.15726f
+C1886 a_9407_1333# a_23026_39095# 0
+C1887 a_5111_39095# a_5676_39095# 0
+C1888 a_10941_39337# a_10373_39095# 0.12921f
+C1889 a_13382_39461# a_12873_39337# 0
+C1890 a_4761_39095# a_5851_39069# 0.02182f
+C1891 uio_in[3] uio_in[4] 0.01551f
+C1892 a_9448_39095# rst_n 0.17714f
+C1893 a_25428_39345# a_2367_1288# 0
+C1894 a_4397_39095# a_16992_39095# 0
+C1895 a_25679_39095# a_27043_39095# 0
+C1896 a_20787_39095# uo_out[1] 0
+C1897 rst_n a_6435_39095# 0.18141f
+C1898 a_23026_39095# a_21605_39345# 0
+C1899 VDPWR a_10207_39095# 0.37177f
+C1900 a_14145_39095# a_13220_39095# 0
+C1901 a_4397_39095# a_25234_39095# 0.41617f
+C1902 ua[5] a_7535_1066# 0.00686f
+C1903 a_18392_39145# a_18558_39145# 0.03019f
+C1904 a_3084_39095# a_3179_39095# 0.02667f
+C1905 a_2424_39247# a_7047_39095# 0
+C1906 clk a_22075_39095# 0
+C1907 uo_out[0] a_8127_1333# 0.06233f
+C1908 a_13395_39069# a_13873_39095# 0.05687f
+C1909 a_9840_15981# VDPWR 4.71374f
+C1910 a_2367_1288# uo_out[0] 0.31676f
+C1911 a_2424_39247# a_11941_39095# 0.22731f
+C1912 a_2424_39247# a_8991_39461# 0.00187f
+C1913 a_8991_39461# a_10101_39095# 0
+C1914 a_10101_39095# a_11941_39095# 0.01548f
+C1915 VDPWR uo_out[3] 0.47484f
+C1916 a_20235_39345# clk 0.15179f
+C1917 ui_in[3] a_22075_39095# 0
+C1918 a_3744_39095# a_5016_39095# 0
+C1919 a_13395_39069# clk 0.01791f
+C1920 a_16535_39461# a_16645_39337# 0.05795f
+C1921 a_7691_39069# clk 0.01201f
+C1922 a_27043_39095# VDPWR 0.22016f
+C1923 ui_in[3] a_20235_39345# 0.15202f
+C1924 a_17167_39069# a_4397_39095# 0
+C1925 a_19055_1066# a_7535_1066# 0.75598f
+C1926 VDPWR a_4925_20055# 0.01428f
+C1927 a_23362_1066# ua[1] 0.49014f
+C1928 a_5838_39461# a_4397_39095# 0
+C1929 a_8367_39095# a_9557_39095# 0
+C1930 a_11288_39095# a_11941_39095# 0.00586f
+C1931 a_14145_39095# a_4397_39095# 0
+C1932 a_19014_39461# rst_n 0
+C1933 ui_in[2] a_17751_39461# 0.0017f
+C1934 ui_in[2] a_23404_39345# 0
+C1935 ua[5] VDPWR 0.0051f
+C1936 a_8533_39095# rst_n 0.03873f
+C1937 a_6601_39095# a_5676_39095# 0
+C1938 a_10628_39095# VDPWR 0.05733f
+C1939 a_17367_8342# a_20360_8342# 0.05101f
+C1940 a_18474_39145# a_17917_39461# 0
+C1941 a_19990_39095# rst_n 0.10182f
+C1942 a_14495_39095# a_4397_39095# 0
+C1943 a_15713_39095# a_16077_39095# 0.17275f
+C1944 a_2424_39247# a_12655_39095# 0.00519f
+C1945 a_2424_39247# a_14713_39337# 0.00451f
+C1946 a_13574_39095# a_13395_39069# 0.00806f
+C1947 a_4397_39095# a_5016_39095# 0.11726f
+C1948 a_16080_16017# a_8127_1333# 0.09511f
+C1949 a_17101_39095# a_15713_39095# 0
+C1950 a_4595_39095# a_2829_39095# 0
+C1951 a_3007_1333# a_23620_1066# 0
+C1952 a_2367_1288# a_16080_16017# 0.27707f
+C1953 a_9840_15981# a_9060_8306# 0.71954f
+C1954 a_19055_1066# VDPWR 0.30897f
+C1955 a_11941_39095# a_16645_39337# 0
+C1956 a_7487_1288# a_23486_39345# 0.00157f
+C1957 clk a_9623_39069# 0.01787f
+C1958 a_6329_39095# a_5219_39461# 0.00113f
+C1959 a_10373_39095# clk 0.01278f
+C1960 a_9101_39337# clk 0.00247f
+C1961 ua[0] a_21320_8342# 0.14688f
+C1962 a_12400_15981# a_20360_8342# 0.73376f
+C1963 a_7487_1288# a_22292_39095# 0
+C1964 a_3007_1333# a_20360_8342# 0.13836f
+C1965 ui_in[2] ui_in[0] 0.73167f
+C1966 a_8883_39095# a_8991_39461# 0.03269f
+C1967 a_12139_39095# a_11941_39095# 0.16361f
+C1968 a_4397_39095# a_10207_39095# 0
+C1969 VDPWR a_15910_44273# 0.07039f
+C1970 a_15235_39069# a_16077_39095# 0
+C1971 a_3695_1066# a_20360_8342# 0.03313f
+C1972 a_18474_39145# a_19014_39461# 0.12877f
+C1973 a_21320_8342# a_21782_8306# 1.66684f
+C1974 a_22902_8306# a_20360_8342# 1.30289f
+C1975 a_2424_39247# a_13382_39461# 0
+C1976 a_9407_1333# a_21523_39345# 0.00157f
+C1977 VDPWR a_16077_39095# 0.40624f
+C1978 a_3275_39095# a_2829_39095# 0
+C1979 a_23404_39345# a_23026_39095# 0.08788f
+C1980 VDPWR a_12763_39461# 0.10015f
+C1981 a_10831_39461# rst_n 0.01552f
+C1982 a_2424_39247# a_16689_39095# 0
+C1983 a_18481_39411# a_19014_39461# 0.00516f
+C1984 a_7213_39095# a_6329_39095# 0
+C1985 a_8127_1333# a_7535_1066# 0.98589f
+C1986 a_2663_39095# a_3287_39461# 0
+C1987 a_16523_39095# a_15713_39095# 0
+C1988 a_18474_39145# a_19990_39095# 0
+C1989 a_2367_1288# a_7535_1066# 0.09656f
+C1990 a_9448_39095# a_10207_39095# 0
+C1991 a_27043_39095# a_4397_39095# 0
+C1992 a_21523_39345# a_21605_39345# 0.01548f
+C1993 a_7487_1288# rst_n 0.18031f
+C1994 a_20230_39247# VDPWR 0.34908f
+C1995 a_4761_39095# rst_n 0.03674f
+C1996 a_21115_39095# uo_out[1] 0
+C1997 a_2424_39247# a_18647_39411# 0.0015f
+C1998 uo_out[2] uo_out[1] 0.05346f
+C1999 ui_in[2] uo_out[1] 2.27093f
+C2000 uo_out[2] a_17566_44273# 0.04997f
+C2001 uio_oe[3] VDPWR 0.47484f
+C2002 a_7047_39095# a_8169_39095# 0
+C2003 a_25679_39095# a_2367_1288# 0.00373f
+C2004 a_2424_39247# a_2510_39095# 0.42686f
+C2005 a_14757_39095# a_14713_39337# 0
+C2006 uio_oe[0] a_9838_44273# 0.04997f
+C2007 a_12751_39095# rst_n 0.00176f
+C2008 a_8991_39461# a_8169_39095# 0.00356f
+C2009 a_12139_39095# a_12655_39095# 0.10647f
+C2010 a_3084_39095# clk 0.00106f
+C2011 ui_in[1] a_22075_39095# 0.00408f
+C2012 clk a_5676_39095# 0.00704f
+C2013 a_19577_39095# a_22075_39095# 0.00266f
+C2014 a_13329_39095# a_13220_39095# 0.00742f
+C2015 a_19202_39461# clk 0
+C2016 a_2424_39247# a_11450_39461# 0
+C2017 a_8767_1288# rst_n 0.16746f
+C2018 a_20235_39345# ui_in[1] 0.04808f
+C2019 a_7487_1288# a_24314_39345# 0
+C2020 a_10101_39095# a_11450_39461# 0
+C2021 a_17971_39069# a_17751_39095# 0.03239f
+C2022 uio_out[1] a_13702_44273# 0.04997f
+C2023 VDPWR a_8127_1333# 0.75907f
+C2024 a_19577_39095# a_20235_39345# 0.11778f
+C2025 a_7487_1288# a_25234_39095# 0.01038f
+C2026 a_3695_1066# a_8802_8306# 2.38001f
+C2027 ui_in[3] a_19202_39461# 0.01348f
+C2028 a_12305_39095# a_12560_39095# 0.04878f
+C2029 a_2367_1288# VDPWR 1.3296f
+C2030 a_5111_39095# clk 0.00172f
+C2031 a_11941_39095# a_10985_39095# 0
+C2032 a_26675_39095# clk 0
+C2033 a_15169_39095# a_15713_39095# 0
+C2034 uio_oe[7] a_6526_44273# 0.01005f
+C2035 a_26675_39095# m2_27484_39160# 0
+C2036 a_9840_15981# a_18007_8342# 0
+C2037 a_16689_39095# a_16645_39337# 0
+C2038 a_18001_39095# a_17751_39095# 0.05493f
+C2039 a_11288_39095# a_11450_39461# 0.00645f
+C2040 a_9448_39095# a_10628_39095# 0
+C2041 a_19055_1066# ua[1] 1.08441f
+C2042 a_5207_39095# rst_n 0.00176f
+C2043 a_18001_39095# a_17917_39095# 0
+C2044 a_2424_39247# a_3441_39095# 0
+C2045 a_20787_39095# a_20235_39345# 0.18124f
+C2046 a_8533_39095# a_10207_39095# 0
+C2047 a_21370_39095# clk 0.10351f
+C2048 a_2424_39247# a_5851_39069# 0.00592f
+C2049 uo_out[6] uo_out[5] 0.06892f
+C2050 a_2424_39247# a_15222_39461# 0
+C2051 a_6951_39095# rst_n 0.09605f
+C2052 a_8767_1288# a_24314_39345# 0.00152f
+C2053 a_7487_1288# a_23362_1066# 0
+C2054 uo_out[1] a_23026_39095# 0.14876f
+C2055 a_6329_39095# VDPWR 0.45194f
+C2056 a_5373_39095# a_5329_39337# 0
+C2057 a_4761_39095# a_5838_39461# 0
+C2058 a_17751_39461# a_11941_39095# 0.04484f
+C2059 a_2415_1066# a_12445_12380# 0
+C2060 a_7516_39095# rst_n 0.17658f
+C2061 ui_in[2] a_18392_39145# 0.02756f
+C2062 a_2685_8480# a_8802_8306# 0.0023f
+C2063 a_21370_39095# ui_in[3] 0.10349f
+C2064 a_16332_39095# a_13979_39095# 0
+C2065 a_4397_39095# a_16077_39095# 0
+C2066 a_8767_1288# a_25234_39095# 0.00333f
+C2067 clk a_3179_39095# 0.00163f
+C2068 uio_oe[2] uio_oe[1] 0.06892f
+C2069 rst_n a_13979_39095# 0.1787f
+C2070 ua[6] a_7447_1066# 0
+C2071 rst_n a_12873_39337# 0.11443f
+C2072 a_20235_39345# a_20317_39345# 0.01544f
+C2073 a_14254_44273# uio_out[0] 0.04997f
+C2074 a_24232_39345# a_8127_1333# 0.00685f
+C2075 a_2424_39247# a_17751_39095# 0.01979f
+C2076 a_2424_39247# a_17917_39095# 0
+C2077 a_4397_39095# a_20230_39247# 0.10352f
+C2078 a_8533_39095# a_8979_39095# 0
+C2079 a_23362_1066# a_8767_1288# 0
+C2080 a_21320_8342# a_23620_1066# 0
+C2081 a_23404_39345# a_21523_39345# 0
+C2082 uio_oe[7] a_5974_44273# 0.04997f
+C2083 a_4761_39095# a_5016_39095# 0.04878f
+C2084 uio_oe[5] a_7630_44273# 0.01005f
+C2085 a_2367_1288# a_9060_8306# 1.43937f
+C2086 a_11494_44273# uio_out[5] 0.04997f
+C2087 a_10819_39095# a_11941_39095# 0
+C2088 a_10831_39461# a_10207_39095# 0
+C2089 a_17917_39461# a_16077_39095# 0
+C2090 a_21320_8342# a_20360_8342# 0.16511f
+C2091 a_6601_39095# clk 0.0144f
+C2092 VDPWR a_3397_39337# 0.17439f
+C2093 a_10941_39337# clk 0.00224f
+C2094 a_9840_15981# a_24655_8306# 0
+C2095 a_4925_20055# a_6045_20055# 0.2546f
+C2096 rst_n a_10723_39095# 0.09568f
+C2097 a_4397_39095# a_8127_1333# 0.04758f
+C2098 ua[1] a_8127_1333# 0.10401f
+C2099 a_17154_39461# a_15713_39095# 0
+C2100 a_7447_1066# a_7165_20055# 5.87934f
+C2101 a_2367_1288# a_4397_39095# 0
+C2102 a_7078_44273# uio_oe[5] 0.04997f
+C2103 a_7487_1288# a_9840_15981# 0.09511f
+C2104 a_2367_1288# ua[1] 2.05045f
+C2105 uo_out[5] a_16462_44273# 0.01005f
+C2106 a_21004_39095# uo_out[1] 0
+C2107 ui_in[7] uio_in[0] 0.01551f
+C2108 a_21523_39345# ui_in[0] 0
+C2109 a_17971_39069# rst_n 0.00116f
+C2110 a_14806_44273# uio_out[0] 0.01005f
+C2111 a_14145_39095# a_13979_39095# 0.53895f
+C2112 a_2829_39095# a_3287_39461# 0.03462f
+C2113 a_6856_39095# VDPWR 0.05733f
+C2114 a_16427_39095# a_13873_39095# 0
+C2115 a_7678_39461# a_6601_39095# 0
+C2116 a_7487_1288# a_27043_39095# 0.14114f
+C2117 a_22403_39095# clk 0
+C2118 a_18001_39095# rst_n 0.00198f
+C2119 a_5207_39095# a_5016_39095# 0
+C2120 a_4397_39095# a_6329_39095# 0.23166f
+C2121 uo_out[1] a_11941_39095# 0.01987f
+C2122 clk a_16427_39095# 0.0011f
+C2123 a_10373_39095# a_11463_39069# 0.02182f
+C2124 a_6329_39095# a_5785_39095# 0
+C2125 VDPWR a_8182_44273# 0.07039f
+C2126 a_22403_39095# ui_in[3] 0
+C2127 a_3744_39095# a_3397_39337# 0.02725f
+C2128 a_3805_12380# a_2685_12380# 0.26922f
+C2129 a_19014_39461# a_20230_39247# 0
+C2130 a_19577_39095# a_19202_39461# 0.1013f
+C2131 VDPWR a_17154_39461# 0
+C2132 a_17971_39069# a_16992_39095# 0
+C2133 a_14495_39095# a_13979_39095# 0.10647f
+C2134 a_8767_1288# a_9840_15981# 0.09511f
+C2135 a_21115_39095# a_22075_39095# 0
+C2136 a_2510_39095# a_3275_39095# 0
+C2137 a_8367_39095# VDPWR 0.3989f
+C2138 a_2415_1066# a_6980_8306# 2.49872f
+C2139 VDPWR a_12598_44273# 0.07039f
+C2140 ui_in[2] a_22075_39095# 0
+C2141 a_20235_39345# a_21115_39095# 0.00963f
+C2142 a_26675_39095# ui_in[1] 0
+C2143 a_18001_39095# a_16992_39095# 0
+C2144 uo_out[1] a_21523_39345# 0.15715f
+C2145 a_11325_12380# a_7165_20055# 0
+C2146 a_2415_1066# a_6045_12380# 0.15738f
+C2147 ui_in[2] a_20235_39345# 0.15136f
+C2148 a_6329_39095# a_6435_39095# 0.20818f
+C2149 a_2424_39247# a_16332_39095# 0.00264f
+C2150 a_19990_39095# a_20230_39247# 0.69036f
+C2151 a_20787_39095# a_19202_39461# 0
+C2152 a_14400_39095# rst_n 0.00109f
+C2153 clk a_8788_39095# 0
+C2154 a_2424_39247# rst_n 4.26663f
+C2155 a_4595_39095# a_5851_39069# 0.0228f
+C2156 rst_n a_10101_39095# 0.23381f
+C2157 a_21370_39095# a_19577_39095# 0.26422f
+C2158 a_17971_39069# a_18474_39145# 0.09207f
+C2159 a_2367_1288# a_18007_8342# 1.24941f
+C2160 clk a_13873_39095# 0.60192f
+C2161 a_7487_1288# a_19055_1066# 0.89018f
+C2162 VDPWR uio_oe[4] 0.47484f
+C2163 a_17167_39069# a_17971_39069# 0
+C2164 a_7213_39095# a_7169_39337# 0
+C2165 a_4397_39095# a_3397_39337# 0.00167f
+C2166 a_9838_44273# uio_oe[1] 0.01005f
+C2167 a_9610_39461# VDPWR 0
+C2168 a_18474_39145# a_18001_39095# 0.15096f
+C2169 ui_in[3] a_13873_39095# 0
+C2170 rst_n a_11288_39095# 0.17659f
+C2171 a_17971_39069# a_18481_39411# 0.02278f
+C2172 a_3853_39095# a_3744_39095# 0.00742f
+C2173 a_21370_39095# a_20787_39095# 0.00823f
+C2174 a_2424_39247# a_15414_39095# 0
+C2175 a_17167_39069# a_18001_39095# 0
+C2176 VDPWR a_2685_12380# 0.01814f
+C2177 ui_in[3] clk 0.05656f
+C2178 VDPWR a_13702_44273# 0.07039f
+C2179 a_2424_39247# a_16992_39095# 0.00973f
+C2180 a_3007_1333# rst_n 0.66074f
+C2181 a_5329_39337# a_5219_39461# 0.05795f
+C2182 a_18481_39411# a_18001_39095# 0
+C2183 a_3084_39095# a_2663_39095# 0.06089f
+C2184 a_8767_1288# a_19055_1066# 0.82963f
+C2185 uio_in[3] uio_in[2] 0.01551f
+C2186 a_23026_39095# a_22075_39095# 0.00121f
+C2187 ua[3] VGND 0.14613f
+C2188 ua[4] VGND 0.1344f
+C2189 ua[5] VGND 0.13137f
+C2190 ua[6] VGND 0.14744f
+C2191 ua[7] VGND 0.14811f
+C2192 ena VGND 0.07038f
+C2193 ui_in[4] VGND 0.03717f
+C2194 ui_in[5] VGND 0.03717f
+C2195 ui_in[6] VGND 0.04288f
+C2196 ui_in[7] VGND 0.04288f
+C2197 uio_in[0] VGND 0.04288f
+C2198 uio_in[1] VGND 0.04288f
+C2199 uio_in[2] VGND 0.04288f
+C2200 uio_in[3] VGND 0.04288f
+C2201 uio_in[4] VGND 0.04288f
+C2202 uio_in[5] VGND 0.04288f
+C2203 uio_in[6] VGND 0.04288f
+C2204 uio_in[7] VGND 0.04288f
+C2205 ua[0] VGND 6.11568f
+C2206 ua[1] VGND 15.88725f
+C2207 uo_out[1] VGND 3.44466f
+C2208 uo_out[0] VGND 3.00196f
+C2209 uo_out[2] VGND 0.26793f
+C2210 uo_out[3] VGND 0.19926f
+C2211 uo_out[4] VGND 0.19926f
+C2212 uo_out[5] VGND 0.19926f
+C2213 uo_out[6] VGND 0.19926f
+C2214 uo_out[7] VGND 0.19926f
+C2215 uio_out[0] VGND 0.19926f
+C2216 uio_out[1] VGND 0.19926f
+C2217 uio_out[2] VGND 0.19926f
+C2218 uio_out[3] VGND 0.19926f
+C2219 uio_out[4] VGND 0.19926f
+C2220 uio_out[5] VGND 0.19926f
+C2221 uio_out[6] VGND 0.19926f
+C2222 uio_out[7] VGND 0.19926f
+C2223 uio_oe[0] VGND 0.19926f
+C2224 uio_oe[1] VGND 0.19926f
+C2225 uio_oe[2] VGND 0.19926f
+C2226 uio_oe[3] VGND 0.19926f
+C2227 uio_oe[4] VGND 0.19926f
+C2228 uio_oe[5] VGND 0.19926f
+C2229 uio_oe[6] VGND 0.19926f
+C2230 uio_oe[7] VGND 0.34162f
+C2231 VDPWR VGND 0.257p
+C2232 m2_27484_39160# VGND 1.53039f ; **FLOATING
+C2233 a_23362_1066# VGND 6.43464f
+C2234 a_8815_1066# VGND 9.04658f
+C2235 a_7535_1066# VGND 0.10099f
+C2236 a_19055_1066# VGND 2.23439f
+C2237 a_24655_8306# VGND 2.31784f
+C2238 a_24175_8306# VGND 9.64277f
+C2239 a_22902_8306# VGND 5.94654f
+C2240 a_21782_8306# VGND 10.13744f
+C2241 a_20360_8342# VGND 8.59385f
+C2242 a_18007_8342# VGND 9.00068f
+C2243 a_17367_8342# VGND 1.94315f
+C2244 a_12445_12380# VGND 2.56033f
+C2245 a_11325_12380# VGND 2.47241f
+C2246 a_9060_8306# VGND 15.25168f
+C2247 a_8802_8306# VGND 13.92939f
+C2248 a_6980_8306# VGND 15.06322f
+C2249 a_10205_12380# VGND 2.52589f
+C2250 a_6045_12380# VGND 2.89363f
+C2251 a_4925_12380# VGND 2.45637f
+C2252 a_3805_12380# VGND 2.53379f
+C2253 a_2685_8480# VGND 8.82553f
+C2254 a_2685_12380# VGND 2.62334f
+C2255 a_7447_1066# VGND 0.11149p
+C2256 a_6045_20055# VGND 2.69612f
+C2257 a_4925_20055# VGND 2.62629f
+C2258 a_3805_20055# VGND 2.62629f
+C2259 a_2685_20055# VGND 2.67626f
+C2260 a_25510_39345# VGND 1.93551f
+C2261 a_24314_39345# VGND 0.70018f
+C2262 a_23486_39345# VGND 0.53185f
+C2263 a_21605_39345# VGND 0.36204f
+C2264 a_18558_39145# VGND 0.08236f
+C2265 a_18392_39145# VGND 0.15099f
+C2266 a_17917_39095# VGND 0.90976f
+C2267 a_17751_39095# VGND 1.10722f
+C2268 a_20317_39345# VGND 0.72994f
+C2269 a_17346_39095# VGND 0.15787f
+C2270 a_17101_39095# VGND 0.00107f
+C2271 a_24232_39345# VGND 0.02066f
+C2272 a_21004_39095# VGND 0.55874f
+C2273 a_20235_39345# VGND 0.11436f
+C2274 a_20230_39247# VGND 0.08258f
+C2275 a_18474_39145# VGND 0.06717f
+C2276 a_18481_39411# VGND 0.00283f
+C2277 a_18001_39095# VGND 2.05954f
+C2278 a_17917_39461# VGND 0
+C2279 a_17751_39461# VGND 0.00279f
+C2280 a_16689_39095# VGND 0.00579f
+C2281 a_16523_39095# VGND 0.00955f
+C2282 a_17154_39461# VGND 0.07766f
+C2283 a_15414_39095# VGND 0.15809f
+C2284 a_15169_39095# VGND 0.00107f
+C2285 a_16535_39461# VGND 0.38393f
+C2286 a_16332_39095# VGND 1.06063f
+C2287 a_16645_39337# VGND 0.23127f
+C2288 a_14757_39095# VGND 0.00579f
+C2289 a_14591_39095# VGND 0.00955f
+C2290 a_15222_39461# VGND 0.07777f
+C2291 a_13574_39095# VGND 0.1578f
+C2292 a_13329_39095# VGND 0.18669f
+C2293 a_14603_39461# VGND 0.48608f
+C2294 a_14400_39095# VGND 0.81116f
+C2295 a_12917_39095# VGND 0.07513f
+C2296 a_12751_39095# VGND 0.20646f
+C2297 a_13382_39461# VGND 0.19637f
+C2298 a_11642_39095# VGND 0.22093f
+C2299 a_11397_39095# VGND 0.00107f
+C2300 a_12763_39461# VGND 0.05183f
+C2301 a_12560_39095# VGND 0.15052f
+C2302 a_12655_39095# VGND 0.12756f
+C2303 a_10985_39095# VGND 0.00579f
+C2304 a_10819_39095# VGND 0.00955f
+C2305 a_11450_39461# VGND 0.10919f
+C2306 a_9802_39095# VGND 0.00255f
+C2307 a_9557_39095# VGND 0.00107f
+C2308 a_10831_39461# VGND 0.27307f
+C2309 a_10628_39095# VGND 0.69003f
+C2310 a_10101_39095# VGND 0.04794f
+C2311 a_9145_39095# VGND 0.07513f
+C2312 a_8979_39095# VGND 0.07889f
+C2313 a_7870_39095# VGND 0.09871f
+C2314 a_7625_39095# VGND 0.00107f
+C2315 a_8991_39461# VGND 0.1453f
+C2316 a_8788_39095# VGND 0.85646f
+C2317 a_8169_39095# VGND 0.02969f
+C2318 a_7213_39095# VGND 2.79451f
+C2319 a_7047_39095# VGND 0.07889f
+C2320 a_7678_39461# VGND 0.35534f
+C2321 a_6030_39095# VGND 0.06192f
+C2322 a_5785_39095# VGND 0.00107f
+C2323 a_7059_39461# VGND 0.08238f
+C2324 a_6856_39095# VGND 0.68394f
+C2325 a_5373_39095# VGND 0.00579f
+C2326 a_5207_39095# VGND 0.13711f
+C2327 a_5838_39461# VGND 0.14843f
+C2328 a_4098_39095# VGND 0.09871f
+C2329 a_3853_39095# VGND 0.00107f
+C2330 a_5219_39461# VGND 0.40998f
+C2331 a_5016_39095# VGND 0.05626f
+C2332 a_5676_39095# VGND 0.51384f
+C2333 a_3441_39095# VGND 0.07513f
+C2334 a_3275_39095# VGND 0.32235f
+C2335 a_3287_39461# VGND 0.05183f
+C2336 a_3084_39095# VGND 1.23716f
+C2337 a_3397_39337# VGND 0.12173f
+C2338 a_17566_44273# VGND 0.31552f
+C2339 a_17014_44273# VGND 0.31404f
+C2340 a_16462_44273# VGND 0.31404f
+C2341 a_15910_44273# VGND 0.31404f
+C2342 a_15358_44273# VGND 0.31404f
+C2343 a_14806_44273# VGND 0.31404f
+C2344 a_14254_44273# VGND 0.31404f
+C2345 a_13702_44273# VGND 0.31404f
+C2346 a_13150_44273# VGND 0.31404f
+C2347 a_12598_44273# VGND 0.31404f
+C2348 a_12046_44273# VGND 0.31404f
+C2349 a_11494_44273# VGND 0.31404f
+C2350 a_10942_44273# VGND 0.31404f
+C2351 a_10390_44273# VGND 0.31404f
+C2352 a_9838_44273# VGND 0.31404f
+C2353 a_9286_44273# VGND 0.31404f
+C2354 a_8734_44273# VGND 0.31404f
+C2355 a_8182_44273# VGND 0.31404f
+C2356 a_7630_44273# VGND 0.31404f
+C2357 a_7078_44273# VGND 0.31404f
+C2358 a_6526_44273# VGND 0.31404f
+C2359 a_5974_44273# VGND 0.34829f
+.ends
+

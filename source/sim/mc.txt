@@ -1,0 +1,21 @@
+seed   1  offset chop off    1666.0 uV   chop+notch on   850.0 uV   ripple p-p 1366.0 uV
+seed   2  offset chop off   -1334.7 uV   chop+notch on   140.0 uV   ripple p-p 1503.0 uV
+seed   3  offset chop off   -5049.5 uV   chop+notch on   330.0 uV   ripple p-p 1345.0 uV
+seed   4  offset chop off   -5112.6 uV   chop+notch on -1144.0 uV   ripple p-p 1435.0 uV
+seed   5  offset chop off    1334.0 uV   chop+notch on  -218.0 uV   ripple p-p 1377.0 uV
+seed   6  offset chop off  -10359.0 uV   chop+notch on -1065.0 uV   ripple p-p 1349.0 uV
+seed   7  offset chop off    3586.0 uV   chop+notch on   380.0 uV   ripple p-p 1545.0 uV
+seed   8  offset chop off    8857.0 uV   chop+notch on  -691.0 uV   ripple p-p 1470.0 uV
+seed   9  offset chop off   -1701.0 uV   chop+notch on   600.0 uV   ripple p-p 1362.0 uV
+seed  10  offset chop off     -23.7 uV   chop+notch on   830.0 uV   ripple p-p 1486.0 uV
+seed  11  offset chop off   -8195.4 uV   chop+notch on  1140.0 uV   ripple p-p 1540.0 uV
+seed  12  offset chop off   -5529.2 uV   chop+notch on  -422.0 uV   ripple p-p 1501.0 uV
+seed  13  offset chop off     916.0 uV   chop+notch on  -391.0 uV   ripple p-p 1541.0 uV
+seed  14  offset chop off    7945.0 uV   chop+notch on  -759.0 uV   ripple p-p 1375.0 uV
+seed  15  offset chop off   -4180.7 uV   chop+notch on  -257.0 uV   ripple p-p 1431.0 uV
+seed  16  offset chop off    1378.0 uV   chop+notch on  -316.0 uV   ripple p-p 1194.0 uV
+seed  17  offset chop off     172.0 uV   chop+notch on   270.0 uV   ripple p-p 1213.0 uV
+seed  18  offset chop off    3015.0 uV   chop+notch on   520.0 uV   ripple p-p 1316.0 uV
+seed  19  offset chop off    1217.0 uV   chop+notch on   590.0 uV   ripple p-p 1229.0 uV
+seed  20  offset chop off   -2459.8 uV   chop+notch on   510.0 uV   ripple p-p 1409.0 uV
+N=20: chop off mean -693.0 sigma 4730.8 max|.| 10359.0 uV;  chop on mean 44.9 sigma 644.1 max|.| 1144.0 uV;  ripple p-p max 1545.0 uV

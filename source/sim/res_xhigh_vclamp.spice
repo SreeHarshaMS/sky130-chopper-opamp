@@ -1,0 +1,41 @@
+* Simulation-only copy of sky130_fd_pr__res_xhigh_po_0p35 (open_pdks bdc9412b, sky130_fd_pr__res_xhigh_po__base)
+* with the voltage-coefficient argument |V| clamped to 5 V. Values are identical for |V| <= 5 V, i.e. for every bias
+* in this 1.8 V chip.
+* Why: the PDK body resistance is rbody*(1 + vc1_body*|V| + vc2_body*V^2/l^2) with vc1_body = -1e-3 and
+* vc2_body = -1e-4, which is < 0 for |V| above ~700 V (l = 17.5). Newton can land on that unphysical branch:
+* T02_pc2_b_5M at 14.449 us put the COMP_IN self-bias chain at COMP_F1 = 589 V, COMP_F2 = 1175 V (XXRFC3 factor -0.63,
+* a negative resistor) and held VCO_OUT at 3.29 V, so the VCO stopped. With the clamp R stays >= 0.995*rbody.
+* simkit.py points every deck's chip netlist at a copy whose xhigh-poly instances use this subckt.
+.subckt res_xhigh_po_0p35_vc r0 r1 b w=0.35 l=5 mult=1.0
+Xb r0 r1 b res_xhigh_po_vc_base w={w} l={l} mult={mult}
+.ends res_xhigh_po_0p35_vc
+
+.subckt  res_xhigh_po_vc_base r1 r2 b
++ w=1 l=1 mult=1
+.param  rsheet = 2000.0
++ vc1_body = -1.00e-3
++ vc2_body = -1.00e-4
++ vc1_raw_end = -2.02e-2
++ vc2_raw_end = 1.55e-1
++ vc3_raw_end = 4.61e-2
++ body_pelgrom = 0.0347
++ r0_var = {17.23/w+2.318}
++ r1_var = {11.76/w}
++ rcon = {-46.62/(w*w)+331.73/w+20.576}
++ rend_mm = {0.0472/sqrt(w)}
++ tc1_voltco = -7.1e-3
++ rend_var = {sky130_fd_pr__res_high_po__var_mult*sqrt(2)*r0_var}
++ rtot_var = {sky130_fd_pr__res_high_po__var_mult*sqrt(2*pow(r0_var,2)+pow((r1_var*l),2))}
++ res_match = {(body_pelgrom/sqrt(w*l*mult))*MC_MM_SWITCH*AGAUSS(0,1.0,1)}
++ rbody_var = {rtot_var-rend_var}
++ rend = {(rcon+rend_var)*(1+rend_mm/sqrt(mult)*MC_MM_SWITCH*AGAUSS(0,1.0,1))}
++ rbody = {(l*rsheet+rbody_var)*(1+res_match)/w}
+rbody ra r2 r = {rbody*(1+min(abs(v(r1,r2)),5)*vc1_body+min(abs(v(r1,r2)),5)*min(abs(v(r1,r2)),5)/(l*l)*vc2_body)}
++ tc1 = -1.47e-3
++ tc2 = 2.7e-6
+rend r1 ra  r = {rend*(1+vc1_raw_end*(1-exp(-abs(v(r2,r1))))+
++ vc2_raw_end*(1 - exp(-abs(v(r2,r1)))) * (1 - exp(-abs(v(r2,r1)))) +
++ vc3_raw_end*(1 - exp(-abs(v(r2,r1)))) * (1 - exp(-abs(v(r2,r1)))) * (1 - exp(-abs(v(r2,r1))))       ) }
+c1 r2 b  c = {((l+2*2.08)*w*crpf_precision*1e-12+2*(l+2*2.08+w)*crpfsw_precision_1_1*1e-6)/2}
+c2 r1 b  c = {((l+2*2.08)*w*crpf_precision*1e-12+2*(l+2*2.08+w)*crpfsw_precision_1_1*1e-6)/2}
+.ends res_xhigh_po_vc_base

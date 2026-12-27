@@ -1,0 +1,177 @@
+.include sky130_fd_sc_hd_lvs.spice
+** sch_path: tt_um_fabx_chopamp.sch
+.subckt tt_um_fabx_chopamp clk ena rst_n ui_in[0] ui_in[1] ui_in[2] ui_in[3] ui_in[4] ui_in[5] ui_in[6] ui_in[7] uio_in[0]
++ uio_in[1] uio_in[2] uio_in[3] uio_in[4] uio_in[5] uio_in[6] uio_in[7] uo_out[0] uo_out[1] uo_out[2] uo_out[3] uo_out[4] uo_out[5] uo_out[6]
++ uo_out[7] uio_out[0] uio_out[1] uio_out[2] uio_out[3] uio_out[4] uio_out[5] uio_out[6] uio_out[7] uio_oe[0] uio_oe[1] uio_oe[2] uio_oe[3]
++ uio_oe[4] uio_oe[5] uio_oe[6] uio_oe[7] ua[0] ua[1] ua[2] ua[3] ua[4] ua[5] ua[6] ua[7] VDPWR VGND
+*.PININFO clk:I ena:I rst_n:I ui_in[0]:I ui_in[1]:I ui_in[2]:I ui_in[3]:I ui_in[4]:I ui_in[5]:I ui_in[6]:I ui_in[7]:I uio_in[0]:I
+*+ uio_in[1]:I uio_in[2]:I uio_in[3]:I uio_in[4]:I uio_in[5]:I uio_in[6]:I uio_in[7]:I uo_out[0]:O uo_out[1]:O uo_out[2]:O uo_out[3]:O
+*+ uo_out[4]:O uo_out[5]:O uo_out[6]:O uo_out[7]:O uio_out[0]:O uio_out[1]:O uio_out[2]:O uio_out[3]:O uio_out[4]:O uio_out[5]:O uio_out[6]:O
+*+ uio_out[7]:O uio_oe[0]:O uio_oe[1]:O uio_oe[2]:O uio_oe[3]:O uio_oe[4]:O uio_oe[5]:O uio_oe[6]:O uio_oe[7]:O ua[0]:B ua[1]:B ua[2]:B ua[3]:B
+*+ ua[4]:B ua[5]:B ua[6]:B ua[7]:B VDPWR:B VGND:B
+xclk clk rst_n ui_in[0] ui_in[1] ui_in[2] ui_in[3] CK CKB P1 P1B P2 P2B VDPWR VGND clkgen
+xamp ua[0] ua[1] CK CKB P1 P1B P2 P2B ua[2] VDPWR VGND chopamp
+xmon0 CK VGND VGND VDPWR VDPWR uo_out[0] sky130_fd_sc_hd__buf_2
+xmon1 P1 VGND VGND VDPWR VDPWR uo_out[1] sky130_fd_sc_hd__buf_2
+xtie0 VGND VGND VDPWR VDPWR net1 uo_out[2] sky130_fd_sc_hd__conb_1
+xtie1 VGND VGND VDPWR VDPWR net2 uo_out[3] sky130_fd_sc_hd__conb_1
+xtie2 VGND VGND VDPWR VDPWR net3 uo_out[4] sky130_fd_sc_hd__conb_1
+xtie3 VGND VGND VDPWR VDPWR net4 uo_out[5] sky130_fd_sc_hd__conb_1
+xtie4 VGND VGND VDPWR VDPWR net5 uo_out[6] sky130_fd_sc_hd__conb_1
+xtie5 VGND VGND VDPWR VDPWR net6 uo_out[7] sky130_fd_sc_hd__conb_1
+xtie6 VGND VGND VDPWR VDPWR net7 uio_out[0] sky130_fd_sc_hd__conb_1
+xtie7 VGND VGND VDPWR VDPWR net8 uio_out[1] sky130_fd_sc_hd__conb_1
+xtie8 VGND VGND VDPWR VDPWR net9 uio_out[2] sky130_fd_sc_hd__conb_1
+xtie9 VGND VGND VDPWR VDPWR net10 uio_out[3] sky130_fd_sc_hd__conb_1
+xtie10 VGND VGND VDPWR VDPWR net11 uio_out[4] sky130_fd_sc_hd__conb_1
+xtie11 VGND VGND VDPWR VDPWR net12 uio_out[5] sky130_fd_sc_hd__conb_1
+xtie12 VGND VGND VDPWR VDPWR net13 uio_out[6] sky130_fd_sc_hd__conb_1
+xtie13 VGND VGND VDPWR VDPWR net14 uio_out[7] sky130_fd_sc_hd__conb_1
+xtie14 VGND VGND VDPWR VDPWR net15 uio_oe[0] sky130_fd_sc_hd__conb_1
+xtie15 VGND VGND VDPWR VDPWR net16 uio_oe[1] sky130_fd_sc_hd__conb_1
+xtie16 VGND VGND VDPWR VDPWR net17 uio_oe[2] sky130_fd_sc_hd__conb_1
+xtie17 VGND VGND VDPWR VDPWR net18 uio_oe[3] sky130_fd_sc_hd__conb_1
+xtie18 VGND VGND VDPWR VDPWR net19 uio_oe[4] sky130_fd_sc_hd__conb_1
+xtie19 VGND VGND VDPWR VDPWR net20 uio_oe[5] sky130_fd_sc_hd__conb_1
+xtie20 VGND VGND VDPWR VDPWR net21 uio_oe[6] sky130_fd_sc_hd__conb_1
+xtie21 VGND VGND VDPWR VDPWR net22 uio_oe[7] sky130_fd_sc_hd__conb_1
+XFILL_row1 VDPWR VGND sky130_fd_pr__cap_mim_m3_1 W=23 L=14
+XFILL_row3 VDPWR VGND sky130_fd_pr__cap_mim_m3_1 W=10 L=24
+XFILL_rowr VDPWR VGND sky130_fd_pr__cap_mim_m3_1 W=9 L=12
+XDEC1 VDPWR VGND sky130_fd_pr__cap_mim_m3_1 W=27 L=27 m=3
+XDEC2 VDPWR VGND sky130_fd_pr__cap_mim_m3_1 W=14 L=14
+.ends
+
+* expanding   symbol:  clkgen.sym # of pins=14
+** sym_path: clkgen.sym
+** sch_path: clkgen.sch
+.subckt clkgen CLK RSTB CHEN NEN S0 S1 CK CKB P1 P1B P2 P2B VDD VSS
+*.PININFO CLK:I RSTB:I S0:I S1:I P1:O P1B:O P2:O P2B:O NEN:I CHEN:I CKB:O CK:O VDD:B VSS:B
+XF0 CLK net1 RSTB VSS VSS VDD VDD Q0 sky130_fd_sc_hd__dfrtp_1
+XF1 CLK Q0 RSTB VSS VSS VDD VDD Q1 sky130_fd_sc_hd__dfrtp_1
+XF2 CLK Q1 RSTB VSS VSS VDD VDD Q2 sky130_fd_sc_hd__dfrtp_1
+XF3 CLK Q2 RSTB VSS VSS VDD VDD Q3 sky130_fd_sc_hd__dfrtp_1
+XF4 CLK Q3 RSTB VSS VSS VDD VDD Q4 sky130_fd_sc_hd__dfrtp_1
+XF5 CLK Q4 RSTB VSS VSS VDD VDD Q5 sky130_fd_sc_hd__dfrtp_1
+XF6 CLK Q5 RSTB VSS VSS VDD VDD Q6 sky130_fd_sc_hd__dfrtp_1
+XF7 CLK Q6 RSTB VSS VSS VDD VDD Q7 sky130_fd_sc_hd__dfrtp_1
+XI7 Q7 VSS VSS VDD VDD net1 sky130_fd_sc_hd__inv_1
+XMX Q4 Q5 Q6 Q7 S0 S1 VSS VSS VDD VDD net2 sky130_fd_sc_hd__mux4_1
+XIS net2 VSS VSS VDD VDD net3 sky130_fd_sc_hd__inv_1
+XN1 net3 P2D VSS VSS VDD VDD net4 sky130_fd_sc_hd__nor2_1
+XN2 net2 P1D VSS VSS VDD VDD net5 sky130_fd_sc_hd__nor2_1
+XD1 net4 VSS VSS VDD VDD P1D sky130_fd_sc_hd__clkdlybuf4s25_1
+XD2 net5 VSS VSS VDD VDD P2D sky130_fd_sc_hd__clkdlybuf4s25_1
+XO1 net4 NENB VSS VSS VDD VDD P1 sky130_fd_sc_hd__or2_1
+XO2 net5 NENB VSS VSS VDD VDD P2 sky130_fd_sc_hd__or2_1
+XI1 P1 VSS VSS VDD VDD P1B sky130_fd_sc_hd__inv_1
+XI2 P2 VSS VSS VDD VDD P2B sky130_fd_sc_hd__inv_1
+XIN NEN VSS VSS VDD VDD NENB sky130_fd_sc_hd__inv_1
+XIC CHEN VSS VSS VDD VDD net6 sky130_fd_sc_hd__inv_1
+XOC Q0 net6 VSS VSS VDD VDD net7 sky130_fd_sc_hd__or2_1
+XIK net7 VSS VSS VDD VDD CKB sky130_fd_sc_hd__inv_2
+XIK2 CKB VSS VSS VDD VDD CK sky130_fd_sc_hd__inv_2
+.ends
+
+
+* expanding   symbol:  chopamp.sym # of pins=11
+** sym_path: chopamp.sym
+** sch_path: chopamp.sch
+.subckt chopamp INP INN CK CKB P1 P1B P2 P2B OUT VDD VSS
+*.PININFO INP:I INN:I CK:I CKB:I P1:I P1B:I P2:I P2B:I OUT:O VDD:B VSS:B
+XRR1 net1 VDD VSS sky130_fd_pr__res_xhigh_po_0p35 L=17.5 mult=1
+XRR2 net2 net1 VSS sky130_fd_pr__res_xhigh_po_0p35 L=17.5 mult=1
+XRR3 net3 net2 VSS sky130_fd_pr__res_xhigh_po_0p35 L=17.5 mult=1
+XRR4 net4 net3 VSS sky130_fd_pr__res_xhigh_po_0p35 L=17.5 mult=1
+XRR5 NB net4 VSS sky130_fd_pr__res_xhigh_po_0p35 L=17.5 mult=1
+XMB0 NB NB VSS VSS sky130_fd_pr__nfet_01v8 L=4 W=5 nf=1
+XMB2 PB PB VDD VDD sky130_fd_pr__pfet_01v8_lvt L=16 W=2 nf=1
+XMB1 PB NB VSS VSS sky130_fd_pr__nfet_01v8 L=4 W=1 nf=1
+XMB4 PC PC VDD VDD sky130_fd_pr__pfet_01v8_lvt L=8 W=0.5 nf=1
+XMB3 PC NB VSS VSS sky130_fd_pr__nfet_01v8 L=4 W=1 nf=1
+XMB5 NC PB VDD VDD sky130_fd_pr__pfet_01v8_lvt L=16 W=2 nf=1
+XMB6 NC NC VSS VSS sky130_fd_pr__nfet_01v8 L=20 W=0.42 nf=1
+XCH1 INN INP G1 G2 CK CKB VDD VSS chop_tg
+XM1 D1 G1 S1 VSS sky130_fd_pr__nfet_01v8_lvt L=1 W=10 nf=1
+XM2 D2 G2 S2 VSS sky130_fd_pr__nfet_01v8_lvt L=1 W=10 nf=1
+XRS1a net5 S1 VSS sky130_fd_pr__res_xhigh_po_0p35 L=17.5 mult=1
+XRS1b net6 net5 VSS sky130_fd_pr__res_xhigh_po_0p35 L=17.5 mult=1
+XRS1c net7 net6 VSS sky130_fd_pr__res_xhigh_po_0p35 L=17.5 mult=1
+XRS1d TL net7 VSS sky130_fd_pr__res_xhigh_po_0p35 L=17.5 mult=1
+XRS2a net8 S2 VSS sky130_fd_pr__res_xhigh_po_0p35 L=17.5 mult=1
+XRS2b net9 net8 VSS sky130_fd_pr__res_xhigh_po_0p35 L=17.5 mult=1
+XRS2c net10 net9 VSS sky130_fd_pr__res_xhigh_po_0p35 L=17.5 mult=1
+XRS2d TL net10 VSS sky130_fd_pr__res_xhigh_po_0p35 L=17.5 mult=1
+XMT TL NB VSS VSS sky130_fd_pr__nfet_01v8 L=4 W=1 nf=1
+XMP1 D1 PB VDD VDD sky130_fd_pr__pfet_01v8_lvt L=16 W=2 nf=1
+XMP2 D2 PB VDD VDD sky130_fd_pr__pfet_01v8_lvt L=16 W=2 nf=1
+XCH2 D1 D2 net15 net16 CK CKB VDD chop_p
+XMPC1 O1 PC net15 VDD sky130_fd_pr__pfet_01v8_lvt L=2 W=2 nf=1
+XMPC2 X PC net16 VDD sky130_fd_pr__pfet_01v8_lvt L=2 W=2 nf=1
+XMNC1 O1 NC net11 VSS sky130_fd_pr__nfet_01v8 L=4 W=1 nf=1
+XMNC2 X NC net12 VSS sky130_fd_pr__nfet_01v8 L=4 W=1 nf=1
+XCH3 net11 net12 net17 net18 CK CKB VSS chop_n
+XMN1 net17 O1 VSS VSS sky130_fd_pr__nfet_01v8 L=16 W=1 nf=1
+XMN2 net18 O1 VSS VSS sky130_fd_pr__nfet_01v8 L=16 W=1 nf=1
+XM6 Y X VDD VDD sky130_fd_pr__pfet_01v8 L=1.5 W=8 nf=1
+XM7 Y NB VSS VSS sky130_fd_pr__nfet_01v8 L=4 W=10 nf=1 m=2
+XCM X Y sky130_fd_pr__cap_mim_m3_1 W=28 L=28 m=3
+XSTA Y HA P1 P1B VDD VSS tg
+XSTB Y HB P2 P2B VDD VSS tg
+XSOA HA Z P2 P2B VDD VSS tg
+XSOB HB Z P1 P1B VDD VSS tg
+XCHA HA VSS sky130_fd_pr__cap_mim_m3_1 W=14 L=14
+XCHB HB VSS sky130_fd_pr__cap_mim_m3_1 W=14 L=14
+XM10 net13 net13 VDD VDD sky130_fd_pr__pfet_01v8_lvt L=1 W=4 nf=1
+XM11 OUT net13 VDD VDD sky130_fd_pr__pfet_01v8_lvt L=1 W=4 nf=1
+XM8 net13 Z net14 VSS sky130_fd_pr__nfet_01v8_lvt L=1 W=4 nf=1
+XM9 OUT OUT net14 VSS sky130_fd_pr__nfet_01v8_lvt L=1 W=4 nf=1
+XM12 net14 NB VSS VSS sky130_fd_pr__nfet_01v8 L=4 W=10 nf=1
+.ends
+
+
+* expanding   symbol:  chop_tg.sym # of pins=8
+** sym_path: chop_tg.sym
+** sch_path: chop_tg.sch
+.subckt chop_tg A1 A2 B1 B2 CK CKB VDD VSS
+*.PININFO A1:B A2:B B1:B B2:B CK:I CKB:I VDD:B VSS:B
+X1 A1 B1 CK CKB VDD VSS tg
+X2 A1 B2 CKB CK VDD VSS tg
+X3 A2 B1 CKB CK VDD VSS tg
+X4 A2 B2 CK CKB VDD VSS tg
+.ends
+
+
+* expanding   symbol:  chop_p.sym # of pins=7
+** sym_path: chop_p.sym
+** sch_path: chop_p.sch
+.subckt chop_p A1 A2 B1 B2 CK CKB VDD
+*.PININFO A1:B A2:B B1:B B2:B CK:I CKB:I VDD:B
+XM1 A1 CKB B1 VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1 nf=1
+XM2 A1 CK B2 VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1 nf=1
+XM3 A2 CK B1 VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1 nf=1
+XM4 A2 CKB B2 VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1 nf=1
+.ends
+
+
+* expanding   symbol:  chop_n.sym # of pins=7
+** sym_path: chop_n.sym
+** sch_path: chop_n.sch
+.subckt chop_n A1 A2 B1 B2 CK CKB VSS
+*.PININFO A1:B A2:B B1:B B2:B CK:I CKB:I VSS:B
+XM1 B1 CK A1 VSS sky130_fd_pr__nfet_01v8 L=0.15 W=0.5 nf=1
+XM2 B2 CKB A1 VSS sky130_fd_pr__nfet_01v8 L=0.15 W=0.5 nf=1
+XM3 B1 CKB A2 VSS sky130_fd_pr__nfet_01v8 L=0.15 W=0.5 nf=1
+XM4 B2 CK A2 VSS sky130_fd_pr__nfet_01v8 L=0.15 W=0.5 nf=1
+.ends
+
+
+* expanding   symbol:  tg.sym # of pins=6
+** sym_path: tg.sym
+** sch_path: tg.sch
+.subckt tg A B EN ENB VDD VSS
+*.PININFO A:B B:B EN:I ENB:I VDD:B VSS:B
+XMN B EN A VSS sky130_fd_pr__nfet_01v8 L=0.15 W=1 nf=1
+XMP B ENB A VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1 nf=1
+.ends
+
